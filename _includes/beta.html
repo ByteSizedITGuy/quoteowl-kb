@@ -1,0 +1,9 @@
+{%- comment -%}
+  Beta marker. Usage: {% include beta.html since="1.22.54" %}
+  Optional: text="..." to replace the default sentence.
+  To find every beta marker when a release goes stable: search the repo for "beta.html" and for "beta: true".
+{%- endcomment -%}
+<div class="qo-beta" role="note" data-beta-since="{{ include.since }}">
+  <span class="qo-beta-tag">Beta</span>
+  <span class="qo-beta-text">{{ include.text | default: "This feature is in the beta release channel and may change before it reaches the stable release." }}{% if include.since %} Available from version {{ include.since }}.{% endif %}</span>
+</div>
