@@ -1,0 +1,22 @@
+title: QuoteOwl Help Center
+description: Guides and answers for QuoteOwl, the quoting plugin for managed service providers.
+remote_theme: just-the-docs/just-the-docs@v0.10.1
+plugins:
+  - jekyll-remote-theme
+  - jekyll-seo-tag
+color_scheme: light
+search_enabled: true
+heading_anchors: true
+aux_links:
+  "QuoteOwl website":
+    - "https://quoteowl.tech"
+aux_links_new_tab: true
+back_to_top: true
+back_to_top_text: "Back to top"
+footer_content: "Copyright &copy; ROI Technology Inc."
+exclude:
+  - README.md
+  - CONTRIBUTING.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
