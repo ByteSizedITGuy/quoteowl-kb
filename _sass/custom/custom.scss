@@ -87,8 +87,13 @@ a.skip-to-main:active {
   display: block;
   width: auto;
   max-width: none;
-  height: 2rem;
+  height: 2.125rem;
   padding: 0.125rem 0.375rem;
+
+  @include mq(md) {
+    height: 2.375rem;
+  }
+
   margin-left: -0.375rem;
   background-color: $qo-logo-plate;
   border-radius: 6px;
@@ -319,6 +324,10 @@ a.skip-to-main:active {
   border: 1px solid $qo-accent-soft-border;
   box-shadow: $qo-shadow;
 
+  @include mq(md) {
+    display: none;
+  }
+
   .icon {
     color: $qo-accent;
   }
@@ -327,6 +336,7 @@ a.skip-to-main:active {
 .search-active {
   .search-input-wrap {
     @include mq(md) {
+      width: calc(100% - #{$gutter-spacing});
       box-shadow: 0 0 0 2px $qo-focus;
     }
   }
@@ -421,11 +431,6 @@ a.skip-to-main:active {
     padding: 0 1rem;
     font-weight: 500;
     color: $body-text-color;
-
-    &::after {
-      margin-left: 0.375rem;
-      content: "\2197";
-    }
 
     &:hover {
       color: $link-color;
@@ -624,6 +629,12 @@ a.skip-to-main:active {
   pre.highlight,
   .highlight pre {
     font-size: 0.875rem;
+    line-height: 1.6;
+  }
+
+  pre code {
+    font-size: inherit;
+    line-height: inherit;
   }
 }
 
@@ -1341,9 +1352,7 @@ $qo-icon-important: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg
 }
 
 .qo-footer {
-  padding-top: 1.5rem;
   margin-top: 1.5rem;
-  border-top: 1px solid $border-color;
 }
 
 .qo-footer-brand {
@@ -1404,14 +1413,16 @@ $qo-icon-important: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg
 
 @media (max-width: 49.99rem) {
   .side-bar {
-    position: sticky;
-    top: 0;
-    z-index: 3;
     border-bottom: 1px solid $border-color;
   }
 
   .site-header {
     border-bottom: 0;
+  }
+
+  // The same link is in the page footer; here it would sit over the logo.
+  .qo-nav-footer {
+    display: none;
   }
 
   .site-nav.nav-open {
