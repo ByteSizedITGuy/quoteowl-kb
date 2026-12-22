@@ -5,7 +5,7 @@
 (function () {
   var root = document.documentElement, stored = null, dark;
   try { stored = window.localStorage.getItem('qo-kb-theme'); } catch (e) {}
-  dark = stored === 'dark' || (stored !== 'light' && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches);
+  dark = stored !== 'light';
   root.className += ' qo-js';
   root.setAttribute('data-qo-theme', dark ? 'dark' : 'light');
   if (dark) {
