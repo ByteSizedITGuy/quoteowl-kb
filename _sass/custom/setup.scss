@@ -36,3 +36,34 @@ $qo-amber-500: #f59e0b;
 
 $qo-radius-lg: 12px;
 $qo-prose-width: 41rem;
+
+// Fallback values for the theme's own built-in schemes, which are also
+// compiled. The QuoteOwl schemes in _sass/color_schemes/ set the real values.
+$qo-muted: $qo-gray-600;
+$qo-surface: #fff;
+$qo-surface-alt: $qo-gray-50;
+$qo-border-strong: $qo-gray-300;
+$qo-accent: $qo-indigo-600;
+$qo-accent-strong: $qo-indigo-700;
+$qo-accent-soft: $qo-indigo-50;
+$qo-accent-soft-border: $qo-indigo-200;
+$qo-focus: $qo-indigo-600;
+$qo-shadow: 0 1px 2px rgba(17, 24, 39, 0.06), 0 4px 12px rgba(17, 24, 39, 0.06);
+$qo-logo-plate: transparent;
+$qo-note-bg: #eef2ff;
+$qo-note-border: #6366f1;
+$qo-note-title: #4338ca;
+$qo-tip-bg: #ecfdf5;
+$qo-tip-border: #10b981;
+$qo-tip-title: #047857;
+$qo-warning-bg: #fff7ed;
+$qo-warning-border: #f97316;
+$qo-warning-title: #9a3412;
+$qo-important-bg: #fef2f2;
+$qo-important-border: #ef4444;
+$qo-important-title: #b91c1c;
+$qo-beta-bg: #fffbeb;
+$qo-beta-border: #f59e0b;
+$qo-beta-tag-bg: #fde68a;
+$qo-beta-tag-text: #78350f;
+$qo-beta-tag-border: #d97706;
