@@ -1,0 +1,1599 @@
+// QuoteOwl Help Center theme.
+// Compiled once per colour scheme, so colours are Sass variables set in
+// _sass/color_schemes/quoteowl.scss and quoteowl-dark.scss.
+// stylelint-disable
+
+// ---------------------------------------------------------------- Base
+
+html {
+  font-size: 1rem !important;
+  scroll-padding-top: 1rem;
+}
+
+body {
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  color: #fff;
+  background-color: $qo-indigo-600;
+}
+
+// Visible keyboard focus everywhere.
+a:focus-visible,
+button:focus-visible,
+summary:focus-visible,
+[tabindex]:focus-visible {
+  outline: 2px solid $qo-focus;
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+a.skip-to-main:focus,
+a.skip-to-main:active {
+  position: fixed;
+  top: 0.75rem;
+  left: 0.75rem;
+  width: auto;
+  margin: 0;
+  padding: 0.75rem 1.25rem;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #fff;
+  background-color: $qo-indigo-700;
+  border: 2px solid #fff;
+  border-radius: 8px;
+  box-shadow: $qo-shadow;
+  outline: 2px solid $qo-indigo-700;
+}
+
+.qo-muted {
+  color: $qo-muted;
+}
+
+.qo-icon {
+  flex-shrink: 0;
+  width: 1.25rem;
+  height: 1.25rem;
+}
+
+// ---------------------------------------------------------------- Side bar
+
+.side-bar {
+  background-color: $sidebar-color;
+}
+
+.site-header {
+  border-bottom: 1px solid $border-color;
+}
+
+.site-title {
+  gap: 0.625rem;
+  font-size: 1rem !important;
+  font-weight: 600;
+  color: $body-heading-color;
+
+  &:hover {
+    background-image: none;
+  }
+
+  &:focus-visible {
+    outline-offset: -3px;
+  }
+}
+
+.qo-logo {
+  display: block;
+  width: auto;
+  max-width: none;
+  height: 2rem;
+  padding: 0.125rem 0.375rem;
+  margin-left: -0.375rem;
+  background-color: $qo-logo-plate;
+  border-radius: 6px;
+}
+
+.qo-logo-suffix {
+  padding-left: 0.625rem;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  line-height: 1.2;
+  color: $qo-muted;
+  letter-spacing: 0.01em;
+  white-space: nowrap;
+  border-left: 1px solid $qo-border-strong;
+}
+
+.site-button {
+  color: $body-heading-color;
+
+  &:hover {
+    background-color: $feedback-color;
+    background-image: none;
+  }
+
+  .icon {
+    color: $body-heading-color;
+  }
+}
+
+.site-nav {
+  @include mq(md) {
+    padding-top: 1.25rem;
+  }
+}
+
+.nav-list {
+  .nav-list-item {
+    font-size: 0.9375rem !important;
+
+    .nav-list-link {
+      color: $body-text-color;
+
+      &:hover {
+        color: $body-heading-color;
+        background-color: $feedback-color;
+        background-image: none;
+      }
+
+      &.active {
+        font-weight: 600;
+        color: $qo-accent-strong;
+        background-color: $qo-accent-soft;
+        background-image: none;
+        box-shadow: inset 3px 0 0 $qo-accent;
+      }
+
+      &:focus-visible {
+        outline-offset: -2px;
+      }
+    }
+
+    .nav-list-expander {
+      color: $qo-muted;
+
+      &:hover {
+        color: $body-heading-color;
+        background-color: $feedback-color;
+        background-image: none;
+      }
+
+      &:focus-visible {
+        outline-offset: -2px;
+      }
+    }
+
+    > .nav-list .nav-list-item .nav-list-link {
+      font-size: 0.875rem;
+    }
+  }
+}
+
+.qo-nav-footer {
+  border-top: 1px solid $border-color;
+
+  @include mq(md) {
+    padding-top: 0.875rem;
+    padding-bottom: 0.875rem;
+  }
+}
+
+.qo-nav-footer-link {
+  font-size: 0.8125rem;
+  font-weight: 500;
+  color: $qo-muted;
+
+  &::before {
+    margin-right: 0.375rem;
+    content: "\2190";
+  }
+
+  &:hover {
+    color: $link-color;
+  }
+}
+
+// ---------------------------------------------------------------- Top bar
+
+.main-header {
+  border-bottom: 1px solid $border-color;
+
+  @include mq(md) {
+    align-items: center;
+  }
+}
+
+.search-input-wrap {
+  border: 1px solid $qo-border-strong;
+  border-radius: 8px;
+  box-shadow: none;
+
+  &:focus-within {
+    border-color: $qo-focus;
+    box-shadow: 0 0 0 2px $qo-focus;
+  }
+
+  @include mq(md) {
+    top: 0.625rem;
+    left: $gutter-spacing;
+    width: calc(100% - #{$gutter-spacing});
+    height: calc(100% - 1.25rem) !important;
+    border-radius: 8px;
+  }
+}
+
+.search-input {
+  color: $body-heading-color;
+  background-color: $search-background-color;
+
+  &::placeholder {
+    color: $qo-muted;
+    opacity: 1;
+  }
+
+  @include mq(md) {
+    padding-left: 2.5rem;
+    font-size: 0.9375rem;
+    background-color: $search-background-color;
+  }
+}
+
+.search-label {
+  @include mq(md) {
+    padding-left: 0.75rem;
+  }
+
+  .search-icon {
+    color: $qo-muted;
+  }
+}
+
+.search-results {
+  border: 1px solid $border-color;
+  border-radius: 0 0 10px 10px;
+  box-shadow: $qo-shadow;
+
+  @include mq(md) {
+    top: calc(100% - 0.5rem);
+    left: $gutter-spacing;
+    border-radius: 10px;
+  }
+}
+
+.search-results-list {
+  font-size: 0.9375rem !important;
+}
+
+.search-result {
+  padding: 0.375rem 0.875rem;
+  border-bottom: 1px solid $border-color;
+
+  &:hover,
+  &.active {
+    background-color: $qo-accent-soft;
+  }
+}
+
+.search-results-list-item:last-child .search-result {
+  border-bottom: 0;
+}
+
+.search-result-title {
+  color: $body-heading-color;
+}
+
+.search-result-doc.search-result-doc-parent {
+  font-size: 0.8125rem !important;
+  color: $qo-muted;
+  opacity: 1;
+}
+
+.search-result-section {
+  font-weight: 600;
+}
+
+.search-result-rel-url {
+  display: none;
+}
+
+.search-result-previews {
+  font-size: 0.8125rem !important;
+  line-height: 1.5;
+  color: $search-result-preview-color;
+}
+
+.search-result-highlight {
+  color: $body-heading-color;
+  background-color: rgba($qo-amber-400, 0.3);
+  border-radius: 2px;
+}
+
+.search-no-result {
+  padding: 0.875rem;
+  font-size: 0.9375rem !important;
+  color: $qo-muted;
+}
+
+.search-button {
+  border: 1px solid $qo-accent-soft-border;
+  box-shadow: $qo-shadow;
+
+  .icon {
+    color: $qo-accent;
+  }
+}
+
+.search-active {
+  .search-input-wrap {
+    @include mq(md) {
+      box-shadow: 0 0 0 2px $qo-focus;
+    }
+  }
+
+  .search-input {
+    @include mq(md) {
+      padding-left: 2.5rem;
+    }
+  }
+
+  .search-label {
+    @include mq(md) {
+      padding-left: 0.75rem;
+    }
+  }
+}
+
+.search-overlay {
+  background-color: rgba(3, 7, 18, 0.45);
+}
+
+.qo-header-tools {
+  display: flex;
+  align-items: center;
+  padding: 0.5rem $gutter-spacing-sm;
+
+  @include mq(md) {
+    padding: 0 0.25rem 0 1rem;
+    margin-left: auto;
+  }
+}
+
+.qo-theme-toggle {
+  display: none;
+  gap: 0.5rem;
+  align-items: center;
+  min-height: 2.25rem;
+  padding: 0.375rem 0.75rem;
+  font-family: inherit;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  line-height: 1;
+  color: $body-text-color;
+  white-space: nowrap;
+  cursor: pointer;
+  background-color: transparent;
+  border: 1px solid $qo-border-strong;
+  border-radius: 999px;
+
+  &:hover {
+    color: $body-heading-color;
+    background-color: $feedback-color;
+  }
+
+  &:focus-visible {
+    border-radius: 999px;
+  }
+
+  .qo-icon {
+    width: 1rem;
+    height: 1rem;
+  }
+}
+
+.qo-js .qo-theme-toggle {
+  display: inline-flex;
+}
+
+.qo-theme-toggle-icon {
+  display: inline-flex;
+}
+
+// The pressed state is shown by the icon (sun or moon) and the word, not by colour.
+.qo-theme-toggle-icon--sun {
+  display: none;
+}
+
+.qo-theme-toggle[aria-pressed="true"] {
+  .qo-theme-toggle-icon--moon {
+    display: none;
+  }
+
+  .qo-theme-toggle-icon--sun {
+    display: inline-flex;
+  }
+}
+
+.aux-nav {
+  font-size: 0.8125rem !important;
+
+  .aux-nav-list-item .site-button {
+    padding: 0 1rem;
+    font-weight: 500;
+    color: $body-text-color;
+
+    &::after {
+      margin-left: 0.375rem;
+      content: "\2197";
+    }
+
+    &:hover {
+      color: $link-color;
+      background-color: transparent;
+      background-image: none;
+    }
+
+    &:focus-visible {
+      outline-offset: -4px;
+    }
+  }
+}
+
+.main-header.nav-open .aux-nav .aux-nav-list-item .site-button {
+  padding: 0.75rem $gutter-spacing-sm;
+
+  @include mq(md) {
+    padding: 0 1rem;
+  }
+}
+
+// ---------------------------------------------------------------- Article
+
+.breadcrumb-nav-list-item {
+  font-size: 0.8125rem !important;
+  color: $qo-muted;
+
+  a {
+    color: $qo-muted;
+    text-decoration: underline;
+    text-decoration-color: $qo-border-strong;
+    text-underline-offset: 2px;
+
+    &:hover {
+      color: $link-color;
+    }
+  }
+}
+
+.main-content {
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    color: $body-heading-color;
+    letter-spacing: -0.01em;
+  }
+
+  h1 {
+    margin-bottom: 0.5em;
+    font-size: 1.875rem !important;
+    font-weight: 800;
+    line-height: 1.2;
+    letter-spacing: -0.025em;
+
+    @include mq(sm) {
+      font-size: 2.25rem !important;
+    }
+  }
+
+  h2 {
+    margin-top: 2em;
+    margin-bottom: 0.5em;
+    font-size: 1.375rem !important;
+    font-weight: 700;
+
+    @include mq(sm) {
+      font-size: 1.5rem !important;
+    }
+  }
+
+  h3 {
+    margin-top: 1.75em;
+    margin-bottom: 0.375em;
+    font-size: 1.125rem !important;
+    font-weight: 600;
+
+    @include mq(sm) {
+      font-size: 1.1875rem !important;
+    }
+  }
+
+  h4 {
+    margin-top: 1.5em;
+    font-size: 1rem !important;
+    font-weight: 600;
+    text-transform: none;
+    letter-spacing: 0;
+  }
+
+  h5,
+  h6 {
+    font-size: 0.9375rem !important;
+    font-weight: 600;
+  }
+
+  // A comfortable line length for reading; tables and code may run wider.
+  main > p,
+  main > ul,
+  main > ol,
+  main > dl,
+  main > blockquote,
+  main > .qo-beta {
+    max-width: $qo-prose-width;
+  }
+
+  a:not([class]) {
+    font-weight: 500;
+    text-decoration-color: rgba($link-color, 0.4);
+
+    &:hover {
+      text-decoration-color: $link-color;
+    }
+  }
+
+  strong {
+    font-weight: 600;
+    color: $body-heading-color;
+  }
+
+  ol,
+  ul {
+    padding-left: 1.75em;
+  }
+
+  ul > li::before {
+    margin-left: -1.25em;
+    color: $qo-muted;
+  }
+
+  ol > li {
+    margin: 0.5em 0;
+
+    &::before {
+      top: 0;
+      left: -1.75em;
+      font-size: 0.9375rem !important;
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+      color: $qo-accent-strong;
+    }
+  }
+
+  hr {
+    margin: 2.5rem 0;
+  }
+
+  img {
+    border: 1px solid $border-color;
+    border-radius: 8px;
+  }
+
+  kbd {
+    display: inline-block;
+    padding: 0.05em 0.4em;
+    font-family: $mono-font-family;
+    font-size: 0.8125em;
+    color: $body-heading-color;
+    background-color: $qo-surface-alt;
+    border: 1px solid $qo-border-strong;
+    border-bottom-width: 2px;
+    border-radius: 5px;
+  }
+
+  blockquote {
+    padding: 0.25rem 0 0.25rem 1rem;
+    color: $body-text-color;
+    border-left: 3px solid $qo-border-strong;
+  }
+
+  .anchor-heading:focus-visible svg {
+    visibility: visible;
+  }
+}
+
+// Code
+:not(pre, figure) {
+  & > code {
+    padding: 0.125em 0.35em;
+    font-size: 0.875em;
+    color: $body-heading-color;
+    border-radius: 5px;
+  }
+}
+
+.main-content {
+  div.highlighter-rouge,
+  figure.highlight,
+  .listingblock {
+    border: 1px solid $border-color;
+    border-radius: 8px;
+  }
+
+  pre.highlight,
+  .highlight pre {
+    font-size: 0.875rem;
+  }
+}
+
+// Tables
+.table-wrapper {
+  margin-top: 1.25rem;
+  margin-bottom: 1.5rem;
+  border: 1px solid $border-color;
+  border-radius: 10px;
+  box-shadow: none;
+}
+
+table {
+  border-spacing: 0;
+}
+
+th,
+td {
+  padding: 0.625rem 0.875rem;
+  font-size: 0.9375rem !important;
+  line-height: 1.5;
+  text-align: left;
+  vertical-align: top;
+  border-bottom: 1px solid $border-color;
+  border-left: 0;
+}
+
+thead th {
+  font-size: 0.8125rem !important;
+  font-weight: 700;
+  color: $body-heading-color;
+  white-space: nowrap;
+  background-color: $qo-surface-alt;
+  border-bottom: 1px solid $qo-border-strong;
+}
+
+tbody tr:last-of-type td {
+  padding-bottom: 0.625rem;
+}
+
+// ---------------------------------------------------------------- Callouts
+// Written in articles as a line {: .note } (or .tip, .warning, .important)
+// above a paragraph. Each kind has its own word and icon, so the kind never
+// depends on colour.
+
+@mixin qo-callout($name, $title, $bg, $border, $title-color, $icon) {
+  p.#{$name},
+  blockquote.#{$name},
+  p.#{$name}-title,
+  blockquote.#{$name}-title {
+    position: relative;
+    max-width: $qo-prose-width;
+    padding: 0.875rem 1rem 0.875rem 1.125rem;
+    margin: 1.25rem 0;
+    color: $body-text-color;
+    background: $bg;
+    border: 0;
+    border-left: 4px solid $border;
+    border-radius: 8px;
+    box-shadow: none;
+  }
+
+  p.#{$name},
+  blockquote.#{$name} {
+    &::before {
+      display: block;
+      padding-bottom: 0.25rem;
+      padding-left: 1.625rem;
+      font-size: 0.8125rem;
+      font-weight: 700;
+      line-height: 1.4;
+      color: $title-color;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      content: $title;
+    }
+  }
+
+  p.#{$name}-title > p:first-child,
+  blockquote.#{$name}-title > p:first-child {
+    padding-bottom: 0.25rem;
+    padding-left: 1.625rem;
+    margin: 0;
+    font-size: 0.8125rem;
+    font-weight: 700;
+    line-height: 1.4;
+    color: $title-color;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+  }
+
+  p.#{$name}::after,
+  blockquote.#{$name}::after,
+  p.#{$name}-title::after,
+  blockquote.#{$name}-title::after {
+    position: absolute;
+    top: 0.875rem;
+    left: 1.125rem;
+    width: 1.125rem;
+    height: 1.125rem;
+    content: "";
+    background-color: $title-color;
+    -webkit-mask-image: url($icon);
+    mask-image: url($icon);
+    -webkit-mask-repeat: no-repeat;
+    mask-repeat: no-repeat;
+    -webkit-mask-size: contain;
+    mask-size: contain;
+  }
+
+  blockquote.#{$name},
+  blockquote.#{$name}-title {
+    > p {
+      margin: 0.5em 0 0;
+    }
+
+    > p:first-child {
+      margin-top: 0;
+    }
+  }
+}
+
+$qo-icon-info: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='9.5'/%3E%3Cpath d='M12 11v6'/%3E%3Cpath d='M12 7.2v.1'/%3E%3C/svg%3E";
+$qo-icon-tip: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 18h6'/%3E%3Cpath d='M10 21.5h4'/%3E%3Cpath d='M12 2.5a6 6 0 0 0-4 10.5c.7.7 1 1.5 1 2.5h6c0-1 .3-1.8 1-2.5a6 6 0 0 0-4-10.5z'/%3E%3C/svg%3E";
+$qo-icon-warning: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 3.5L2 20.5h20z'/%3E%3Cpath d='M12 10v4.5'/%3E%3Cpath d='M12 17.4v.1'/%3E%3C/svg%3E";
+$qo-icon-important: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M8 2.5h8l5.5 5.5v8L16 21.5H8L2.5 16V8z'/%3E%3Cpath d='M12 7.5v5.5'/%3E%3Cpath d='M12 16.4v.1'/%3E%3C/svg%3E";
+
+@include qo-callout("note", "Note", $qo-note-bg, $qo-note-border, $qo-note-title, $qo-icon-info);
+@include qo-callout("tip", "Tip", $qo-tip-bg, $qo-tip-border, $qo-tip-title, $qo-icon-tip);
+@include qo-callout("warning", "Warning", $qo-warning-bg, $qo-warning-border, $qo-warning-title, $qo-icon-warning);
+@include qo-callout("important", "Important", $qo-important-bg, $qo-important-border, $qo-important-title, $qo-icon-important);
+
+// ---------------------------------------------------------------- Beta
+
+.qo-beta-tag {
+  display: inline-block;
+  padding: 0.2em 0.7em;
+  font-size: 0.75rem;
+  font-weight: 700;
+  line-height: 1.4;
+  color: $qo-beta-tag-text;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  white-space: nowrap;
+  vertical-align: middle;
+  background-color: $qo-beta-tag-bg;
+  border: 1px solid $qo-beta-tag-border;
+  border-radius: 999px;
+}
+
+.qo-beta-tag--small {
+  padding: 0.1em 0.55em;
+  font-size: 0.6875rem;
+}
+
+.qo-beta {
+  display: flex;
+  gap: 0.75rem;
+  align-items: flex-start;
+  padding: 0.75rem 1rem;
+  margin: 1rem 0 1.5rem;
+  font-size: 0.9375rem;
+  line-height: 1.55;
+  color: $body-text-color;
+  background-color: $qo-beta-bg;
+  border: 1px dashed $qo-beta-border;
+  border-radius: 8px;
+}
+
+.qo-beta .qo-beta-tag {
+  flex-shrink: 0;
+  margin-top: 0.05rem;
+}
+
+.qo-beta-parts {
+  max-width: $qo-prose-width;
+}
+
+// ---------------------------------------------------------------- Section list
+
+.qo-toc {
+  margin-top: 2rem;
+}
+
+.main-content .qo-toc-heading {
+  margin-top: 0;
+  margin-bottom: 0.75rem;
+  font-size: 0.8125rem !important;
+  font-weight: 700;
+  color: $qo-muted;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.main-content .qo-toc-list {
+  padding: 0;
+  margin: 0;
+  list-style: none;
+  background-color: $qo-surface;
+  border: 1px solid $border-color;
+  border-radius: $qo-radius-lg;
+}
+
+.main-content .qo-toc-item {
+  margin: 0;
+  border-bottom: 1px solid $border-color;
+
+  &::before {
+    display: none;
+  }
+
+  &:last-child {
+    border-bottom: 0;
+  }
+
+  &:first-child .qo-toc-link {
+    border-radius: 11px 11px 0 0;
+  }
+
+  &:last-child .qo-toc-link {
+    border-radius: 0 0 11px 11px;
+  }
+
+  &:only-child .qo-toc-link {
+    border-radius: 11px;
+  }
+}
+
+.main-content .qo-toc-link {
+  position: relative;
+  display: block;
+  padding: 0.875rem 2.75rem 0.875rem 1.125rem;
+  overflow: visible;
+  text-decoration: none;
+
+  &::after {
+    position: absolute;
+    top: 50%;
+    right: 1.125rem;
+    margin-top: -0.75em;
+    font-size: 1.125rem;
+    color: $qo-muted;
+    content: "\203A";
+  }
+
+  &:hover {
+    background-color: $qo-accent-soft;
+
+    .qo-toc-title {
+      text-decoration: underline;
+    }
+
+    &::after {
+      color: $qo-accent-strong;
+    }
+  }
+
+  &:focus-visible {
+    outline-offset: -2px;
+  }
+}
+
+.qo-toc-title {
+  display: block;
+  font-weight: 600;
+  color: $link-color;
+}
+
+.qo-toc-desc {
+  display: block;
+  margin-top: 0.125rem;
+  font-size: 0.9375rem;
+  line-height: 1.5;
+  color: $qo-muted;
+}
+
+// ---------------------------------------------------------------- Landing page
+
+.qo-hero {
+  position: relative;
+  padding: 2rem 1.25rem 2.25rem;
+  margin-bottom: 2rem;
+  overflow: hidden;
+  color: $qo-gray-300;
+  background-color: $qo-gray-950;
+  background-image: linear-gradient(135deg, $qo-gray-950 0%, #0b1024 45%, $qo-indigo-950 100%);
+  border: 1px solid $qo-gray-800;
+  border-radius: 16px;
+
+  @include mq(sm) {
+    padding: 2.75rem 2.5rem 3rem;
+  }
+}
+
+.qo-hero-eyebrow {
+  display: inline-flex;
+  gap: 0.5rem;
+  align-items: center;
+  padding: 0.3rem 0.875rem 0.3rem 0.5rem;
+  margin: 0 0 1.25rem;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: $qo-indigo-200;
+  background-color: rgba($qo-indigo-500, 0.16);
+  border: 1px solid rgba($qo-indigo-400, 0.4);
+  border-radius: 999px;
+
+  img {
+    display: block;
+    width: 1.25rem;
+    height: 1.25rem;
+    border: 0;
+    border-radius: 0;
+  }
+}
+
+.main-content .qo-hero-title {
+  margin: 0 0 0.75rem;
+  font-size: 2rem !important;
+  font-weight: 800;
+  line-height: 1.1;
+  color: #fff;
+  letter-spacing: -0.03em;
+
+  @include mq(sm) {
+    font-size: 2.75rem !important;
+  }
+}
+
+.qo-hero-lead {
+  max-width: 34rem;
+  margin: 0 0 1.75rem;
+  font-size: 1.0625rem;
+  line-height: 1.6;
+  color: $qo-gray-300;
+}
+
+.qo-hero-search {
+  display: none;
+  gap: 0.75rem;
+  align-items: center;
+  width: 100%;
+  max-width: 34rem;
+  min-height: 3.25rem;
+  padding: 0.75rem 1rem;
+  font-family: inherit;
+  font-size: 1rem;
+  color: $qo-gray-600;
+  text-align: left;
+  cursor: pointer;
+  background-color: #fff;
+  border: 1px solid #fff;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+
+  .qo-icon {
+    color: $qo-indigo-600;
+  }
+
+  &:hover {
+    border-color: $qo-indigo-400;
+    box-shadow: 0 0 0 3px rgba($qo-indigo-400, 0.45), 0 8px 24px rgba(0, 0, 0, 0.35);
+  }
+
+  &:focus-visible {
+    outline: 3px solid $qo-amber-400;
+    outline-offset: 2px;
+    border-radius: 12px;
+  }
+}
+
+.qo-js .qo-hero-search {
+  display: flex;
+}
+
+.qo-hero-search-text {
+  flex-grow: 1;
+}
+
+.qo-hero-search-keys {
+  display: none;
+  gap: 0.25rem;
+
+  @include mq(md) {
+    display: inline-flex;
+  }
+
+  kbd {
+    padding: 0.1em 0.45em;
+    font-family: inherit;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: $qo-gray-600;
+    background-color: $qo-gray-100;
+    border: 1px solid $qo-gray-300;
+    border-bottom-width: 1px;
+    border-radius: 5px;
+  }
+}
+
+.qo-hero-noscript {
+  margin: 0;
+  font-size: 0.9375rem;
+  color: $qo-gray-300;
+}
+
+.qo-kicker {
+  margin: 0 0 0.25rem;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  color: $qo-accent-strong;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.qo-start {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+  padding: 1.5rem 1.25rem;
+  margin-bottom: 2.5rem;
+  background-color: $qo-accent-soft;
+  border: 1px solid $qo-accent-soft-border;
+  border-radius: 16px;
+
+  @include mq(md) {
+    grid-template-columns: 5fr 7fr;
+    gap: 2rem;
+    align-items: center;
+    padding: 1.75rem 2rem;
+  }
+}
+
+.main-content .qo-start-title {
+  margin: 0 0 0.5rem;
+  font-size: 1.375rem !important;
+}
+
+.qo-start-text {
+  margin: 0 0 1.125rem;
+  color: $body-text-color;
+}
+
+.qo-button {
+  display: inline-flex;
+  gap: 0.5rem;
+  align-items: center;
+  padding: 0.625rem 1.125rem;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: #fff;
+  text-decoration: none;
+  background-color: $qo-indigo-600;
+  border-radius: 8px;
+
+  .qo-icon {
+    width: 1rem;
+    height: 1rem;
+  }
+
+  &:hover {
+    color: #fff;
+    background-color: $qo-indigo-700;
+  }
+
+  &:focus-visible {
+    outline-offset: 3px;
+    border-radius: 8px;
+  }
+}
+
+.main-content .qo-start-steps {
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.main-content .qo-start-step {
+  margin: 0 0 0.5rem;
+
+  &::before {
+    display: none;
+  }
+
+  &:last-child {
+    margin-bottom: 0;
+  }
+
+  a {
+    display: flex;
+    gap: 0.875rem;
+    align-items: flex-start;
+    padding: 0.75rem 0.875rem;
+    overflow: visible;
+    text-decoration: none;
+    background-color: $qo-surface;
+    border: 1px solid $qo-accent-soft-border;
+    border-radius: 10px;
+
+    &:hover {
+      border-color: $qo-accent;
+
+      .qo-start-step-title {
+        text-decoration: underline;
+      }
+    }
+  }
+}
+
+.qo-start-step-number {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: 1.625rem;
+  height: 1.625rem;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  color: #fff;
+  background-color: $qo-indigo-600;
+  border-radius: 999px;
+}
+
+.qo-start-step-body {
+  display: block;
+}
+
+.qo-start-step-title {
+  display: block;
+  font-weight: 600;
+  line-height: 1.4;
+  color: $body-heading-color;
+}
+
+.qo-start-step-desc {
+  display: block;
+  margin-top: 0.125rem;
+  font-size: 0.875rem;
+  line-height: 1.45;
+  color: $qo-muted;
+}
+
+.main-content .qo-sections-title,
+.main-content .qo-more-title {
+  margin: 0 0 1rem;
+  font-size: 1.375rem !important;
+}
+
+.main-content .qo-cards {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+  padding: 0;
+  margin: 0 0 2.5rem;
+  list-style: none;
+
+  @include mq(sm) {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.main-content .qo-card {
+  margin: 0;
+
+  &::before {
+    display: none;
+  }
+}
+
+.main-content .qo-card-link {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 1.25rem;
+  overflow: visible;
+  text-decoration: none;
+  background-color: $qo-surface;
+  border: 1px solid $border-color;
+  border-radius: $qo-radius-lg;
+  transition: border-color 150ms ease, box-shadow 150ms ease, transform 150ms ease;
+
+  &:hover {
+    border-color: $qo-accent;
+    box-shadow: $qo-shadow;
+    transform: translateY(-1px);
+
+    .qo-card-title {
+      text-decoration: underline;
+    }
+
+    .qo-card-meta {
+      color: $qo-accent-strong;
+    }
+  }
+
+  &:focus-visible {
+    border-radius: $qo-radius-lg;
+  }
+}
+
+.qo-card-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  margin-bottom: 0.875rem;
+  color: $qo-accent-strong;
+  background-color: $qo-accent-soft;
+  border-radius: 10px;
+}
+
+.qo-card-title {
+  display: block;
+  margin-bottom: 0.25rem;
+  font-size: 1.0625rem;
+  font-weight: 700;
+  line-height: 1.3;
+  color: $body-heading-color;
+}
+
+.qo-card-desc {
+  display: block;
+  flex-grow: 1;
+  font-size: 0.9375rem;
+  line-height: 1.5;
+  color: $qo-muted;
+}
+
+.qo-card-meta {
+  display: inline-flex;
+  gap: 0.375rem;
+  align-items: center;
+  margin-top: 0.875rem;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: $link-color;
+
+  .qo-icon {
+    width: 0.875rem;
+    height: 0.875rem;
+  }
+}
+
+.main-content .qo-more-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.75rem;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+
+  @include mq(md) {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+
+  li {
+    margin: 0;
+
+    &::before {
+      display: none;
+    }
+  }
+
+  a {
+    display: block;
+    height: 100%;
+    padding: 0.875rem 1rem;
+    overflow: visible;
+    font-size: 0.9375rem;
+    line-height: 1.45;
+    text-decoration: none;
+    background-color: $qo-surface-alt;
+    border: 1px solid $border-color;
+    border-radius: 10px;
+
+    strong {
+      display: block;
+      color: $body-heading-color;
+    }
+
+    span {
+      display: block;
+      color: $link-color;
+      text-decoration: underline;
+      text-decoration-color: rgba($link-color, 0.4);
+      text-underline-offset: 2px;
+    }
+
+    &:hover {
+      border-color: $qo-accent;
+    }
+  }
+}
+
+// ---------------------------------------------------------------- Footer
+
+.main-content > hr {
+  margin-top: 3rem;
+  margin-bottom: 1.5rem;
+}
+
+.main-content > footer {
+  font-size: 0.875rem;
+  color: $qo-muted;
+
+  #back-to-top {
+    font-weight: 500;
+
+    &::before {
+      margin-right: 0.375rem;
+      content: "\2191";
+    }
+  }
+}
+
+.qo-footer {
+  padding-top: 1.5rem;
+  margin-top: 1.5rem;
+  border-top: 1px solid $border-color;
+}
+
+.qo-footer-brand {
+  display: flex;
+  gap: 0.75rem;
+  align-items: flex-start;
+  margin-bottom: 1rem;
+
+  p {
+    margin: 0;
+  }
+}
+
+.main-content .qo-footer-mark {
+  width: 1.75rem;
+  height: 1.75rem;
+  border: 0;
+  border-radius: 0;
+}
+
+.qo-footer-name {
+  font-weight: 700;
+  color: $body-heading-color;
+}
+
+.qo-footer-tagline {
+  max-width: 30rem;
+  color: $qo-muted;
+}
+
+.qo-footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.5rem;
+  margin-bottom: 1rem;
+
+  a {
+    font-weight: 500;
+    color: $body-text-color;
+    text-decoration: underline;
+    text-decoration-color: $qo-border-strong;
+    text-underline-offset: 3px;
+
+    &:hover {
+      color: $link-color;
+      text-decoration-color: $link-color;
+    }
+  }
+}
+
+.qo-footer-legal {
+  margin: 0;
+  font-size: 0.8125rem;
+  color: $qo-muted;
+}
+
+// ---------------------------------------------------------------- Small screens
+
+@media (max-width: 49.99rem) {
+  .side-bar {
+    position: sticky;
+    top: 0;
+    z-index: 3;
+    border-bottom: 1px solid $border-color;
+  }
+
+  .site-header {
+    border-bottom: 0;
+  }
+
+  .site-nav.nav-open {
+    max-height: 60vh;
+    padding-bottom: 0.5rem;
+    overflow-y: auto;
+    border-top: 1px solid $border-color;
+  }
+}
+
+// ---------------------------------------------------------------- Motion
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+
+  .main-content .qo-card-link:hover {
+    transform: none;
+  }
+}
+
+// ---------------------------------------------------------------- High contrast
+
+@media (forced-colors: active) {
+  p.note::after,
+  p.tip::after,
+  p.warning::after,
+  p.important::after,
+  blockquote.note::after,
+  blockquote.tip::after,
+  blockquote.warning::after,
+  blockquote.important::after {
+    background-color: CanvasText;
+    forced-color-adjust: none;
+  }
+
+  .nav-list .nav-list-item .nav-list-link.active {
+    border-left: 3px solid Highlight;
+  }
+
+  .qo-beta-tag,
+  .qo-hero,
+  .qo-start-step-number {
+    border: 1px solid CanvasText;
+  }
+}
+
+// ---------------------------------------------------------------- Print
+
+@media print {
+  html {
+    font-size: 11pt !important;
+  }
+
+  body {
+    color: #000;
+    background: #fff;
+  }
+
+  .side-bar,
+  .main-header,
+  .breadcrumb-nav,
+  .search-button,
+  .search-overlay,
+  .anchor-heading,
+  .qo-hero-search,
+  .qo-footer-links,
+  #back-to-top {
+    display: none !important;
+  }
+
+  .main,
+  .side-bar + .main {
+    max-width: none;
+    margin-left: 0 !important;
+  }
+
+  .main-content-wrap {
+    padding: 0;
+  }
+
+  .main-content main > p,
+  .main-content main > ul,
+  .main-content main > ol,
+  .main-content main > dl,
+  .main-content main > blockquote,
+  .main-content main > .qo-beta,
+  p.note,
+  p.tip,
+  p.warning,
+  p.important {
+    max-width: none;
+  }
+
+  .main-content a:not([class]) {
+    color: #000;
+    text-decoration: underline;
+  }
+
+  .main-content main a[href^="http"]:not([class])::after {
+    font-size: 0.85em;
+    font-weight: 400;
+    word-break: break-all;
+    content: " (" attr(href) ")";
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    page-break-after: avoid;
+    break-after: avoid;
+  }
+
+  p.note,
+  p.tip,
+  p.warning,
+  p.important,
+  blockquote,
+  .qo-beta,
+  pre,
+  tr,
+  img {
+    page-break-inside: avoid;
+    break-inside: avoid;
+  }
+
+  p.note,
+  p.tip,
+  p.warning,
+  p.important,
+  .qo-beta {
+    background: #fff !important;
+    border: 1px solid #555 !important;
+    border-left-width: 4px !important;
+  }
+
+  .qo-beta-tag {
+    color: #000 !important;
+    background: #fff !important;
+    border-color: #000 !important;
+  }
+
+  .table-wrapper {
+    overflow: visible;
+    border-color: #555;
+  }
+
+  th,
+  td {
+    background: #fff !important;
+    border-color: #999 !important;
+  }
+
+  .qo-hero {
+    padding: 0;
+    color: #000;
+    background: #fff !important;
+    border: 0;
+  }
+
+  .main-content .qo-hero-title,
+  .qo-hero-lead {
+    color: #000;
+  }
+
+  .qo-hero-eyebrow {
+    color: #000;
+    background: #fff;
+    border-color: #555;
+  }
+
+  .qo-footer {
+    border-top-color: #999;
+  }
+}

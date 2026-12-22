@@ -1,0 +1,16 @@
+<meta name="theme-color" content="#1e1b4b">
+<script>
+/* Theme choice, applied before the page is drawn so there is no flash.
+   The reader's own choice wins; with no choice the device setting is used. */
+(function () {
+  var root = document.documentElement, stored = null, dark;
+  try { stored = window.localStorage.getItem('qo-kb-theme'); } catch (e) {}
+  dark = stored === 'dark' || (stored !== 'light' && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches);
+  root.className += ' qo-js';
+  root.setAttribute('data-qo-theme', dark ? 'dark' : 'light');
+  if (dark) {
+    document.write('<link rel="stylesheet" media="screen" id="qo-dark-css" href="{{ "/assets/css/just-the-docs-quoteowl-dark.css" | relative_url }}">');
+  }
+}());
+</script>
+<script defer src="{{ '/assets/js/quoteowl.js' | relative_url }}" data-dark-css="{{ '/assets/css/just-the-docs-quoteowl-dark.css' | relative_url }}" id="qo-script"></script>

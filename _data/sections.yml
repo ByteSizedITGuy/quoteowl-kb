@@ -1,0 +1,26 @@
+# The eight sections, in menu order. Titles and one-line descriptions are read
+# from each section's index page; the values here are only the fallback.
+- slug: getting-started
+  title: Getting started
+  icon: rocket
+- slug: quotes
+  title: Building and sending quotes
+  icon: document
+- slug: client-experience
+  title: What your client sees
+  icon: eye
+- slug: after-acceptance
+  title: After a quote is accepted
+  icon: check
+- slug: integrations
+  title: Integrations
+  icon: link
+- slug: settings
+  title: Settings and administration
+  icon: sliders
+- slug: troubleshooting
+  title: Troubleshooting and FAQ
+  icon: lifebuoy
+- slug: tips
+  title: Tips and tricks
+  icon: bulb

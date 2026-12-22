@@ -1,0 +1,87 @@
+---
+layout: default
+---
+{%- comment -%}
+  Landing page. Section titles and one-line descriptions come from each
+  section's own index page, so this page never goes out of step with the menu.
+{%- endcomment -%}
+<div class="qo-home">
+
+<section class="qo-hero" aria-labelledby="qo-hero-title">
+  <p class="qo-hero-eyebrow"><img src="{{ '/assets/images/quoteowl-mark.png' | relative_url }}" alt="" width="20" height="20"> QuoteOwl Help Center</p>
+  <h1 class="qo-hero-title no_anchor" id="qo-hero-title">How can we help?</h1>
+  <p class="qo-hero-lead">Step-by-step guides for setting up QuoteOwl, building and sending quotes, and everything that happens after your client accepts.</p>
+  <button type="button" class="qo-hero-search" data-qo-open-search>
+    {% include qo-icon.html name="search" %}
+    <span class="qo-hero-search-text">Search the help center</span>
+    <span class="qo-hero-search-keys" aria-hidden="true"><kbd>Ctrl</kbd><kbd>K</kbd></span>
+  </button>
+  <noscript><p class="qo-hero-noscript">Search needs JavaScript. You can still browse every topic from the sections below.</p></noscript>
+</section>
+
+{%- assign qo_start_title = "Getting started" -%}
+{%- assign qo_start_pages = site.html_pages | where: "parent", qo_start_title -%}
+<section class="qo-start" aria-labelledby="qo-start-title">
+  <div class="qo-start-intro">
+    <p class="qo-kicker">New here?</p>
+    <h2 class="qo-start-title no_anchor" id="qo-start-title">Start with the basics</h2>
+    <p class="qo-start-text">Set up QuoteOwl and send your first quote. Follow these in order.</p>
+    <a class="qo-button" href="{{ '/docs/getting-started/' | relative_url }}">Open Getting started {% include qo-icon.html name="arrow" %}</a>
+  </div>
+  {%- if qo_start_pages.size > 0 -%}
+  <ol class="qo-start-steps">
+    {%- assign qo_shown = 0 -%}
+    {%- for qo_i in (1..40) -%}
+      {%- if qo_shown >= 4 -%}{%- break -%}{%- endif -%}
+      {%- assign qo_hits = qo_start_pages | where: "nav_order", qo_i -%}
+      {%- for qo_p in qo_hits -%}
+        {%- if qo_shown < 4 -%}
+        {%- assign qo_shown = qo_shown | plus: 1 -%}
+        <li class="qo-start-step">
+          <a href="{{ qo_p.url | relative_url }}">
+            <span class="qo-start-step-number" aria-hidden="true">{{ qo_shown }}</span>
+            <span class="qo-start-step-body">
+              <span class="qo-start-step-title">{{ qo_p.title }}</span>
+              {%- if qo_p.description -%}<span class="qo-start-step-desc">{{ qo_p.description }}</span>{%- endif -%}
+            </span>
+          </a>
+        </li>
+        {%- endif -%}
+      {%- endfor -%}
+    {%- endfor -%}
+  </ol>
+  {%- endif -%}
+</section>
+
+<section class="qo-sections" aria-labelledby="qo-sections-title">
+  <h2 class="qo-sections-title no_anchor" id="qo-sections-title">Browse by topic</h2>
+  <ul class="qo-cards">
+    {%- for qo_s in site.data.sections -%}
+      {%- assign qo_url = "/docs/" | append: qo_s.slug | append: "/" -%}
+      {%- assign qo_page = site.html_pages | where: "url", qo_url | first -%}
+      {%- assign qo_title = qo_page.title | default: qo_s.title -%}
+      {%- assign qo_count = site.html_pages | where: "parent", qo_title | size -%}
+      <li class="qo-card">
+        <a class="qo-card-link" href="{{ qo_url | relative_url }}">
+          <span class="qo-card-icon">{% include qo-icon.html name=qo_s.icon %}</span>
+          <span class="qo-card-title">{{ qo_title }}</span>
+          {%- if qo_page.description -%}<span class="qo-card-desc">{{ qo_page.description }}</span>{%- endif -%}
+          <span class="qo-card-meta">{% if qo_count == 1 %}1 article{% elsif qo_count > 1 %}{{ qo_count }} articles{% else %}Browse{% endif %} {% include qo-icon.html name="arrow" %}</span>
+        </a>
+      </li>
+    {%- endfor -%}
+  </ul>
+</section>
+
+{{ content }}
+
+<section class="qo-more" aria-labelledby="qo-more-title">
+  <h2 class="qo-more-title no_anchor" id="qo-more-title">Looking for something else?</h2>
+  <ul class="qo-more-list">
+    <li><a href="{{ '/docs/troubleshooting/' | relative_url }}"><strong>Something not working?</strong><span>Check Troubleshooting and FAQ.</span></a></li>
+    <li><a href="{{ '/beta/' | relative_url }}"><strong>On the beta channel?</strong><span>See which articles cover beta features.</span></a></li>
+    <li><a href="https://quoteowl.tech"><strong>About QuoteOwl</strong><span>Visit quoteowl.tech.</span></a></li>
+  </ul>
+</section>
+
+</div>

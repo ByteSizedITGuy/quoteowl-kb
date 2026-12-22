@@ -1,0 +1,38 @@
+// QuoteOwl Help Center: values shared by the light and dark schemes.
+// Kept compatible with the Sass version GitHub Pages uses: no min(), max()
+// or clamp() with mixed units, no module system.
+
+$body-font-family: system-ui, -apple-system, "Segoe UI", roboto, "Helvetica Neue", arial, sans-serif, "Segoe UI Emoji";
+$mono-font-family: ui-monospace, "SFMono-Regular", "Cascadia Mono", menlo, consolas, monospace;
+$body-line-height: 1.5;
+$content-line-height: 1.65;
+$body-heading-line-height: 1.25;
+$border-radius: 6px;
+
+// Brand palette (the same greys, indigo and amber as quoteowl.tech).
+$qo-gray-50: #f9fafb;
+$qo-gray-100: #f3f4f6;
+$qo-gray-200: #e5e7eb;
+$qo-gray-300: #d1d5db;
+$qo-gray-400: #9ca3af;
+$qo-gray-500: #6b7280;
+$qo-gray-600: #4b5563;
+$qo-gray-700: #374151;
+$qo-gray-800: #1f2937;
+$qo-gray-900: #111827;
+$qo-gray-950: #030712;
+$qo-indigo-50: #eef2ff;
+$qo-indigo-100: #e0e7ff;
+$qo-indigo-200: #c7d2fe;
+$qo-indigo-300: #a5b4fc;
+$qo-indigo-400: #818cf8;
+$qo-indigo-500: #6366f1;
+$qo-indigo-600: #4f46e5;
+$qo-indigo-700: #4338ca;
+$qo-indigo-900: #312e81;
+$qo-indigo-950: #1e1b4b;
+$qo-amber-400: #fbbf24;
+$qo-amber-500: #f59e0b;
+
+$qo-radius-lg: 12px;
+$qo-prose-width: 41rem;

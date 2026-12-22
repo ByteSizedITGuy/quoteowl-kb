@@ -1,11 +1,28 @@
 title: QuoteOwl Help Center
+tagline: Guides and answers for QuoteOwl
 description: Guides and answers for QuoteOwl, the quoting plugin for managed service providers.
+lang: en
+permalink: pretty
 remote_theme: just-the-docs/just-the-docs@v0.10.1
 plugins:
   - jekyll-remote-theme
   - jekyll-seo-tag
-color_scheme: light
+  - jekyll-sitemap
+
+# Look. The two colour schemes live in _sass/color_schemes/. The dark one is
+# switched on by the reader's choice (see _includes/head_custom.html).
+color_scheme: quoteowl
+favicon_ico: "/favicon.ico"
+
 search_enabled: true
+search:
+  heading_level: 2
+  previews: 3
+  preview_words_before: 4
+  preview_words_after: 12
+  button: true
+  focus_shortcut_key: "k"
+
 heading_anchors: true
 aux_links:
   "QuoteOwl website":
@@ -13,10 +30,18 @@ aux_links:
 aux_links_new_tab: true
 back_to_top: true
 back_to_top_text: "Back to top"
-footer_content: "Copyright &copy; ROI Technology Inc."
+
+# Picture used when a page is shared as a link.
+defaults:
+  - scope:
+      path: ""
+    values:
+      image: /assets/images/apple-touch-icon.png
+
 exclude:
   - README.md
   - CONTRIBUTING.md
   - Gemfile
   - Gemfile.lock
   - vendor
+  - node_modules
