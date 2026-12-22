@@ -10,6 +10,6 @@ Guides for setting up and using QuoteOwl, the WordPress quoting plugin for manag
 
 This help center is new and articles are being added. Use the search box above or pick a topic:
 
-- [Getting started]({% link docs/getting-started/index.md %})
-- [Building and sending quotes]({% link docs/quotes/index.md %})
-- [Integrations]({% link docs/integrations/index.md %})
+- [Getting started]({{ "/docs/getting-started/" | relative_url }})
+- [Building and sending quotes]({{ "/docs/quotes/" | relative_url }})
+- [Integrations]({{ "/docs/integrations/" | relative_url }})
