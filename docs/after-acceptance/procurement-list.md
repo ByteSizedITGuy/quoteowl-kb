@@ -1,0 +1,128 @@
+---
+title: The procurement list
+parent: After a quote is accepted
+nav_order: 20
+description: Find, filter and archive procurement orders, and act on an order's client tracker straight from the list.
+---
+
+# The procurement list
+
+Every accepted quote gets a procurement order: your to-do list for buying, receiving and delivering what the client agreed to. The procurement list shows all of them.
+
+Go to **Procurement**, under **Fulfilment** in the QuoteOwl menu. The page is headed **Procurement Orders**.
+
+## Before you start
+
+You need the QuoteOwl **Admin** role. Managers and reps do not see **Procurement** or **Vendors**.
+
+## The badge on the menu
+
+The number beside **Procurement** in the menu counts things that need attention. The dashboard shows the same counts in a box headed **Procurement Actions Needed**:
+
+- "N items need tracking": external vendor items that are more than three days old, have no tracking number and have not arrived.
+- "N items overdue": items whose latest estimated arrival date has passed with no actual delivery date.
+- "N sync errors": quotes with a failed invoice or estimate push that has not succeeded since. Only pushes of the single invoice strategy and pushes by hand are counted. A failed split billing push is not counted here. Find those with **Sync errors only**.
+
+Items on orders that are complete, cancelled or archived are not counted. When there is nothing to do, the dashboard reads "Procurement: All clear".
+
+## List View and By Vendor
+
+- **List View** shows one row per order.
+- **By Vendor** groups items by vendor: "{Vendor name} (N items across M orders)". Click a vendor to see its items with the columns **Item Name**, **Qty**, **Type**, **Status**, **Tracking #** and **Vendor Order #**. Use it to place one purchase with a vendor for several clients. This view is read-only and lists only items marked as external vendor items. See [Vendors]({{ "/docs/after-acceptance/vendors/" | relative_url }}).
+
+## Find an order
+
+- **Search** by client name, quote title, or the reference of an order entered by hand. Search does not match order numbers or item names.
+- **Status** filter: the order statuses.
+- **Payment** filter: **Unpaid**, **Partial** or **Paid**. An order matches when either its one-time or its recurring side has that status.
+- **Tracker** filter: **No tracker**, **Tracker active**, **Tracker hidden** or **Tracker superseded**.
+- **One-Time** and **Recurring** chips: orders with at least one item of that kind.
+- **Sync errors only**: orders whose push to Syncro failed.
+
+The list shows 25 orders per page, newest first.
+
+## Order statuses
+
+| Status | Meaning |
+|---|---|
+| **Pending** | Nothing started yet. Every new order starts here. |
+| **In Progress** | You are working on it. |
+| **Partially Complete** | Some of it is done. |
+| **Complete** | Finished. |
+| **Cancelled** | Not going ahead. Cancelling hides the order's client tracker. |
+
+{: .important }
+You set an order's status yourself, on the order page. QuoteOwl never changes it. Item statuses do not roll up into the order status, and the order status does not change its items.
+
+## Open, Complete and Archived tabs
+{% include beta.html since="1.22.53" %}
+
+| Tab | Holds |
+|---|---|
+| **Open** (default) | Orders that are **Pending**, **In Progress** or **Partially Complete** |
+| **Complete** | Orders that are **Complete** or **Cancelled** |
+| **Archived** | Archived orders of any status |
+
+On the stable release the list has no tabs. A status filter that starts on **Open Orders** does the same job, and the order number is the link to the order.
+
+## What each row shows
+{% include beta.html since="1.22.53" %}
+
+| Column | Shows |
+|---|---|
+| **Order** | The order number and the quote's title. Click it to open the order. Under it are a **Quote** link to the quote and the number of items. An order entered by hand shows a **No quote** label and its reference. |
+| **Client** | The client's company name. |
+| **Status** | The order status. |
+| **Payment** | **OT:** the one-time payment status and **RC:** the recurring payment status, each shown only when the order has items of that kind. |
+| **Tracker** | **No tracker**, or **Active**, **Hidden** or **Superseded**, with how often the client opened it and any pay button clicks. |
+| **Sync** | A green check when the quote was pushed to Syncro, an amber dot when no push is recorded yet, a red cross when a push failed and has not succeeded since, and a grey dash for an order with no quote. |
+| **Updated** | The date of the last change. |
+
+## Actions on a row
+{% include beta.html since="1.22.53" %}
+
+Each row ends with icon buttons. Hover over one to read its label.
+
+- **Open order** opens the order page.
+- **Preview the client tracker** opens the tracker as the client sees it. Shown while the tracker is active.
+- **Copy the client tracker link** copies the link so you can paste it into your own message. Shown while the tracker is active.
+- **Send the tracker email** opens the send dialog. Shown while the tracker is active.
+- **Hide the client link** closes the tracker link after you confirm. The order itself is unchanged.
+- **Show the client link again** reopens a hidden tracker link. Not available on an archived order.
+- **Archive order** or **Restore order**.
+
+## Archive and restore orders
+{% include beta.html since="1.22.53" %}
+
+Archive an order to clear it out of your working lists without deleting anything.
+
+1. On the order's row, click **Archive order**.
+2. Confirm with **Archive order**.
+
+What archiving does:
+
+- The order moves to the **Archived** tab and keeps its status.
+- Its client tracker link is hidden, so the client sees "Order Status Unavailable". While the order is archived nothing can show the link.
+- The nightly payment check skips it. Opening the order still refreshes its payment status.
+- It leaves the **By Vendor** view and the items-to-do counts.
+
+To bring an order back, open the **Archived** tab, click **Restore order** and confirm. The order returns to **Open** or **Complete**. Its tracker link is shown again only if archiving is what hid it. A link you hid yourself stays hidden.
+
+{: .note }
+You archive and restore from the list. The order page has no archive button.
+
+## Act on several orders at once
+{% include beta.html since="1.22.53" %}
+
+1. Tick the box on each row, or tick the box in the header to select the page.
+2. Click **Archive Selected** or **Hide Client Links**. On the **Archived** tab the button is **Restore Selected**.
+3. Confirm.
+
+Only orders whose state actually changes are touched. The result tells you how many were already in that state. The selection is cleared when you change page, tab or filter.
+
+## Related
+
+- [A procurement order]({{ "/docs/after-acceptance/procurement-order/" | relative_url }})
+- [Create a procurement order without a quote]({{ "/docs/after-acceptance/procurement-order-without-quote/" | relative_url }})
+- [Item statuses]({{ "/docs/after-acceptance/item-statuses/" | relative_url }})
+- [Payment status]({{ "/docs/after-acceptance/payment-status/" | relative_url }})

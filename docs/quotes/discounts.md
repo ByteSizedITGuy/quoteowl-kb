@@ -1,0 +1,141 @@
+---
+title: Discounts
+parent: Building and sending quotes
+nav_order: 16
+description: Discount a single line by a percentage, an amount or a quantity tier, discount a whole section, and protect items that must never be discounted.
+---
+
+# Discounts
+
+QuoteOwl has two places to put a discount: on a **line**, and on a **section**. This article explains each kind, shows the arithmetic, and lists where discounts are not allowed.
+
+For contract-length discounts, see [Term pricing sections]({{ "/docs/quotes/term-pricing/" | relative_url }}). To take a fixed amount off the whole quote, see [Credit lines]({{ "/docs/quotes/credit-lines/" | relative_url }}).
+
+## Line discounts
+
+1. On the line, click the dash under **Discount**.
+2. Choose the type.
+3. Type the value. For **Tiered**, set up the tiers in the window that opens.
+
+The line shows the discounted price per unit beside the discount, and the line total updates.
+
+| Type | What it does | Formula |
+|---|---|---|
+| **% Off** | A percentage off the line. 0 to 100. | Qty × Price × (1 − %) |
+| **$ Off Line** | One amount off the whole line, whatever the quantity. | (Qty × Price) − Amount |
+| **$ Off Each Unit** | An amount off every unit. | Qty × (Price − Amount) |
+| **Tiered** | A percentage that depends on the quantity. | Qty × Price × (1 − tier %) |
+
+A line total never goes below $0.00.
+
+### $ Off Line and $ Off Each Unit are different
+
+The same number gives very different results, so check which one you picked.
+
+Three units at $425.00 with a value of 126:
+
+- **$ Off Line:** (3 × $425.00) − $126.00 = **$1,149.00**
+- **$ Off Each Unit:** 3 × ($425.00 − $126.00) = **$897.00**
+
+### Percentage example
+
+Ten licences at $30.00 with **% Off** of 15: 10 × $30.00 × 0.85 = **$255.00**.
+
+### Tiered discounts
+
+A tiered discount gives a bigger percentage for a bigger quantity.
+
+1. Choose **Tiered**. The **Tiered Discount** window opens.
+2. Add a row for each tier with a **Min Qty** and a **Rate (%)**. The **Effective Price** column shows the price per unit at that tier.
+3. Click **Save**.
+
+Rules:
+
+- Up to 10 tiers.
+- **Min Qty** is a whole number, 1 or more, and each tier needs a different one.
+- **Rate** is from 0 up to, but not including, 100.
+- The tier that applies is the one with the highest **Min Qty** that the quantity reaches. Its rate applies to the **whole line**, not just the units above the threshold.
+- A quantity below the lowest tier gets no discount.
+
+Example: a $20.00 licence with tiers of 10% from 10 units and 20% from 25 units.
+
+| Quantity | Tier | Line total |
+|---|---|---|
+| 5 | None | 5 × $20.00 = $100.00 |
+| 10 | 10% | 10 × $20.00 × 0.90 = $180.00 |
+| 30 | 20% | 30 × $20.00 × 0.80 = $480.00 |
+
+If the client can adjust the quantity, the tier changes as they do.
+
+## Section discounts
+
+A section discount takes a percentage or an amount off the items in one section.
+
+1. On the section header, click **Edit section**.
+2. Under **Discount**, choose **% Off** or **$ Off**.
+3. Type the value.
+4. Optionally type a label, for example "Multi-Year Discount". The client sees it.
+5. Click **Save**.
+
+### Which items a section discount reaches
+
+A section discount applies only to items in that section that:
+
+- are **not** marked **Fixed Price**,
+- do **not** already have a discount of their own, and
+- are not deposits.
+
+Items the client has switched off take no share of it.
+
+### How it is shared
+
+- **% Off:** each eligible item is reduced by that percentage.
+- **$ Off:** the amount is shared across the eligible items in proportion to their line totals. The discount can never be more than those items add up to.
+
+Example: a section has three items and a **$ Off** discount of $100.00.
+
+| Item | Line total | Eligible? | Share | After |
+|---|---|---|---|---|
+| Firewall | $600.00 | Yes | $60.00 | $540.00 |
+| Switch | $400.00 | Yes | $40.00 | $360.00 |
+| Licence (Fixed Price) | $200.00 | No | — | $200.00 |
+
+The section goes from $1,200.00 to **$1,100.00**.
+
+With **% Off** of 10 instead, the firewall becomes $540.00, the switch $360.00 and the licence stays at $200.00.
+
+## Fixed-price items
+
+Some things must never be discounted: pass-through licences, for example.
+
+- **On a quote:** open the line's **Item options** and tick **Fixed price (no discounts)**. The line shows a **Fixed Price** badge.
+- **In the catalog:** a product can be marked as discount exempt, so every line made from it starts as **Fixed Price**. See [Settings and administration]({{ "/docs/settings/" | relative_url }}).
+
+A fixed-price item ignores every discount: its own, a term discount and a section discount. It is a guard rail, not a lock. Click **Unlock** on the badge to allow discounts on that line for this quote.
+
+## What the client sees
+
+- On a discounted item, the original total is struck through beside the price they pay.
+- A section discount is shown on the section, with your label if you gave one.
+- The quote's totals show the **Discount Savings**. You can show this as one line or as separate one-time and recurring lines. See [Display options for the client page]({{ "/docs/quotes/client-page-display-options/" | relative_url }}).
+- The PDF shows the same struck-through figures and a savings row.
+
+## Where discounts are not allowed
+
+| Place | Rule |
+|---|---|
+| Term pricing sections | No section discount. Set the percentage beside each term. Line discounts are allowed and are applied before the term discount. |
+| Projects and phases | No section discount. Lower the rates, hours or prices. |
+| Vendor-billed lines | No discount of any kind. |
+| Credit lines | No discount applies to a credit. |
+| Fixed-price items | No discount until you unlock the line. |
+
+## Discounts and approvals
+
+Your administrator can set a maximum discount, overall or per product category. A line priced further below its catalog price than that limit shows a warning, and the quote will need internal approval before it can be finalized. A low margin can trigger approval too. See [Approvals]({{ "/docs/quotes/approvals/" | relative_url }}).
+
+## Related
+
+- [Term pricing sections]({{ "/docs/quotes/term-pricing/" | relative_url }})
+- [Credit lines]({{ "/docs/quotes/credit-lines/" | relative_url }})
+- [Margin, cost and who can see them]({{ "/docs/quotes/margin-and-cost/" | relative_url }})

@@ -1,0 +1,73 @@
+---
+title: Password protection and view limits
+parent: Building and sending quotes
+nav_order: 29
+description: Protect a quote with a password, or limit how many times its link can be opened.
+---
+
+# Password protection and view limits
+
+The client link opens a quote without a login, which is convenient but means anyone holding the link can read it. For a sensitive quote you can add a password, a limit on the number of views, or both.
+
+Both are set in the **Security** part of **Quote Settings & Enhancements**, while the quote is a **Draft**. After the quote is finalized they are fixed; revise the quote to change them.
+
+## Password protect a quote
+
+1. In **Security**, tick **Password protect this quote**.
+2. Type a password of at least 4 characters, or click **Generate Random** to have one made for you.
+3. Save the quote.
+4. Give the password to the client separately from the link: by phone or text message, not in the same email.
+
+To change the password on a draft, type a new one. Leaving the box blank keeps the current password.
+
+### What the client sees
+
+Opening the link shows a page headed "This proposal is password-protected" that asks for the password provided by your company. After the correct password, the quote opens. A wrong password shows "Incorrect password. Please try again." After several wrong attempts the page asks them to wait a moment before trying again.
+
+The password also applies to the review link.
+
+{: .note }
+QuoteOwl does not show you the password again after you save it. Note it down when you set it. On the **Quotes** list, a padlock beside the title marks a password-protected quote.
+
+## Limit the number of views
+
+1. In **Security**, find **View Limit**.
+2. Untick **Unlimited** and type a number from 1 to 9999.
+3. Save the quote.
+
+Each time the client link is opened counts as one view. When the limit is reached, the link stops showing the quote.
+
+### What the client sees
+
+Past the limit, the link shows a page headed "Proposal Unavailable": "This proposal is no longer available for viewing. Please contact (your company) if you need access."
+
+### What does not count
+
+- Your own **Preview**.
+- Opening the client link while you are signed in to WordPress as a QuoteOwl user.
+- Opens of the **review link**.
+- Views you have untracked in the quote's activity. See [Activity and view tracking]({{ "/docs/quotes/activity-and-view-tracking/" | relative_url }}).
+
+On the **Quotes** list, an eye badge such as **3/5** shows views used against the limit.
+
+{: .warning }
+A client who opens the quote on their phone, then their laptop, then shows a colleague has used three views. Set the limit with room to spare, or a genuine buyer will be locked out. If that happens, revise the quote with a higher limit and send the new version.
+
+## The default view limit
+
+An administrator can set a **Default View Limit** for new quotes under **Settings**. A quote starts with that limit and you can change it on the draft. See [Settings and administration]({{ "/docs/settings/" | relative_url }}).
+
+## Revisions keep the protection
+
+When you revise a quote, the new version starts with the same password and view limit, and you can change them on the draft.
+
+## Other ways a link stops working
+
+- The quote **expires**. See [Expiry]({{ "/docs/quotes/expiry/" | relative_url }}).
+- You **archive** the quote. See [Archive and restore quotes]({{ "/docs/quotes/archive-and-restore/" | relative_url }}).
+- You send a **later version**. See [Revise a quote]({{ "/docs/quotes/revise-a-quote/" | relative_url }}).
+
+## Related
+
+- [Send a quote]({{ "/docs/quotes/send-a-quote/" | relative_url }})
+- [Activity and view tracking]({{ "/docs/quotes/activity-and-view-tracking/" | relative_url }})

@@ -1,0 +1,123 @@
+---
+title: Quote defaults
+parent: Settings and administration
+nav_order: 3
+description: Set how long quotes stay open and how totals, savings, item cards, notes, attachments and view limits start out on every new quote.
+---
+
+# Quote defaults
+
+Quote defaults are the starting values every new quote gets. Set them once so your team does not have to set them quote by quote. Almost all of them can still be changed on an individual quote in the builder.
+
+All of these are on **QuoteOwl → Settings → Quotes**. Each card has its own **Save** button.
+
+## Before you start
+
+You have the QuoteOwl **Admin** role.
+
+{: .note }
+A default never changes a quote that has already been sent. Each section below says whether it also leaves existing drafts alone.
+
+## Quote Validity
+
+How long a new quote stays open.
+
+1. In the **Quote Validity** card, enter a whole number in **Valid for (days)**.
+2. Click **Save**.
+
+- The default is **30** days. The largest value is 730.
+- Enter **0** if your quotes never expire.
+- The period is counted from the quote's issue date, not from the day it was typed in. If you backdate a quote's issue date, its expiry moves with it, unless you set the expiry date by hand.
+- Changing the period does not affect quotes that already exist.
+- A quote's own **Expires** date can be changed in the builder until the quote is finalized.
+
+**What your client sees:** the expiry date is shown on the quote page and on the PDF. A quote stays open through the end of its expiry day. After that the client link shows a notice that the quote has expired, without the quote or its prices, and the quote cannot be accepted. To offer it again, revise the quote.
+
+## Totals Shown to the Client
+
+How a quote presents what the client pays.
+
+| Option | The client sees |
+|---|---|
+| **One combined total (First Month Total)** | One combined figure, labelled as the first month's total. |
+| **Split: due at signing, then monthly from go-live** | The deposit (or the whole one-time total, if there is no deposit) as due at signing, any remaining one-time balance as due at go-live, and the monthly charge from go-live. |
+
+This changes the display only. Invoicing is the same either way. Each quote can choose differently in the builder. Changing the default does not affect quotes already sent.
+
+## Discount Savings Shown to the Client
+
+How a new quote shows what the client saves through discounts. Choose under **Default for new quotes**:
+
+| Option | The client sees |
+|---|---|
+| **One line: total discount savings** | One savings figure. |
+| **Two lines: one-time savings and recurring savings** | What they save on one-time charges and on monthly charges, separately. |
+
+Only discounts you chose to show the client are counted. Display only: prices and invoices are unchanged. Each quote can change this in the builder until it is sent. New quotes start with the default; existing quotes keep their own setting.
+
+## Item Cards on the Client Page
+
+How a new quote lays out its item cards on a wide screen. Choose under **Default for new quotes**:
+
+- **Two cards per row**
+- **One full-width card per row**
+
+On a phone, and on paper, every card is full width either way. Each quote, and each section within a quote, can change this in the builder until the quote is sent. New quotes start with the default; existing quotes keep their own setting.
+
+## Quote Attachments
+
+{% include beta.html since="1.22.54" %}
+
+How large the files attached to a quote may be. A quote can carry up to 5 files.
+
+| Field | Default | Largest allowed |
+|---|---|---|
+| **Largest single file (MB)** | 10 | 25 |
+| **Total per quote (MB)** | 25 | 100 |
+
+1. Enter whole numbers of megabytes. The per-quote total cannot be smaller than the per-file limit.
+2. Click **Save**.
+
+- A changed limit applies to the next upload. Files already attached stay.
+- If your server accepts smaller uploads than the per-file limit you set, the card says so. Larger files are then refused by the server before QuoteOwl sees them; ask your host to raise the upload limit.
+- The card also explains how attached files are kept private on your server. If it shows a step for your web server, follow it.
+
+**What your client sees:** files you mark as downloadable by the client are listed as links on the quote page. Attachments are never sent by email.
+
+## Note Under Totals
+
+A short note shown under the totals when a quote has both one-time and monthly charges, for example to explain when monthly billing starts.
+
+1. In the **Note Under Totals** card, type the note in **Default note** (up to 500 characters).
+2. Click **Save**.
+
+Leave it blank to show no note. Each quote can use its own wording instead. Changing the default does not affect quotes already sent.
+
+## Security Defaults: the view limit
+
+A view limit is the number of times a quote's client link can be opened. Once the limit is reached, the link stops showing the quote.
+
+1. In the **Security Defaults** card, enter a number in **Default View Limit**, or click a preset: **Unlimited**, **10**, **25** or **50**.
+2. Click **Save Settings**.
+
+Set **0** or **Unlimited** for no limit. New quotes start with this limit. The limit of a single quote can be changed in the builder, where you can also set a viewer password for that quote.
+
+{: .warning }
+Every opening of the client link counts, including the client reopening it from their email and forwarding it to colleagues. A low limit can lock a genuine client out. If you use one, tell your team how to raise it on a quote. Use the **Review link** or **Preview**, not the client link, when you want to look at a quote yourself: those do not count.
+
+## Defaults set elsewhere
+
+| Default | Where |
+|---|---|
+| Light or dark client pages | [Client page theme]({{ "/docs/settings/client-page-theme/" | relative_url }}) |
+| Cost Summary display | [Cost Summary categories and defaults]({{ "/docs/settings/cost-summary-settings/" | relative_url }}) |
+| Reminder emails | [Follow-up reminders]({{ "/docs/settings/follow-up-reminders/" | relative_url }}) |
+| Terms | [Terms and conditions]({{ "/docs/settings/terms-and-conditions/" | relative_url }}) |
+| Extra acceptance fields | [Acceptance form fields]({{ "/docs/settings/acceptance-form-fields/" | relative_url }}) |
+| Approval rules | [Pricing governance]({{ "/docs/settings/pricing-governance/" | relative_url }}) |
+
+## Related
+
+- [Building and sending quotes]({{ "/docs/quotes/" | relative_url }})
+- [What your client sees]({{ "/docs/client-experience/" | relative_url }})
+- [A tour of the Settings screen]({{ "/docs/settings/settings-tour/" | relative_url }})

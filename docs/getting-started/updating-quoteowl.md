@@ -1,0 +1,89 @@
+---
+title: Updating QuoteOwl and release channels
+parent: Getting started
+nav_order: 13
+description: Install QuoteOwl updates, check for a new version on demand, and choose between the stable and beta channels.
+---
+
+# Updating QuoteOwl and release channels
+
+QuoteOwl updates arrive through the normal WordPress update screen, like any other plugin. This article explains how to install them, how to check on demand, and what the release channels mean.
+
+## Before you start
+
+- A license key is saved. Without one, the site does not check for updates. See [Entering your license key]({{ "/docs/getting-started/license-key/" | relative_url }}).
+- You have the QuoteOwl **Admin** role for the QuoteOwl settings, and you are a WordPress Administrator for installing the update.
+
+## Install an update
+
+1. In WordPress, go to **Dashboard → Updates** (or **Plugins**).
+2. When a QuoteOwl update is listed, update it as you would any plugin.
+3. Afterwards, go to **Settings → Permalinks** in WordPress and click **Save Changes**.
+4. Clear any page cache or CDN cache.
+5. Reload QuoteOwl in your browser.
+
+QuoteOwl looks for a new version twice a day, so an update can take up to twelve hours to show by itself.
+
+{: .tip }
+Take a backup of your WordPress site before any plugin update, and a [settings snapshot]({{ "/docs/settings/settings-snapshots/" | relative_url }}) in QuoteOwl.
+
+## Check for an update now
+
+1. Go to **QuoteOwl → Settings → System**.
+2. In the **Updates** card, under **Check for Updates**, click **Check Now**.
+
+You see one of:
+
+- **Update available: v(new) (currently v(yours)). Go to Dashboard → Updates to install.**
+- **You're on the latest version (v(yours)).**
+
+The WordPress **Dashboard → Updates** screen's own check also asks QuoteOwl to look again.
+
+## Release channels
+
+A channel decides which releases your site is offered.
+
+| Channel | What you get |
+|---|---|
+| **Stable** | Production-ready releases. Recommended for all users. |
+| **Beta** | Pre-release builds with new features still being tested. |
+
+The **Updates** card shows your **Current Channel**.
+
+### What the channels mean in practice
+
+- Stable and beta are separate lines of releases. A feature normally appears on beta first and reaches stable later.
+- In this help center, anything that is only on the beta channel so far carries a **Beta** marker with the version it first appeared in. If your site is on stable and a screen does not match an article, check for that marker.
+- A beta site also receives newer stable releases.
+- On beta you see a warning in the card: **You are on the beta channel. This version may contain new features that are still being tested. Use caution when entering live client data.**
+
+### Change channel
+
+1. Go to **QuoteOwl → Settings → System**.
+2. Under **Select Channel**, choose **Stable** or **Beta**.
+3. Click **Save Channel**. You see **Update channel saved successfully.**
+4. Click **Check Now** to see what the new channel offers.
+
+A channel marked **(not available on your license)** cannot be selected. If you want that channel, contact QuoteOwl support.
+
+{: .warning }
+Moving from beta back to stable does not downgrade the plugin. Your site stays on the version it has until the stable channel has a release with a higher version number. When the site takes that release, features that were only in beta can disappear until they reach stable; your data stays. Do not install an older version by hand over a newer one.
+
+{: .important }
+Use **Stable** on the site you quote real clients from, unless you have a reason to test a specific new feature.
+
+## When an update needs a newer PHP
+
+A QuoteOwl release states the PHP version it needs. If your server is too old, WordPress does not offer that update. Ask your host to move the site to a current PHP version. See [Requirements]({{ "/docs/getting-started/requirements/" | relative_url }}).
+
+## After an update
+
+- If a notice in WordPress says a QuoteOwl database update did not complete, reload an admin page: QuoteOwl tries again by itself. If the notice stays, generate a [bug report]({{ "/docs/settings/bug-report/" | relative_url }}) and contact support.
+- If client links show "Page Not Found", save your permalinks again (step 3 above).
+- If the site seems to be running the old version, clear caches and ask your host to restart PHP.
+
+## Related
+
+- [Entering your license key]({{ "/docs/getting-started/license-key/" | relative_url }})
+- [Settings snapshots]({{ "/docs/settings/settings-snapshots/" | relative_url }})
+- [A tour of the Settings screen]({{ "/docs/settings/settings-tour/" | relative_url }})

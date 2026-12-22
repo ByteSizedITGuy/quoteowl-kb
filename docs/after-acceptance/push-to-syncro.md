@@ -1,0 +1,97 @@
+---
+title: Push an accepted quote to Syncro
+parent: After a quote is accepted
+nav_order: 10
+description: Bill an accepted quote in Syncro automatically or by hand, and choose between separate one-time and recurring invoices or a single invoice.
+---
+
+# Push an accepted quote to Syncro
+
+"Pushing" a quote means creating the billing records for it in Syncro. QuoteOwl can do this by itself when a client accepts, or you can do it by hand from the quote.
+
+## Before you start
+
+- QuoteOwl must be connected to Syncro. See [Connect QuoteOwl to Syncro]({{ "/docs/integrations/syncro-connect/" | relative_url }}).
+- The quote's client must be linked to a Syncro customer. A client that was synced or imported from Syncro already is.
+- Changing the automatic push settings needs the QuoteOwl **Admin** role.
+
+## Switch on automatic push
+
+Automatic push is off until you switch it on.
+
+1. Go to **Settings** and open the **Integrations** tab.
+2. In **Syncro Automation**, tick **Automatically push to Syncro when a quote is accepted**.
+3. Choose a **Push Strategy** (see below).
+4. Click **Save Settings**.
+
+From then on every accepted quote is billed in Syncro in the background, shortly after acceptance.
+
+## Choose a push strategy
+
+### Split billing (default, recommended)
+
+One Syncro invoice for the one-time items and a second Syncro invoice for the recurring items. A side with nothing to bill creates nothing.
+
+Under **Split billing**, choose how the invoices are created:
+
+- **Create the invoices directly** (default). One invoice per side and no estimate.
+- **Create an estimate first, then convert it.** Each side gets a Syncro estimate that is then converted to an invoice, so an estimate stays on record. If something fails part-way, the estimate is left in Syncro for you to finish or delete.
+
+Both invoices are linked to the quote's procurement order, so QuoteOwl can track whether they are paid. See [Payment status]({{ "/docs/after-acceptance/payment-status/" | relative_url }}).
+
+{: .important }
+Split billing creates invoices only. It does not create a Syncro ticket, and the **Create Estimate**, **Create Invoice** and **Create Ticket** boxes do not apply to it. Those boxes belong to the **Single invoice** strategy.
+
+### Single invoice
+
+One record holding all items, one-time and recurring together. Use it if your workflow depends on one Syncro invoice per quote.
+
+With this strategy, tick what you want created for each accepted quote:
+
+- **Create Invoice**: one invoice with every billable line.
+- **Create Estimate**: one estimate with the same lines.
+- **Create Ticket**: one ticket. Its subject comes from **Ticket Subject Template**, which starts as "Setup: {quote_title}" and can use `{quote_title}`, `{client_name}` and `{quote_id}`. The ticket holds a private note listing the accepted lines and totals.
+
+If you tick none of them, nothing is pushed.
+
+## Override automatic push for one quote
+
+On a saved quote, the quote builder has an **Auto-push** dropdown:
+
+| Choice | Effect |
+|---|---|
+| **Auto-push: Default** | Follow the setting. |
+| **Auto-push: Skip** | Never push this quote automatically. |
+| **Auto-push: Force** | Push this quote automatically even when automatic push is off. |
+
+The override only affects the automatic push. You can still push by hand.
+
+## Push by hand
+
+Use this when automatic push is off, or to create an extra record such as a ticket.
+
+1. Open the accepted quote in the quote builder.
+2. In the action bar, click **Push to Syncro**.
+3. Choose **Invoice**, **Estimate** or **Ticket**.
+4. Click **Push to Syncro**.
+
+On success the dialog shows the new record's ID and an **Open in Syncro** link. The dialog's **Push History** lists earlier pushes for the quote.
+
+{: .warning }
+A push by hand always creates **one** record holding all billable lines, whatever your push strategy is. If the quote was already billed by the automatic push, an **Invoice** pushed by hand creates a second invoice and bills the client twice. Check the Syncro Push Log and the customer in Syncro first.
+
+{: .note }
+An invoice pushed by hand is not linked to the procurement order. To track its payment, link it on the order. See [Payment status]({{ "/docs/after-acceptance/payment-status/" | relative_url }}).
+
+If you push the same kind of record by hand twice, the dialog warns "A {type} was already pushed on {date}. Pushing again will create a duplicate."
+
+## Pushing twice automatically
+
+The automatic push does not repeat itself. A side or record that QuoteOwl already created successfully is skipped.
+
+## Related
+
+- [What is billed in Syncro]({{ "/docs/after-acceptance/what-is-billed-in-syncro/" | relative_url }})
+- [Push status, failures and Retry]({{ "/docs/after-acceptance/syncro-push-status-and-retry/" | relative_url }})
+- [The default Syncro item for custom lines]({{ "/docs/after-acceptance/default-syncro-item/" | relative_url }})
+- [What QuoteOwl does with Syncro]({{ "/docs/integrations/syncro-overview/" | relative_url }})

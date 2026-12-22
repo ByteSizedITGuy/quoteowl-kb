@@ -1,0 +1,85 @@
+---
+title: Content blocks and placeholders for consistency
+parent: Tips and tricks
+nav_order: 6
+description: Write your standard proposal content once and have each quote fill in the client's details automatically.
+---
+
+# Content blocks and placeholders for consistency
+
+Content blocks are the written parts of a quote: your summary, your approach, your service commitments. Write them once in your library, place them on any quote, and let placeholders fill in the client's details. This tip shows how to get consistent, personal-looking quotes without retyping.
+
+## Write blocks once, place them anywhere
+
+Create your blocks on the **Content Blocks** page. In the quote builder, the content block panel lists them under **Available Blocks**, with a search box. Add a block to the quote and choose its **Location**.
+
+QuoteOwl comes with starter blocks you can edit: an executive summary, your approach, a service level commitment, why choose us, and next steps.
+
+## Use placeholders instead of typing names
+
+A placeholder is a code in double curly braces. When the quote is finalized, each one is replaced with the real value. When you edit a placed block's text on a quote, type two opening braces to pick from a list.
+
+| Placeholder | Becomes |
+|---|---|
+| {% raw %}`{{client_name}}`{% endraw %} | The client's company name |
+| {% raw %}`{{contact_name}}`{% endraw %} | The client contact's name |
+| {% raw %}`{{company_name}}`{% endraw %} | The client's company name (the same value as the first) |
+| {% raw %}`{{quote_title}}`{% endraw %} | The quote's title |
+| {% raw %}`{{quote_number}}`{% endraw %} | The quote number |
+| {% raw %}`{{date_created}}`{% endraw %} | The quote's issue date |
+| {% raw %}`{{date_expires}}`{% endraw %} | The expiry date |
+| {% raw %}`{{total_monthly}}`{% endraw %} | The monthly total |
+| {% raw %}`{{total_onetime}}`{% endraw %} | The one-time total |
+| {% raw %}`{{grand_total}}`{% endraw %} | The grand total |
+| {% raw %}`{{msp_name}}`{% endraw %} | Your company name |
+| {% raw %}`{{msp_phone}}`{% endraw %} | Your phone number |
+| {% raw %}`{{msp_email}}`{% endraw %} | Your email address |
+
+Example: "This proposal for {% raw %}`{{client_name}}`{% endraw %} is valid until {% raw %}`{{date_expires}}`{% endraw %}."
+
+{: .tip }
+Use **Preview** to see the placeholders filled in before you send, and read each sentence through. A code that is mistyped, or that has no value for this quote (for example an expiry date on a quote with none), is replaced with nothing and leaves a gap in the sentence.
+
+## Tips
+
+### Put the personal touch at the top
+
+Place a short block in the **Overview** position that names the client and the contact. It is the first thing the client reads, above every price, and it makes a standard quote feel written for them.
+
+### Be careful with totals in prose
+
+The money placeholders are filled in when the quote is finalized, from the quote as offered. If the client then removes an optional item, the totals on the page change but the sentence you wrote does not.
+
+On a quote with choices, avoid sentences like "Your investment is {% raw %}`{{grand_total}}`{% endraw %}". Let the totals on the page speak. After acceptance the money placeholders show the accepted figures.
+
+### Use the four positions deliberately
+
+| Position | Good for |
+|---|---|
+| Overview | A greeting and a two-line summary |
+| Before the items | How to read the options that follow |
+| After the items | Service commitments, what is included |
+| Before the next steps | What happens after they accept |
+
+### Customize on the quote, not in the library
+
+You can edit a placed block's text for one quote without changing the library block. The panel marks such a block **Customized**. Use this for a client-specific paragraph; keep the library version generic.
+
+### Lock what must not change
+
+A block that carries wording you have had approved, such as a service level commitment, can be locked. A locked block can be placed on quotes but its text cannot be edited there.
+
+### Name blocks for yourself, title them for the client
+
+Each block has an internal name, used in your library and never shown to clients, and a client-facing heading that you can show or hide. File blocks under names that help you ("SLA, 1 year, v2") and give them headings that help the client ("Our service commitment").
+
+### Keep formatting simple
+
+Blocks support headings, bold and italic text, lists, quotations and links. That is deliberate: the same block has to read well on the client page, on a phone and in the PDF.
+
+## Related
+
+- [Content blocks, ROI figures and project timelines]({{ "/docs/client-experience/content-roi-and-projects/" | relative_url }})
+- [Templates and bundles for speed]({{ "/docs/tips/templates-and-bundles/" | relative_url }})
+- [A pre-send checklist]({{ "/docs/tips/pre-send-checklist/" | relative_url }})
+- [Building and sending quotes]({{ "/docs/quotes/" | relative_url }})

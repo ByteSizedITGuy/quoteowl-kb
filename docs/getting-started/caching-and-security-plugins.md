@@ -1,0 +1,80 @@
+---
+title: Caching, CDN and security plugins
+parent: Getting started
+nav_order: 9
+description: Exclude QuoteOwl's client pages from caching and keep security plugins from blocking them.
+---
+
+# Caching, CDN and security plugins
+
+Client quote pages and order tracker pages must be built fresh on every visit: QuoteOwl records each view, checks whether the quote is still open, and shows the client's own choices. A cached copy breaks all of that. If your site uses any kind of cache, set these exclusions before you send your first quote.
+
+You need this article if your site uses:
+
+- a caching plugin (for example WP Super Cache, W3 Total Cache or LiteSpeed Cache);
+- server-level caching from your host;
+- a CDN (for example Cloudflare or Sucuri);
+- a security plugin with a firewall.
+
+## What to exclude from caching
+
+Exclude these everywhere caching happens (the plugin, the host and the CDN):
+
+| Exclude | What it is |
+|---|---|
+| `/quote/*` | The client's quote page |
+| `/order-tracker/*` | The client's order tracker page |
+| QuoteOwl's own requests | The requests QuoteOwl's screens make while you and your client work. The in-product FAQ lists the exact pattern to exclude: go to **QuoteOwl → FAQ & Setup** and open **Caching & CDN Configuration**. |
+
+{: .important }
+Exclude by address pattern. QuoteOwl's links carry a hint asking not to be cached, but many caches ignore it.
+
+### Caching plugins
+
+Find the plugin's "never cache these pages" or "exclusions" setting and add the two page patterns and the pattern for QuoteOwl's own requests. The exact name of the setting differs between plugins.
+
+### Cloudflare
+
+Create cache rules that bypass the cache for:
+
+1. `yourdomain.com/quote/*`
+2. `yourdomain.com/order-tracker/*`
+3. QuoteOwl's own requests, using the pattern from the in-product FAQ.
+
+If you use Cloudflare's Automatic Platform Optimization for WordPress, these rules matter even more, because it caches whole pages.
+
+### Server-level caching
+
+If your host caches pages at server level, ask them to exclude the same three things.
+
+## Optimisation features that change the page
+
+Some plugins and CDN features rewrite every page on the site: combining scripts, delaying scripts, optimising images or hiding email addresses. QuoteOwl's client page is built to stand apart from your theme and plugins, but an aggressive optimiser can still alter it.
+
+If a client's quote page looks broken or shows content that should not be there:
+
+1. Add `/quote/*` to the optimisation plugin's exclusion list.
+2. In Cloudflare, switch off Rocket Loader, Auto Minify and Email Obfuscation for `/quote/*`.
+3. If you are not sure which plugin is responsible, deactivate optimisation plugins one at a time and reload the quote.
+
+## Security plugins and firewalls
+
+A security plugin that restricts the WordPress REST API, or a web application firewall, can block the requests QuoteOwl's screens rely on. The usual symptom is that QuoteOwl's admin screens fail to load data or to save.
+
+QuoteOwl checks for common security plugins. If it finds one, a line appears under the **System Health** row on the **Dashboard** with the plugin's name and what to do. In general: allow QuoteOwl's own requests in the security plugin or firewall (the in-product FAQ lists the exact pattern).
+
+## After an update
+
+- Go to **Settings → Permalinks** in WordPress and click **Save Changes**.
+- Clear your caches.
+- If the site still behaves like the old version after an update, ask your host to restart PHP. Some hosts keep compiled copies of plugin files until PHP restarts.
+
+## Tick it off
+
+The [Getting Started checklist]({{ "/docs/getting-started/getting-started-checklist/" | relative_url }}) has two items for this, **Caching plugin exclusions added** and **Reviewed CDN / cache exclusion rules**. You tick them yourself once the exclusions are in place.
+
+## Related
+
+- [Requirements]({{ "/docs/getting-started/requirements/" | relative_url }})
+- [Dashboard health indicators]({{ "/docs/settings/dashboard-health/" | relative_url }})
+- [Troubleshooting and FAQ]({{ "/docs/troubleshooting/" | relative_url }})

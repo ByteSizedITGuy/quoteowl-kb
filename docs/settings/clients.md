@@ -1,0 +1,94 @@
+---
+title: Clients
+parent: Settings and administration
+nav_order: 14
+description: Find a client, add a new one, upload their logo, see their quote history and mark a client as a reseller.
+---
+
+# Clients
+
+The **Clients** page lists the companies you quote for. Clients come from Syncro: QuoteOwl copies your Syncro customers in, and a client you add in QuoteOwl is created in Syncro first.
+
+## Before you start
+
+- Everyone with a QuoteOwl role can view the **Clients** page and add a client.
+- Running a sync, uploading a client logo and changing reseller settings need the **Admin** role.
+- Syncro must be connected to add or sync clients.
+
+## Find a client
+
+Go to **QuoteOwl → Clients**. Type in the search box to match the company name, the contact or the email address.
+
+The table shows the **Company**, **Contact**, **Email**, **Phone** and the number of **Quotes** for each client. Click the arrow at the end of a row to open the client's details.
+
+## Add a client
+
+1. Click **New client**.
+2. Enter the **Company name** (required), and the **Contact name**, **Email**, **Phone** and **Address** if you have them.
+3. Click **Search Syncro**. QuoteOwl looks in Syncro for customers with a similar name and lists them under **Existing Syncro customers**.
+4. Then either:
+   - click **Use this** beside the right match, to link the existing Syncro customer instead of making a second one. A close match is marked **Likely duplicate**; or
+   - if nothing matches, click **Create in Syncro**. QuoteOwl creates the customer in Syncro and adds it here.
+
+The **Create in Syncro** button stays locked until you have searched for the exact name you typed. If you change the name, search again. This is what prevents duplicate customers in Syncro.
+
+{: .note }
+If you see **Syncro isn't connected, so customers can't be created.**, connect Syncro first. See [Connecting Syncro and the first sync]({{ "/docs/getting-started/connecting-syncro/" | relative_url }}).
+
+If the customer already exists in Syncro, you often do not need this window at all: run a sync (**Sync customers from Syncro**, Admins), or search for them in the client box of the quote builder, which also looks in Syncro.
+
+## Change a client's details
+
+A client's name, contact, email, phone and address belong to Syncro. Change them in Syncro, then sync. The next sync also brings the change in by itself.
+
+{: .important }
+The quote email goes to the client's email address as it was when the quote was finalized. Correct a wrong address in Syncro and sync before you finalize. For a quote that is already finalized, revise it after fixing the address.
+
+## Client details
+
+Opening a row shows:
+
+- **Client Details:** the address and the client's Syncro ID.
+- **Client Logo:** see below.
+- **Reseller** (Admins): see below.
+- **Quote History:** every quote for this client, with its **Title**, **Status**, **MRR** (monthly total), **One-Time** total and **Date**. Click a title to open the quote. Click **+ New Quote** to start a quote for this client.
+
+A quote appears in the history only if you are allowed to see it.
+
+## Client logo
+
+A client's logo makes the quote look prepared for them.
+
+1. Open the client's row.
+2. Under **Client Logo**, click **Upload Logo** and choose the file.
+
+The file must be a PNG, JPEG or WebP image of 2 MB or less. To replace it click **Change Logo**; to take it away click the remove button and confirm **Remove logo?**
+
+**What your client sees:** their logo appears on the right of the quote header, beside their name, and on the PDF. It is shown whole, never cropped. Without a logo, the header shows their name alone.
+
+{: .note }
+A quote takes the logo when it is finalized. Upload the logo before finalizing; a quote already sent does not pick up a logo added later.
+
+## Resellers
+
+Use this if another company sells your services to its own customers and you bill that company.
+
+1. Open the reseller's row. Under **Reseller**, tick **This client is a reseller**.
+2. Enter the **Reseller discount**, the percentage off list price at which this reseller buys.
+   - Leave it empty for **no tier set**. Quotes for this reseller then carry no buy price until you enter one.
+   - Enter **0** if the reseller pays list price. Empty and 0 are different answers.
+3. Click **Save reseller settings**.
+
+A client marked as a reseller can then be chosen as the reseller on a reseller quote (**Create Reseller Quote** on the **Quotes** page). The reseller's buy price is never shown to the end customer. See [Building and sending quotes]({{ "/docs/quotes/" | relative_url }}).
+
+The reseller settings are kept in QuoteOwl only. A sync from Syncro does not change them.
+
+## When a client is removed in Syncro
+
+The **Dashboard** shows a notice when synced clients no longer exist in Syncro. Their quotes stay in QuoteOwl. See [Dashboard health indicators]({{ "/docs/settings/dashboard-health/" | relative_url }}).
+
+## Related
+
+- [Connecting Syncro and the first sync]({{ "/docs/getting-started/connecting-syncro/" | relative_url }})
+- [Products and the catalog]({{ "/docs/settings/products-and-catalog/" | relative_url }})
+- [Building and sending quotes]({{ "/docs/quotes/" | relative_url }})
