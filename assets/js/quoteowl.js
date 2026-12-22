@@ -59,6 +59,25 @@
       });
     });
 
+    // A table too wide for the screen scrolls sideways; make that reachable
+    // from the keyboard and announce it.
+    function markWideTables() {
+      var wrappers = document.querySelectorAll('.table-wrapper');
+      Array.prototype.forEach.call(wrappers, function (wrapper) {
+        if (wrapper.scrollWidth > wrapper.clientWidth + 1) {
+          wrapper.setAttribute('tabindex', '0');
+          wrapper.setAttribute('role', 'region');
+          wrapper.setAttribute('aria-label', 'Table. Scroll sideways to see all columns.');
+        } else if (wrapper.getAttribute('role') === 'region') {
+          wrapper.removeAttribute('tabindex');
+          wrapper.removeAttribute('role');
+          wrapper.removeAttribute('aria-label');
+        }
+      });
+    }
+    markWideTables();
+    window.addEventListener('resize', markWideTables);
+
     var keys = document.querySelector('.qo-hero-search-keys kbd');
     if (keys && /Mac|iPhone|iPad/.test(window.navigator.platform || '')) {
       keys.textContent = '⌘';
