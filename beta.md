@@ -61,8 +61,3 @@ No stable article has a beta part right now.
 {{ beta_part_rows }}
 </ul>
 {%- endif %}
-
-## For the QuoteOwl team
-
-{: .note }
-When a version reaches the stable channel, remove the markers whose version is at or below it. Whole beta articles are the ones listed in the table above (`beta: true` in the front matter). A beta part inside an otherwise stable article is found by searching the repository for `beta.html`; the list above is a convenience and the repository search is the check to rely on.
