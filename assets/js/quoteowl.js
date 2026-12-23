@@ -115,6 +115,30 @@
         }
       });
     }
+    // Comparison tables whose top-left cell is empty: that cell is not a
+    // header, and the first cell of each row names the row. Mark them so,
+    // which screen readers announce with each value.
+    each(document.querySelectorAll('.main-content table'), function (table) {
+      var head = table.querySelector('thead tr');
+      if (!head) { return; }
+      each(head.querySelectorAll('th'), function (th) { th.setAttribute('scope', 'col'); });
+      var corner = head.firstElementChild;
+      if (!corner || corner.tagName !== 'TH' || corner.textContent.trim() !== '') { return; }
+      var td = document.createElement('td');
+      td.className = corner.className;
+      head.replaceChild(td, corner);
+      each(table.querySelectorAll('tbody tr'), function (row) {
+        var first = row.firstElementChild;
+        if (!first || first.tagName !== 'TD') { return; }
+        var th = document.createElement('th');
+        th.setAttribute('scope', 'row');
+        th.className = first.className;
+        if (first.getAttribute('style')) { th.setAttribute('style', first.getAttribute('style')); }
+        while (first.firstChild) { th.appendChild(first.firstChild); }
+        row.replaceChild(th, first);
+      });
+    });
+
     markWideTables();
     window.addEventListener('resize', markWideTables);
 

@@ -1076,13 +1076,20 @@ td {
   border-left: 0;
 }
 
-thead th {
+thead th,
+thead td {
   font-size: 0.8125rem !important;
   font-weight: 700;
   color: $body-heading-color;
   white-space: nowrap;
   background-color: $qo-surface-alt;
   border-bottom: 1px solid $qo-border-strong;
+}
+
+// Row labels in comparison tables (see assets/js/quoteowl.js).
+tbody th[scope="row"] {
+  font-weight: 600;
+  color: $body-heading-color;
 }
 
 tbody tr:last-of-type td {

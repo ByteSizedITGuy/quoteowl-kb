@@ -12,7 +12,7 @@ This article is written for your clients. Copy the text between the two lines in
 
 Remove the parts that do not apply to the quotes you send. For example, leave out the "Terms" bullet if you never offer term pricing, and the signature paragraph if you do not use Zoho Sign.
 
-### Choose-one comparison tables
+## Choose-one comparison tables
 {% include beta.html since="1.22.56" %}
 
 The "Choose one" bullet below says the client clicks the option they want. That is true for option cards on every release. A choose-one group shown as a comparison table can be changed by the client only from version 1.22.56. See [Choose-one options]({{ "/docs/client-experience/choose-one-options/" | relative_url }}).
