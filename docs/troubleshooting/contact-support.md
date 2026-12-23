@@ -20,7 +20,7 @@ Many problems have a fix you can apply in a few minutes.
 
 ## How to reach support
 
-Use the support contact you were given with your license.
+Email [help@quoteowl.tech](mailto:help@quoteowl.tech).
 
 QuoteOwl is made by ROI Technology Inc. The QuoteOwl website is linked at the top of this help center.
 

@@ -54,7 +54,7 @@ A feature you read about may be on the beta channel only. Help articles mark suc
 
 To change channel, choose one under **Select Channel** and click **Save Channel**, then **Check Now**.
 
-- A channel shown greyed out with "(not available on your license)" has to be enabled for your license first. Ask the support contact you were given with your license.
+- A channel shown greyed out with "(not available on your license)" has to be enabled for your license first. Email [help@quoteowl.tech](mailto:help@quoteowl.tech).
 - On the beta channel, QuoteOwl screens show "QuoteOwl is running on the beta channel. Some features may be experimental." That is a reminder, not an error.
 
 {: .warning }
