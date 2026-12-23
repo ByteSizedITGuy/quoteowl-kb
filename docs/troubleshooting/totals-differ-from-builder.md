@@ -76,7 +76,11 @@ The approval rules for margin and quote value use the Quotes list figure, the va
 
 On the client page an optional item that is not ticked now has a dashed border and reads "Optional · not included", and a section group's header reads "Choose 1 of N". The stable channel shows an unticked item faded and the header as "Choose one option". The totals rules above are the same on both channels.
 
-From version 1.22.57 an optional section that is switched off keeps its items on the client's page, in grey, under a bar that reads **Not included** and "adds" with the amount. Those items are still in no total. A section discount can also be hidden from the client from that version; hiding it changes what the page displays and never a total.
+### Version 1.22.57
+
+{% include beta.html since="1.22.57" %}
+
+An optional section that is switched off keeps its items on the client's page, in grey, under a bar that reads **Not included** and "adds" with the amount. Those items are still in no total. A section discount can also be hidden from the client; hiding it changes what the page displays and never a total.
 
 ## Related
 

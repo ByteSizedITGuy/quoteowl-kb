@@ -104,8 +104,14 @@ Quantities, discounts, optional settings and sections are never changed by this.
 ### The SKU or description looks wrong
 
 - The SKU is the first SKU on the product in Syncro. A product with no SKU there has none in QuoteOwl.
-- On the stable release a product description longer than 255 characters is shortened to 255 characters. On the beta channel from version 1.22.57 descriptions come in whole; see [Sync products and customers from Syncro]({{ "/docs/integrations/syncro-sync/" | relative_url }}).
+- On the stable release a product description longer than 255 characters is shortened to 255 characters.
 - Name and category always follow Syncro. A change made in QuoteOwl would be overwritten, so change them in Syncro.
+
+#### Long descriptions on the beta channel
+
+{% include beta.html since="1.22.57" %}
+
+Product descriptions come in whole. A product that still has a shortened description gets the full text when a later sync fetches it, and a quote line takes it when you use **Sync from catalog** and tick **Description**. See [Sync products and customers from Syncro]({{ "/docs/integrations/syncro-sync/" | relative_url }}).
 
 ## Related
 

@@ -20,13 +20,17 @@ The summary is the first thing in the main column, and the progress rail lists i
 4. **A legend.** A table with a **Category** column and, as you chose, an **Amount** column, a **Share** column (a percentage), both or neither.
 5. **Unit pricing.** A short list of unit prices you chose to feature, for example "Per person $85.00/mo". A discounted unit price shows the list price crossed out beside it.
 
-From version 1.22.57 on the beta channel, an item lowered by a section discount you have hidden from the client has no unit price in this list. See [Discounts]({{ "/docs/quotes/discounts/" | relative_url }}).
-
 A category can carry a short description. The client sees it from a small information control beside the category name.
 
 Items you have not broken down into categories are gathered into an **Other** slice.
 
 On a quote that includes a credit, a **Credit** line under the legend shows the credit as a minus amount.
+
+### Unit prices and a hidden section discount
+
+{% include beta.html since="1.22.57" %}
+
+An item lowered by a section discount you have hidden from the client has no unit price in the **Unit pricing** list. See [Discounts]({{ "/docs/quotes/discounts/" | relative_url }}).
 
 ## It follows the client's choices
 
