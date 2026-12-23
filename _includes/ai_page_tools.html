@@ -8,7 +8,7 @@
 {%- assign ai_t_md = site.url | append: site.baseurl | append: page.url | append: "index.md" -%}
 <p class="qo-ai-tools fs-2" style="margin:0 0 1rem;display:flex;flex-wrap:wrap;gap:.25rem 1.25rem;align-items:center">
   <a href="{{ ai_t_md }}" type="text/markdown">View as Markdown</a>
-  <button type="button" class="qo-ai-copy btn btn-outline fs-2" data-qo-ai-link="{{ ai_t_md }}" hidden style="padding:.125rem .5rem;min-height:0">Copy page link for AI</button>
+  <button type="button" class="qo-ai-copy btn btn-outline fs-2" data-qo-ai-link="{{ ai_t_md }}" style="display:none;padding:.125rem .5rem;min-height:0">Copy page link for AI</button>
   <a href="{{ '/for-ai-agents/' | relative_url }}">Using this help center with an AI assistant</a>
 </p>
 <script>
@@ -16,7 +16,7 @@
   var b = document.currentScript && document.currentScript.previousElementSibling;
   b = b && b.querySelector('.qo-ai-copy');
   if (!b || !navigator.clipboard || !window.isSecureContext) { return; }
-  b.hidden = false;
+  b.style.display = '';
   b.addEventListener('click', function () {
     var label = b.textContent;
     navigator.clipboard.writeText(b.getAttribute('data-qo-ai-link')).then(function () {
