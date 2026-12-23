@@ -19,7 +19,7 @@
 #   numbered  true: the menu numbers the articles as steps (Getting started).
 
 getting-started:
-  collapse: false
+  collapse: true
   numbered: true
   groups:
     - key: before
@@ -78,7 +78,7 @@ after-acceptance:
       title: Signatures and resellers
 
 integrations:
-  collapse: false
+  collapse: true
   groups:
     - key: syncro
       title: Syncro
@@ -120,7 +120,7 @@ troubleshooting:
       title: Getting help
 
 tips:
-  collapse: false
+  collapse: true
   groups:
     - key: structure
       title: Structuring a quote
