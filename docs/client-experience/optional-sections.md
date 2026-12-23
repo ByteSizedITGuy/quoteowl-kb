@@ -28,15 +28,32 @@ From version 1.22.55 the switch, the state and the amount sit together in one ba
 From version 1.22.56 the bar also shows the state by its look:
 
 - **Included:** the bar is green with an **Included** chip, and a green line runs down the side of the section.
-- **Not included:** the bar has a dashed outline. The section's items are hidden, and the count of items stays visible in the heading.
+- **Not included:** the bar has a dashed outline. The section's items are hidden, and the count of items stays visible in the heading. Version 1.22.57 changes this state; see the next part.
 
 On the stable release the switch sits in the section heading, beside the **Optional** label, and the state and the amount are on a line under the heading.
+
+### A section that is not included keeps its items in view
+
+{% include beta.html since="1.22.57" %}
+
+From version 1.22.57 a section that is not included stays on the page in full, in grey, so the client can see what it holds before deciding:
+
+- the bar is grey with a solid outline, and the state is an outlined **Not included** chip followed by "adds" and the amount;
+- the section's items stay visible under the bar, in grey. Nothing in them can be clicked or reached with the keyboard: no checkbox, no quantity buttons, no option;
+- a grey line runs down the side of the section, where the green line is when it is included;
+- the items are still not in the quote and not in any total.
+
+When the section has a section discount that the client is shown, each greyed item shows what it would cost with the discount, so the items add up to the "adds" amount on the bar.
+
+Switching the section on turns the bar and the line green and makes the items usable.
+
+In versions 1.22.55 and 1.22.56, and on the stable release, the items of a section that is not included are hidden until the client switches it on. The printed page and an accepted quote are the same in every version: see [In print](#in-print) and [After acceptance](#after-acceptance).
 
 ## Including or leaving out a section
 
 1. The client finds the section. Its heading shows the **Optional** label.
 2. The client clicks the **Include in my quote** switch.
-3. The section's items appear or disappear, and every total on the page updates.
+3. The section's items appear or disappear, and every total on the page updates. From version 1.22.57 on the beta channel the items stay on the page and turn grey instead of disappearing.
 
 While a section is not included:
 

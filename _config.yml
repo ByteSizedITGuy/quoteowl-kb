@@ -52,5 +52,5 @@ exclude:
 # The QuoteOwl versions the articles describe. Shown to AI agents in /llms.txt,
 # /index.json and every Markdown copy; update both lines at each release.
 quoteowl:
-  product_version_documented: "1.22.56-beta"
+  product_version_documented: "1.22.57-beta"
   product_version_stable: "1.22.51"

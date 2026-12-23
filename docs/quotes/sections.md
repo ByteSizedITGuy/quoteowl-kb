@@ -50,7 +50,7 @@ Click the pencil (**Edit section**) on the header. You can change:
 
 - **Title**, **Description** and **Icon**.
 - **Type**: **Standard**, **Single-Select** or **Term Pricing**.
-- **Discount**: **None**, **% Off** or **$ Off**, with an optional label such as "Multi-Year Discount". See [Discounts]({{ "/docs/quotes/discounts/" | relative_url }}).
+- **Discount**: **None**, **% Off** or **$ Off**, with an optional label such as "Multi-Year Discount". See [Discounts]({{ "/docs/quotes/discounts/" | relative_url }}). On the beta channel from version 1.22.57 a section with a discount also has **Show this discount to the client**.
 - **Client can opt out of this whole section**. See [Optional sections]({{ "/docs/quotes/optional-sections/" | relative_url }}).
 - **Item cards on the client page** for this section. See [Display options for the client page]({{ "/docs/quotes/client-page-display-options/" | relative_url }}).
 - **Terms**, on a term pricing section.

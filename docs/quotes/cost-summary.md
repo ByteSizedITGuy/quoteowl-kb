@@ -90,6 +90,12 @@ To show a figure such as "Per person: $56.00" on the summary:
 
 The summary shows that item's price for one unit, not the line total. If the line is discounted, the list price is struck through beside the discounted price.
 
+### Unit prices and a hidden section discount
+
+{% include beta.html since="1.22.57" %}
+
+An item that is lowered by a section discount you have hidden from the client gets no unit price row on the summary, because the row would show the list price beside the lower one. The item is still counted in the headline and the chart. See [Discounts]({{ "/docs/quotes/discounts/" | relative_url }}).
+
 ## What the client sees
 
 - The summary sits above the itemized quote, with your title, the headline, the chart, the legend and any unit prices.

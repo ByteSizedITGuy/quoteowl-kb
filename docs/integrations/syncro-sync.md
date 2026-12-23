@@ -46,10 +46,19 @@ The customer and product counts shown are the number of records the last run han
 **For each customer:** company name, contact name, email, phone and address.
 
 - A product with no cost or price in Syncro comes in at 0.00.
-- A long product description is shortened to 255 characters.
+- On the stable release a product description longer than 255 characters is shortened to 255 characters. See [Long product descriptions](#long-product-descriptions) for the beta channel.
 - Each customer has one contact in QuoteOwl: the name, email and phone on the Syncro customer record itself. Syncro's separate contact list is not imported.
 
 If product prices show as $0.00, check that the product's cost and retail price are filled in in Syncro, then sync again.
+
+### Long product descriptions
+
+{% include beta.html since="1.22.57" %}
+
+From version 1.22.57 a product description comes in whole, however long it is in Syncro. This applies to a sync and to importing a single product while quoting.
+
+- A product already in your catalog with a shortened description gets the full text the next time a sync fetches it. Some runs fetch only the records that changed in Syncro, so this can take more than one run.
+- A quote line keeps the text it had when the product was added. On a draft, click **Sync from catalog** on the line, or **Sync all from catalog** above the lines, and tick **Description** to take the full text. See [Sync a line from the catalog]({{ "/docs/quotes/sync-from-catalog/" | relative_url }}).
 
 ## What a sync overwrites
 

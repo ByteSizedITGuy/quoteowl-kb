@@ -59,6 +59,14 @@ The switch is one wide bar under the section heading that shows whether the sect
 
 When the section is included, the bar is green with an **Included** chip. When it is not included, the bar is dashed and still shows how many items the section holds.
 
+### Items of a section that is not included
+
+{% include beta.html since="1.22.57" %}
+
+A section that is not included keeps its items on the client's page, in grey and not clickable, under a grey bar with a **Not included** chip and "adds" with the amount. The client can read what the section holds before switching it on. The items still count in no total. In earlier versions, and on the stable release, the items are hidden until the client switches the section on.
+
+The printed page and the PDF are the same in every version, and so is an accepted quote: a section the client left out is not shown. See [Optional sections]({{ "/docs/client-experience/optional-sections/" | relative_url }}) for the client's view.
+
 ## Which sections can be optional
 
 | Section | Can be optional? |

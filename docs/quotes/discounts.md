@@ -105,6 +105,40 @@ The section goes from $1,200.00 to **$1,100.00**.
 
 With **% Off** of 10 instead, the firewall becomes $540.00, the switch $360.00 and the licence stays at $200.00.
 
+### Hide a section discount from the client
+
+{% include beta.html since="1.22.57" %}
+
+You can give the client the lower prices of a section discount without showing that a discount was applied. Use this when the reduced price is simply your price for this client, for example an agreed rate, and you do not want the quote to advertise a discount or a list price.
+
+1. On the section header, click **Edit section**.
+2. Under **Discount**, choose **% Off** or **$ Off** and type the value, if the section has no discount yet.
+3. Untick **Show this discount to the client**. The box appears only while the section has a discount, and it starts ticked. The text under it reads: "When off, the client sees the lower prices but not the discount: no discount banner, no struck-through original prices, no saving counted for it, and the lines it lowers show no unit price."
+4. Click **Save**.
+
+The discount badge on the section header now ends with "hidden from client", for example "10% off · hidden from client". An option inside a section group shows it as "10% off (hidden from client)". Your own totals in the builder do not change: hiding a discount changes what is displayed, never what is charged.
+
+What the client sees while the discount is hidden, on the quote page and on the PDF:
+
+- the lower prices, in the items and in every total;
+- no discount banner on the section, and your label is not shown;
+- no struck-through original price on the items the discount lowers;
+- nothing for this discount in **Discount Savings** or in the savings figures of the **Financials breakdown**;
+- no unit price on the items the discount lowers. Each shows its quantity, for example "Qty 3", and its total;
+- no unit price row in the Cost Summary for an item the discount lowers.
+
+An item the section discount does not reach (a fixed-price item, or one with a discount of its own) is shown as usual, and an item's own discount is still shown.
+
+To show the discount again, tick the box and save.
+
+{: .important }
+Hiding controls what the quote displays. It does not stop a client from working out that prices were reduced, for example by comparing options or by changing a quantity and comparing the totals. Do not rely on it to keep a price list confidential.
+
+{: .note }
+The setting is fixed when the quote is finalized, and it cannot be changed while the quote is awaiting approval. To change it afterwards, revise the quote. If the change cannot be saved, the box goes back to how it was and the builder shows "Not saved: this section’s discount is still shown to the client. Try again." or "Not saved: this section’s discount is still hidden from the client. Try again." Save again before you finalize.
+
+On the stable release every section discount is shown to the client.
+
 ## Fixed-price items
 
 Some things must never be discounted: pass-through licences, for example.
@@ -117,7 +151,7 @@ A fixed-price item ignores every discount: its own, a term discount and a sectio
 ## What the client sees
 
 - On a discounted item, the original total is struck through beside the price they pay.
-- A section discount is shown on the section, with your label if you gave one.
+- A section discount is shown on the section, with your label if you gave one. From version 1.22.57 on the beta channel you can hide a section discount from the client; see [Hide a section discount from the client](#hide-a-section-discount-from-the-client).
 - The quote's totals show the **Discount Savings**. You can show this as one line or as separate one-time and recurring lines. See [Display options for the client page]({{ "/docs/quotes/client-page-display-options/" | relative_url }}).
 - The PDF shows the same struck-through figures and a savings row.
 

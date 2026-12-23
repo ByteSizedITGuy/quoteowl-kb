@@ -42,6 +42,7 @@ The PDF is not attached to the quote email. If you want the client to have it, d
 
 - The names of the files the client can download are listed. The files themselves are not included.
 - An item that requires the client's acknowledgement is marked, with its statement. On an accepted quote, the PDF shows what was acknowledged.
+- From version 1.22.57 a section discount can be hidden from the client. The PDF then prints the lower prices with no struck-through totals and no saving for that discount, and the lines it lowers show a quantity and a total with no unit price. See [Discounts]({{ "/docs/quotes/discounts/" | relative_url }}).
 
 ## Before and after acceptance
 

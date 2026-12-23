@@ -79,6 +79,12 @@ A panel for the optional summary at the top of the client's quote. See [The Cost
 {: .warning }
 The **Notes** box is not private. Whatever you type there is shown to the client.
 
+### The hint on the Notes box
+
+{% include beta.html since="1.22.57" %}
+
+From version 1.22.57 the empty **Notes** box reads "Notes for the client..." and the line under it says "Your client sees these notes on the quote page and the PDF. Do not put internal comments here." On the stable release the empty box reads "Internal notes or terms for the client..." and has no line under it. The notes are shown to the client in every version.
+
 ## Below the form
 
 These panels stay usable after the quote is finalized, because they do not change the client's copy:

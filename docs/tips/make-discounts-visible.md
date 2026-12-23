@@ -42,6 +42,12 @@ Give the discount a label that says why the client is getting it: "Bundle discou
 
 Section discounts are not available on term pricing sections, projects or project phases.
 
+### Check the discount is shown to the client
+
+{% include beta.html since="1.22.57" %}
+
+A section discount has a box in **Edit section**, **Show this discount to the client**. It starts ticked. While it is unticked the client gets the lower prices with no banner, no crossed-out prices and nothing in **Discount Savings**, so the saving does no selling. The section's discount badge in the builder then ends with "hidden from client". If you want the saving seen, check the badge does not say that. See [Discounts]({{ "/docs/quotes/discounts/" | relative_url }}).
+
 ## Let term pricing show its own savings
 
 A term pricing section shows what each term saves on its card, a banner such as "Choosing 3-Year saves you $540.00/year", and a savings row in its comparison table. You enter only the percentage for each term.

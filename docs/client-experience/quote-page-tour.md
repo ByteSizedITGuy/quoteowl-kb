@@ -100,7 +100,7 @@ Two parts of the page described in this section's other articles arrive with ver
 - the **Documents** section, for files you attach to a quote;
 - an **Acknowledgement required** marker on an item whose statement the client must tick when they accept. See [The acceptance dialog]({{ "/docs/client-experience/acceptance-dialog/" | relative_url }}).
 
-Versions 1.22.55 and 1.22.56 also change how selected options, optional sections and the Accept button look. Each of the articles on those parts says what differs.
+Versions 1.22.55, 1.22.56 and 1.22.57 also change how selected options, optional sections and the Accept button look. Each of the articles on those parts says what differs.
 
 ## The side panel
 

@@ -328,6 +328,13 @@ These features are not on the stable channel yet.
 **Acknowledgement**
 : A statement the client must tick for a particular line before they can accept, set with **Client must acknowledge this item**.
 
+### Hidden section discounts
+
+{% include beta.html since="1.22.57" %}
+
+**Hidden from client** (section discount)
+: A section discount whose **Show this discount to the client** box is unticked. The client pays the lower prices and sees no banner, no crossed-out prices and no saving for it. The builder marks the section's discount badge "hidden from client".
+
 ## Related
 
 - [Frequently asked questions]({{ "/docs/troubleshooting/faq/" | relative_url }})

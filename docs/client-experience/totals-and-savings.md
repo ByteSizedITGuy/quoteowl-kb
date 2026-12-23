@@ -68,6 +68,18 @@ A discounted item shows its price before the discount, crossed out, above the pr
 
 A section with a section discount shows a banner under its heading with your label and the saving, for example "Multi-Year Discount: Save $80.00/mo". When the saving is monthly the banner adds "You save $960.00/year".
 
+### A section discount you chose not to show
+
+{% include beta.html since="1.22.57" %}
+
+When you untick **Show this discount to the client** on a section, the client pays the lower prices and the page does not present them as a discount:
+
+- the section has no banner;
+- the items the discount lowers show no crossed-out price and no unit price, only the quantity (for example "Qty 3") and the total;
+- the discount is left out of the savings rows and of the **Save** figures in the **Financials breakdown**.
+
+The totals are the same as with the discount shown. See [Discounts]({{ "/docs/quotes/discounts/" | relative_url }}).
+
 ### On a term
 
 A term pricing section shows what each term saves on its cards, and the side panel adds a line such as "You save $540.00/yr with 3-Year". See [Term pricing choices]({{ "/docs/client-experience/term-pricing/" | relative_url }}).
