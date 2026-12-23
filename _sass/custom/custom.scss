@@ -574,6 +574,9 @@ html.qo-js .qo-nav-group:not(.is-open) > .qo-nav-items {
 }
 
 .qo-nav-footer-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 1.5rem;
   font-size: 0.8125rem;
   font-weight: 500;
   color: $qo-muted;
@@ -599,7 +602,7 @@ html.qo-js .qo-nav-group:not(.is-open) > .qo-nav-items {
 }
 
 .search-input-wrap {
-  border: 1px solid $qo-border-strong;
+  border: 1px solid $qo-control-border;
   border-radius: 8px;
   box-shadow: none;
 
@@ -610,8 +613,8 @@ html.qo-js .qo-nav-group:not(.is-open) > .qo-nav-items {
 
   @include mq(md) {
     top: 0.625rem;
-    left: $gutter-spacing;
-    width: calc(100% - #{$gutter-spacing});
+    left: $qo-content-gutter;
+    width: calc(100% - #{$qo-content-gutter});
     height: calc(100% - 1.25rem) !important;
     border-radius: 8px;
   }
@@ -650,7 +653,7 @@ html.qo-js .qo-nav-group:not(.is-open) > .qo-nav-items {
 
   @include mq(md) {
     top: calc(100% - 0.5rem);
-    left: $gutter-spacing;
+    left: $qo-content-gutter;
     border-radius: 10px;
   }
 }
@@ -725,7 +728,7 @@ html.qo-js .qo-nav-group:not(.is-open) > .qo-nav-items {
 .search-active {
   .search-input-wrap {
     @include mq(md) {
-      width: calc(100% - #{$gutter-spacing});
+      width: calc(100% - #{$qo-content-gutter});
       box-shadow: 0 0 0 2px $qo-focus;
     }
   }
@@ -842,6 +845,15 @@ html.qo-js .qo-nav-group:not(.is-open) > .qo-nav-items {
 }
 
 // ---------------------------------------------------------------- Article
+
+// A little more room between the side menu and the page on wider screens.
+// The page keeps the theme's right-hand space; the reading measure
+// ($qo-prose-width) still fits at every width from 50rem up.
+.main-content-wrap {
+  @include mq(md) {
+    padding-left: $qo-content-gutter;
+  }
+}
 
 .breadcrumb-nav-list-item {
   font-size: 0.8125rem !important;
@@ -1025,6 +1037,19 @@ html.qo-js .qo-nav-group:not(.is-open) > .qo-nav-items {
     font-size: inherit;
     line-height: inherit;
   }
+}
+
+// Code colours: every token at least 4.5:1 on the code background, in both
+// schemes (the theme's One Light / One Dark colours were as low as 2.5:1).
+.highlight {
+  .c, .cm, .cp, .c1, .cs { color: $qo-syn-comment; }
+  .l, .ld, .s, .sb, .sc, .sd, .s2, .se, .sh, .si, .sx, .s1 { color: $qo-syn-string; }
+  .m, .na, .mf, .mh, .mi, .mo, .il { color: $qo-syn-number; }
+  .nb, .nc, .no, .nd, .ni, .ne, .nl, .py, .nv, .bp, .vc, .vg { color: $qo-syn-name; }
+  .nt, .vi { color: $qo-syn-tag; }
+  .sr, .ss { color: $qo-syn-regex; }
+  .gd { color: $qo-syn-deleted; }
+  .gi { color: $qo-syn-inserted; }
 }
 
 // Tables
@@ -1573,7 +1598,7 @@ $qo-icon-important: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg
   border-radius: 16px;
 
   @include mq(md) {
-    grid-template-columns: 5fr 7fr;
+    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
     gap: 2rem;
     align-items: center;
     padding: 1.75rem 2rem;
@@ -1676,6 +1701,7 @@ $qo-icon-important: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg
 
 .qo-start-step-title {
   display: block;
+  overflow-wrap: anywhere;
   font-weight: 600;
   line-height: 1.4;
   color: $body-heading-color;
@@ -1704,7 +1730,7 @@ $qo-icon-important: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg
   list-style: none;
 
   @include mq(sm) {
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   }
 }
 
@@ -1761,6 +1787,7 @@ $qo-icon-important: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg
 
 .qo-card-title {
   display: block;
+  overflow-wrap: anywhere;
   margin-bottom: 0.25rem;
   font-size: 1.0625rem;
   font-weight: 700;
@@ -1818,7 +1845,7 @@ $qo-icon-important: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg
   list-style: none;
 
   @include mq(md) {
-    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 
   li {
@@ -1860,6 +1887,26 @@ $qo-icon-important: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg
   }
 }
 
+// "View as Markdown", "Copy page link for AI" and the AI help link under
+// each article: at least 24px tall (WCAG 2.5.8).
+.qo-ai-tools a,
+.qo-ai-tools .qo-ai-copy {
+  display: inline-flex;
+  align-items: center;
+  min-height: 1.5rem;
+}
+
+.qo-ai-tools .qo-ai-copy {
+  min-height: 1.5rem !important;
+}
+
+// A code example too wide for the screen scrolls sideways; assets/js/quoteowl.js
+// makes it reachable from the keyboard, and this shows where focus is.
+.main-content .highlight[tabindex]:focus-visible {
+  outline: 2px solid $qo-focus;
+  outline-offset: 2px;
+}
+
 // ---------------------------------------------------------------- Footer
 
 .main-content > hr {
@@ -1872,6 +1919,9 @@ $qo-icon-important: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg
   color: $qo-muted;
 
   #back-to-top {
+    display: inline-flex;
+    align-items: center;
+    min-height: 1.5rem;
     font-weight: 500;
 
     &::before {
@@ -1920,6 +1970,9 @@ $qo-icon-important: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg
   margin-bottom: 1rem;
 
   a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 1.5rem;
     font-weight: 500;
     color: $body-text-color;
     text-decoration: underline;

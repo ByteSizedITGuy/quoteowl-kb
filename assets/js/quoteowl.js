@@ -35,7 +35,42 @@
     button.setAttribute('title', dark ? 'Dark mode is on' : 'Dark mode is off');
   }
 
+  // One polite status region for short confirmations ("Link copied",
+  // "5 results"). Read out by screen readers without moving focus.
+  var statusEl = null;
+  function announce(message) {
+    if (!statusEl) { return; }
+    statusEl.textContent = '';
+    window.setTimeout(function () { statusEl.textContent = message; }, 50);
+  }
+  window.qoAnnounce = announce;
+
   function ready() {
+    statusEl = document.createElement('div');
+    statusEl.id = 'qo-status';
+    statusEl.className = 'qo-sr-only';
+    statusEl.setAttribute('role', 'status');
+    statusEl.setAttribute('aria-live', 'polite');
+    document.body.appendChild(statusEl);
+
+    // The menu button on small screens: say whether the menu is open.
+    var menuButton = document.getElementById('menu-button');
+    if (menuButton) {
+      menuButton.setAttribute('aria-expanded', 'false');
+      menuButton.addEventListener('click', function () {
+        window.setTimeout(function () {
+          menuButton.setAttribute('aria-expanded', menuButton.classList.contains('nav-open') ? 'true' : 'false');
+          menuButton.removeAttribute('aria-pressed');
+        }, 0);
+      });
+    }
+
+    // The theme's copy button on code examples changes only its icon.
+    document.addEventListener('click', function (e) {
+      var button = e.target && e.target.closest ? e.target.closest('.highlighter-rouge > button, figure.highlight > button') : null;
+      if (button) { announce('Code copied'); }
+    });
+
     var toggle = document.getElementById('qo-theme-toggle');
     if (toggle) {
       syncToggle(toggle);
@@ -61,13 +96,14 @@
 
     // A table too wide for the screen scrolls sideways; make that reachable
     // from the keyboard and announce it.
+    // Code examples too wide for the screen are treated the same way.
     function markWideTables() {
-      var wrappers = document.querySelectorAll('.table-wrapper');
+      var wrappers = document.querySelectorAll('.table-wrapper, .main-content div.highlight');
       Array.prototype.forEach.call(wrappers, function (wrapper) {
         if (wrapper.scrollWidth > wrapper.clientWidth + 1) {
           wrapper.setAttribute('tabindex', '0');
           wrapper.setAttribute('role', 'region');
-          wrapper.setAttribute('aria-label', 'Table. Scroll sideways to see all columns.');
+          wrapper.setAttribute('aria-label', wrapper.classList.contains('highlight') ? 'Code example. Scroll sideways to see all of it.' : 'Table. Scroll sideways to see all columns.');
         } else if (wrapper.getAttribute('role') === 'region') {
           wrapper.removeAttribute('tabindex');
           wrapper.removeAttribute('role');
@@ -194,7 +230,21 @@
       });
     }
 
-    new window.MutationObserver(label).observe(results, { childList: true, subtree: true });
+    // Say how many results there are, a moment after typing stops.
+    var input = document.getElementById('search-input');
+    var countTimer = null;
+    var lastCount = '';
+    function count() {
+      window.clearTimeout(countTimer);
+      countTimer = window.setTimeout(function () {
+        if (!input || !input.value.trim() || document.activeElement !== input) { lastCount = ''; return; }
+        var n = results.querySelectorAll('.search-result').length;
+        var message = n === 0 ? 'No results' : (n === 1 ? '1 result' : n + ' results');
+        if (message !== lastCount) { lastCount = message; announce(message); }
+      }, 700);
+    }
+
+    new window.MutationObserver(function () { label(); count(); }).observe(results, { childList: true, subtree: true });
   }
 
   if (document.readyState === 'loading') {

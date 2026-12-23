@@ -1,7 +1,8 @@
 <meta name="theme-color" content="#1e1b4b">
 <script>
 /* Theme choice, applied before the page is drawn so there is no flash.
-   The reader's own choice wins; with no choice the device setting is used. */
+   The reader's own choice wins; with no choice the site starts in dark mode
+   (the owner's decision), whatever the device setting. */
 (function () {
   var root = document.documentElement, stored = null, dark;
   try { stored = window.localStorage.getItem('qo-kb-theme'); } catch (e) {}

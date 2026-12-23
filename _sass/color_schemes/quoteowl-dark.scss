@@ -26,8 +26,19 @@ $qo-accent-strong: $qo-indigo-300;
 $qo-accent-soft: #1b1d3d;
 $qo-accent-soft-border: #3730a3;
 $qo-focus: $qo-indigo-300;
+$qo-control-border: $qo-gray-500; // 3.7:1 on the search box, 4:1 on the page
 $qo-shadow: 0 1px 2px rgba(0, 0, 0, 0.4), 0 4px 12px rgba(0, 0, 0, 0.3);
 $qo-logo-plate: #fff;
+
+// Code colours (all at least 4.5:1 on the code background #161b29).
+$qo-syn-comment: #8a8fa8;
+$qo-syn-string: #a3eea0;
+$qo-syn-number: #eddc96;
+$qo-syn-name: #fdce68;
+$qo-syn-tag: #f9867b;
+$qo-syn-regex: #7be2f9;
+$qo-syn-deleted: #ff7b93;
+$qo-syn-inserted: #a6e22e;
 
 $qo-note-bg: #171a3a;
 $qo-note-border: #818cf8;
