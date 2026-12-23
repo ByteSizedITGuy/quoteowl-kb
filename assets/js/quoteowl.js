@@ -99,11 +99,15 @@
     // Code examples too wide for the screen are treated the same way.
     function markWideTables() {
       var wrappers = document.querySelectorAll('.table-wrapper, .main-content div.highlight');
+      var counts = { code: 0, table: 0 };
       Array.prototype.forEach.call(wrappers, function (wrapper) {
+        var code = wrapper.classList.contains('highlight');
+        var n = ++counts[code ? 'code' : 'table'];
         if (wrapper.scrollWidth > wrapper.clientWidth + 1) {
           wrapper.setAttribute('tabindex', '0');
           wrapper.setAttribute('role', 'region');
-          wrapper.setAttribute('aria-label', wrapper.classList.contains('highlight') ? 'Code example. Scroll sideways to see all of it.' : 'Table. Scroll sideways to see all columns.');
+          // Each label is different, so the regions can be told apart.
+          wrapper.setAttribute('aria-label', code ? 'Code example ' + n + '. Scroll sideways to see all of it.' : 'Table ' + n + '. Scroll sideways to see all columns.');
         } else if (wrapper.getAttribute('role') === 'region') {
           wrapper.removeAttribute('tabindex');
           wrapper.removeAttribute('role');
