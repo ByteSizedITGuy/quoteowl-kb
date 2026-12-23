@@ -1,0 +1,50 @@
+{%- comment -%}
+  Machine-readable help center: one article as a JSON object.
+  Usage: {% include ai_article_json.html page=some_page %}
+  Used by /index.json and by every /docs/<section>/index.json, so the two
+  can never describe an article differently.
+{%- endcomment -%}
+{%- include ai_page_meta.html page=include.page -%}
+{%- capture ai_j_nl %}
+{% endcapture -%}
+{%- assign ai_j_lines = include.page.content | default: "" | split: ai_j_nl -%}
+{%- assign ai_j_heads = "" | split: "" -%}
+{%- assign ai_j_fence = false -%}
+{%- for ai_j_l in ai_j_lines -%}
+  {%- assign ai_j_t3 = ai_j_l | strip | slice: 0, 3 -%}
+  {%- if ai_j_t3 == "```" or ai_j_t3 == "~~~" -%}
+    {%- if ai_j_fence -%}{%- assign ai_j_fence = false -%}{%- else -%}{%- assign ai_j_fence = true -%}{%- endif -%}
+  {%- elsif ai_j_fence == false -%}
+    {%- assign ai_j_h = ai_j_l | slice: 0, 3 -%}
+    {%- if ai_j_h == "## " -%}
+      {%- assign ai_j_hd = ai_j_l | remove_first: "## " | strip -%}
+      {%- assign ai_j_heads = ai_j_heads | push: ai_j_hd -%}
+    {%- endif -%}
+  {%- endif -%}
+{%- endfor -%}
+{%- capture ai_j_body -%}{%- include ai_md_body.html page=include.page -%}{%- endcapture -%}
+{
+      "title": {{ include.page.title | jsonify }},
+      "url": {{ ai_m_url | jsonify }},
+      "markdown_url": {{ ai_m_md_url | jsonify }},
+      "section": {{ ai_m_section_title | jsonify }},
+      "section_slug": {{ ai_m_slug | jsonify }},
+      "section_url": {{ ai_m_section_url | jsonify }},
+      "is_section_index": {{ ai_m_is_section | jsonify }},
+      "parent": {{ include.page.parent | jsonify }},
+{%- if include.page.grand_parent %}
+      "grand_parent": {{ include.page.grand_parent | jsonify }},
+{%- endif -%}
+{%- if include.page.group %}
+      {%- assign ai_j_grp = site.data.nav_groups[ai_m_slug].groups | where: "key", include.page.group | first %}
+      "group": {{ include.page.group | jsonify }},
+      "group_title": {{ ai_j_grp.title | jsonify }},
+{%- endif %}
+      "nav_order": {{ include.page.nav_order | jsonify }},
+      "description": {{ include.page.description | jsonify }},
+      "beta": {{ ai_m_beta | jsonify }},
+      "beta_since": {{ ai_m_beta_since | jsonify }},
+      "contains_beta": {{ ai_m_contains_beta | jsonify }},
+      "headings": {{ ai_j_heads | jsonify }},
+      "word_count": {{ ai_j_body | number_of_words }}
+    }

@@ -1,0 +1,58 @@
+{%- comment -%}
+  Machine-readable help center: the JSON index document.
+  Usage: {% include ai_json_doc.html pages=list sections=list scope="all" %}
+  /index.json passes every article; /docs/<section>/index.json passes one
+  section's articles, so both share one shape.
+{%- endcomment -%}
+{%- assign ai_jd_base = site.url | append: site.baseurl -%}
+{
+  "format_version": "1.0",
+  "name": {{ site.title | jsonify }},
+  "description": {{ site.description | jsonify }},
+  "url": {{ ai_jd_base | jsonify }},
+  "generated": {{ site.time | date_to_xmlschema | jsonify }},
+  "scope": {{ include.scope | default: "all" | jsonify }},
+  "product": {
+    "name": "QuoteOwl",
+    "version_documented": {{ site.quoteowl.product_version_documented | jsonify }},
+    "version_stable": {{ site.quoteowl.product_version_stable | jsonify }},
+    "note": "The articles describe QuoteOwl as of version_documented. Articles or parts that exist only in the beta release channel are marked: beta is true for a whole beta article, contains_beta is true when the article has a beta marker; in the Markdown copies a beta part starts with a line '> **Beta (since X.Y.Z):** ...'."
+  },
+  "how_to_use": {
+    "llms_txt": {{ ai_jd_base | append: "/llms.txt" | jsonify }},
+    "llms_full_txt": {{ ai_jd_base | append: "/llms-full.txt" | jsonify }},
+    "markdown_url_rule": "The Markdown copy of a page is the page address followed by index.md.",
+    "section_index_json": {{ ai_jd_base | append: "/docs/SECTION/index.json" | jsonify }},
+    "section_full_text": {{ ai_jd_base | append: "/docs/SECTION/llms.txt" | jsonify }},
+    "beta_list": {{ ai_jd_base | append: "/beta/" | jsonify }}
+  },
+  "sections": [
+{%- for ai_jd_s in include.sections -%}
+  {%- assign ai_jd_slug = ai_jd_s.path | split: "/" -%}
+  {%- assign ai_jd_prefix = "docs/" | append: ai_jd_slug[1] | append: "/" -%}
+  {%- assign ai_jd_n = 0 -%}
+  {%- for ai_jd_p in site.pages -%}
+    {%- assign ai_jd_h = ai_jd_p.path | slice: 0, ai_jd_prefix.size -%}
+    {%- assign ai_jd_e = ai_jd_p.name | slice: -3, 3 -%}
+    {%- if ai_jd_h == ai_jd_prefix and ai_jd_e == ".md" -%}{%- assign ai_jd_n = ai_jd_n | plus: 1 -%}{%- endif -%}
+  {%- endfor %}
+    {
+      "slug": {{ ai_jd_slug[1] | jsonify }},
+      "title": {{ ai_jd_s.title | jsonify }},
+      "description": {{ ai_jd_s.description | jsonify }},
+      "nav_order": {{ ai_jd_s.nav_order | jsonify }},
+      "url": {{ ai_jd_base | append: ai_jd_s.url | jsonify }},
+      "markdown_url": {{ ai_jd_base | append: ai_jd_s.url | append: "index.md" | jsonify }},
+      "index_json": {{ ai_jd_base | append: ai_jd_s.url | append: "index.json" | jsonify }},
+      "full_text": {{ ai_jd_base | append: ai_jd_s.url | append: "llms.txt" | jsonify }},
+      "page_count": {{ ai_jd_n }}
+    }{% unless forloop.last %},{% endunless %}
+{%- endfor %}
+  ],
+  "article_count": {{ include.pages.size }},
+  "articles": [
+{%- for ai_jd_a in include.pages %}
+    {% include ai_article_json.html page=ai_jd_a %}{% unless forloop.last %},{% endunless %}
+{%- endfor %}
+  ]
+}

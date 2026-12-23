@@ -1,0 +1,11 @@
+---
+# Served at /index.json. Lives here, with a name starting "00-", so it is
+# built before the articles and reads their source text. See CONTRIBUTING.md.
+permalink: /index.json
+layout: none
+sitemap: false
+search_exclude: true
+nav_exclude: true
+---
+{%- include ai_ordered_pages.html -%}
+{%- include ai_json_doc.html pages=ai_pages sections=ai_sections -%}

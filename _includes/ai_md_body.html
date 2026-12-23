@@ -1,0 +1,74 @@
+{%- comment -%}
+  Machine-readable help center: the ONE converter from an article's source to
+  clean Markdown. Usage: {% include ai_md_body.html page=some_page %}
+
+  It reads the article's source text (the generated pages that call it are
+  named so that they are built before the articles; see CONTRIBUTING.md) and:
+    - turns every internal link into an absolute https link,
+    - turns each beta marker into a plain line "> **Beta (since X):** ...",
+    - turns each callout ({: .note } and friends) into "> **Note:** ...",
+    - removes the raw/endraw markers, so placeholders read literally,
+    - drops any other kramdown attribute line,
+    - leaves code blocks exactly as written.
+  The strings it looks for are assembled from pieces, because written out in
+  full they would be read as Liquid by this very file.
+{%- endcomment -%}
+{%- capture ai_nl %}
+{% endcapture -%}
+{%- assign ai_lb = "{" | append: "{" -%}
+{%- assign ai_rb = "}" | append: "}" -%}
+{%- assign ai_po = "{" | append: "%" -%}
+{%- assign ai_pc = "%" | append: "}" -%}
+{%- assign ai_dq = '"' -%}
+{%- assign ai_link_a = ai_lb | append: " " | append: ai_dq -%}
+{%- assign ai_link_b = ai_dq | append: " | relative_url " | append: ai_rb -%}
+{%- assign ai_raw_a = ai_po | append: " raw " | append: ai_pc -%}
+{%- assign ai_raw_b = ai_po | append: " endraw " | append: ai_pc -%}
+{%- assign ai_beta_tag = ai_po | append: " include beta.html" -%}
+{%- assign ai_since_key = "since=" | append: ai_dq -%}
+{%- assign ai_text_key = "text=" | append: ai_dq -%}
+{%- assign ai_base = site.url | append: site.baseurl -%}
+{%- assign ai_src = include.page.content | default: "" | replace: ai_link_a, ai_base | replace: ai_link_b, "" -%}
+{%- assign ai_lines = ai_src | split: ai_nl -%}
+{%- assign ai_fence = false -%}
+{%- assign ai_callout = "" -%}
+{%- assign ai_quote = false -%}
+{%- for ai_l in ai_lines -%}
+  {%- assign ai_t = ai_l | strip -%}
+  {%- assign ai_t3 = ai_t | slice: 0, 3 -%}
+  {%- assign ai_t2 = ai_t | slice: 0, 2 -%}
+  {%- assign ai_tz = ai_t | slice: -1, 1 -%}
+  {%- if ai_t3 == "```" or ai_t3 == "~~~" -%}
+    {%- if ai_fence -%}{%- assign ai_fence = false -%}{%- else -%}{%- assign ai_fence = true -%}{%- endif -%}
+    {{ ai_l }}{{ ai_nl }}
+  {%- elsif ai_fence -%}
+    {{ ai_l }}{{ ai_nl }}
+  {%- elsif ai_t == ai_raw_a or ai_t == ai_raw_b -%}
+  {%- elsif ai_t contains ai_beta_tag -%}
+    {%- assign ai_since = "" -%}
+    {%- if ai_t contains ai_since_key -%}{%- assign ai_since = ai_t | split: ai_since_key | last | split: ai_dq | first -%}{%- endif -%}
+    {%- assign ai_btext = "This feature is in the beta release channel and may change before it reaches the stable release." -%}
+    {%- if ai_t contains ai_text_key -%}{%- assign ai_btext = ai_t | split: ai_text_key | last | split: ai_dq | first -%}{%- endif -%}
+    > **Beta{% if ai_since != "" %} (since {{ ai_since }}){% endif %}:** {{ ai_btext }}{{ ai_nl }}
+  {%- elsif ai_t2 == "{:" and ai_tz == "}" -%}
+    {%- if ai_t contains ".note" -%}{%- assign ai_callout = "Note" -%}
+    {%- elsif ai_t contains ".tip" -%}{%- assign ai_callout = "Tip" -%}
+    {%- elsif ai_t contains ".warning" -%}{%- assign ai_callout = "Warning" -%}
+    {%- elsif ai_t contains ".important" -%}{%- assign ai_callout = "Important" -%}
+    {%- endif -%}
+  {%- elsif ai_t == "" -%}
+    {%- assign ai_quote = false -%}
+    {{ ai_nl }}
+  {%- else -%}
+    {%- assign ai_out = ai_l | replace: ai_raw_a, "" | replace: ai_raw_b, "" -%}
+    {%- if ai_callout != "" -%}
+      > **{{ ai_callout }}:** {{ ai_out }}{{ ai_nl }}
+      {%- assign ai_callout = "" -%}
+      {%- assign ai_quote = true -%}
+    {%- elsif ai_quote -%}
+      > {{ ai_out }}{{ ai_nl }}
+    {%- else -%}
+      {{ ai_out }}{{ ai_nl }}
+    {%- endif -%}
+  {%- endif -%}
+{%- endfor -%}

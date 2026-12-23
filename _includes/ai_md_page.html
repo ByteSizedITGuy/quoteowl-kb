@@ -1,0 +1,29 @@
+{%- comment -%}
+  Machine-readable help center: the Markdown copy of one article.
+  Used by the generated pages under agents/md/ (one per article; see
+  scripts/generate-ai-companions.mjs). Usage:
+  {% include ai_md_page.html source=page.ai_source %}
+{%- endcomment -%}
+{%- assign ai_a = site.pages | where: "path", include.source | first -%}
+{%- if ai_a -%}
+{%- include ai_page_meta.html page=ai_a -%}
+---
+title: {{ ai_a.title | jsonify }}
+description: {{ ai_a.description | jsonify }}
+url: {{ ai_m_url }}
+markdown_url: {{ ai_m_md_url }}
+section: {{ ai_m_section_title | jsonify }}
+section_url: {{ ai_m_section_url }}
+beta: {{ ai_m_beta }}
+beta_since: {{ ai_m_beta_since | jsonify }}
+contains_beta: {{ ai_m_contains_beta }}
+documents_version: {{ site.quoteowl.product_version_documented | jsonify }}
+index: {{ site.url }}{{ site.baseurl }}/llms.txt
+---
+
+{% include ai_md_body.html page=ai_a %}
+{%- else -%}
+# Not found
+
+This Markdown copy has no matching article ({{ include.source }}). See {{ site.url }}{{ site.baseurl }}/llms.txt for the list of articles.
+{%- endif -%}

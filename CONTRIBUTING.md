@@ -69,3 +69,31 @@ Do not document features that are switched off, unreleased or only planned.
 - Promises about the future.
 
 The one deliberate exception is the outgoing webhook article: the header names and the signature-checking steps a customer needs to receive webhooks are documented, because the feature cannot be used without them.
+
+## Machine-readable copies for AI agents
+
+The site also publishes itself for AI assistants. Everything is built from the articles at build time; the only thing a writer has to do is below.
+
+| Address | What it is |
+|---|---|
+| `/llms.txt` | Every article, in menu order, with its description, linking to its Markdown copy ([llms.txt convention](https://llmstxt.org)). Start here. |
+| `/llms-full.txt` | The full text of every article in one file (large). |
+| `/docs/<section>/llms.txt` | The full text of one section. |
+| `/index.json` | Every article as JSON: addresses, section, group, description, beta flags, H2 headings, word count. |
+| `/docs/<section>/index.json` | The same for one section. |
+| `<article address>index.md` | The article as clean Markdown, e.g. `/docs/quotes/discounts/index.md`. |
+| `/for-ai-agents/` | The page for people (linked from the footer). |
+
+**When you add, move or delete an article,** run this once and commit what it changes:
+
+```
+node scripts/ai-companions.mjs
+```
+
+It writes one small page per article under `agents/md/` (its Markdown copy) and two per section under `agents/sections/`, and deletes the ones whose article is gone. `node scripts/ai-companions.mjs --check` changes nothing and fails if any article has no Markdown copy, or a copy has no article. Never edit the files under `agents/md/` or `agents/sections/` by hand.
+
+**At each release,** update `product_version_documented` and `product_version_stable` under `quoteowl:` in `_config.yml`.
+
+What the Markdown copies do with article syntax, so write articles the usual way: internal links become absolute `https://docs.quoteowl.tech/...` links; a beta marker becomes a line `> **Beta (since 1.22.54):** ...`; a callout becomes `> **Note:** ...` (also Tip, Warning, Important) and covers the one paragraph directly under the `{: .note }` line; `{% raw %}` markers are removed so placeholders read literally; code blocks are copied unchanged. Only the forms this guide describes are converted, so another Liquid tag or a different link form in an article will show up in the Markdown copy as written.
+
+How it works, for whoever maintains it: GitHub Pages builds pages in file-name order, and a page that reads another page's text gets its source only if it is built first. So the generated pages are named to come first: each Markdown copy keeps its article's file name with `.html` (`discounts.html` sorts before `discounts.md`), and the pages that read every article (`agents/00-*.txt`, `agents/00-index.json`, `agents/sections/00-*`) start with `00-`. Do not rename them. The order of articles comes from `_includes/ai_ordered_pages.html` (sections by `nav_order`; inside a section, the groups in `_data/nav_groups.yml`, then the `parent` tree); the conversion to Markdown is `_includes/ai_md_body.html`.

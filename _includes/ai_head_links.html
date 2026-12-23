@@ -1,0 +1,11 @@
+{%- comment -%}
+  Machine-readable help center: tells an AI agent reading any page where the
+  Markdown copy (help articles only) and the JSON index are.
+{%- endcomment -%}
+{%- assign ai_h_base = site.url | append: site.baseurl -%}
+{%- assign ai_h_parts = page.path | split: "/" -%}
+{%- if ai_h_parts[0] == "docs" %}
+<link rel="alternate" type="text/markdown" title="This article as Markdown" href="{{ ai_h_base }}{{ page.url }}index.md">
+{%- endif %}
+<link rel="alternate" type="application/json" title="Help center index (JSON)" href="{{ ai_h_base }}/index.json">
+<link rel="alternate" type="text/plain" title="Help center for AI agents (llms.txt)" href="{{ ai_h_base }}/llms.txt">

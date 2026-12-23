@@ -1,0 +1,13 @@
+---
+layout: none
+sitemap: false
+search_exclude: true
+nav_exclude: true
+---
+# QuoteOwl Help Center. Everything here is public; all crawlers are welcome.
+# For AI agents: {{ site.url }}{{ site.baseurl }}/llms.txt lists every article as Markdown,
+# and {{ site.url }}{{ site.baseurl }}/index.json describes every article as JSON.
+User-agent: *
+Allow: /
+
+Sitemap: {{ site.url }}{{ site.baseurl }}/sitemap.xml

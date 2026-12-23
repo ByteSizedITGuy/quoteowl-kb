@@ -1,0 +1,79 @@
+{%- comment -%}
+  Machine-readable help center: the ONE place that decides which pages are
+  help articles and in what order they come.
+
+  Sets two variables for the page that includes it:
+    ai_sections  the section index pages (docs/<slug>/index.md), in menu order
+    ai_pages     every help article (each section index page first, then its
+                 articles), in menu order
+
+  Everything is read at build time: a section is a folder under docs/ with an
+  index.md, sections come in nav_order; inside a section, articles come by
+  menu group first when _data/nav_groups.yml lists groups for it (groups in
+  listed order, nav_order inside a group), then by the parent / grand_parent
+  tree in nav_order.
+  Articles a parent/grand_parent walk does not reach are kept, after the
+  others, so nothing is ever dropped.
+{%- endcomment -%}
+{%- assign ai_docs = "" | split: "" -%}
+{%- assign ai_sections = "" | split: "" -%}
+{%- for ai_p in site.pages -%}
+  {%- assign ai_pp = ai_p.path | split: "/" -%}
+  {%- assign ai_ext = ai_p.name | slice: -3, 3 -%}
+  {%- if ai_pp[0] == "docs" and ai_pp.size >= 3 and ai_ext == ".md" -%}
+    {%- assign ai_docs = ai_docs | push: ai_p -%}
+    {%- if ai_pp.size == 3 and ai_p.name == "index.md" -%}
+      {%- assign ai_sections = ai_sections | push: ai_p -%}
+    {%- endif -%}
+  {%- endif -%}
+{%- endfor -%}
+{%- assign ai_sections = ai_sections | sort: "nav_order", "last" -%}
+{%- assign ai_pages = "" | split: "" -%}
+{%- assign ai_seen = "|" -%}
+{%- for ai_sec in ai_sections -%}
+  {%- assign ai_slug = ai_sec.path | split: "/" -%}
+  {%- assign ai_prefix = "docs/" | append: ai_slug[1] | append: "/" -%}
+  {%- assign ai_in = "" | split: "" -%}
+  {%- for ai_p in ai_docs -%}
+    {%- assign ai_head = ai_p.path | slice: 0, ai_prefix.size -%}
+    {%- if ai_head == ai_prefix and ai_p.path != ai_sec.path -%}
+      {%- assign ai_in = ai_in | push: ai_p -%}
+    {%- endif -%}
+  {%- endfor -%}
+  {%- assign ai_pages = ai_pages | push: ai_sec -%}
+  {%- assign ai_seen = ai_seen | append: ai_sec.path | append: "|" -%}
+  {%- comment -%} Menu groups, if the section has them (_data/nav_groups.yml): groups in listed order, articles by nav_order. {%- endcomment -%}
+  {%- assign ai_ng = site.data.nav_groups[ai_slug[1]] -%}
+  {%- if ai_ng and ai_ng.groups -%}
+    {%- for ai_grp in ai_ng.groups -%}
+      {%- assign ai_gp = ai_in | where: "group", ai_grp.key | sort: "nav_order", "last" -%}
+      {%- for ai_g in ai_gp -%}
+        {%- assign ai_key = "|" | append: ai_g.path | append: "|" -%}
+        {%- if ai_seen contains ai_key -%}{%- continue -%}{%- endif -%}
+        {%- assign ai_pages = ai_pages | push: ai_g -%}
+        {%- assign ai_seen = ai_seen | append: ai_g.path | append: "|" -%}
+      {%- endfor -%}
+    {%- endfor -%}
+  {%- endif -%}
+  {%- assign ai_kids = ai_in | where: "parent", ai_sec.title | sort: "nav_order", "last" -%}
+  {%- for ai_k in ai_kids -%}
+    {%- assign ai_key = "|" | append: ai_k.path | append: "|" -%}
+    {%- if ai_seen contains ai_key -%}{%- continue -%}{%- endif -%}
+    {%- assign ai_pages = ai_pages | push: ai_k -%}
+    {%- assign ai_seen = ai_seen | append: ai_k.path | append: "|" -%}
+    {%- assign ai_gkids = ai_in | where: "parent", ai_k.title | where: "grand_parent", ai_sec.title | sort: "nav_order", "last" -%}
+    {%- for ai_g in ai_gkids -%}
+      {%- assign ai_key = "|" | append: ai_g.path | append: "|" -%}
+      {%- if ai_seen contains ai_key -%}{%- continue -%}{%- endif -%}
+      {%- assign ai_pages = ai_pages | push: ai_g -%}
+      {%- assign ai_seen = ai_seen | append: ai_g.path | append: "|" -%}
+    {%- endfor -%}
+  {%- endfor -%}
+  {%- assign ai_rest = ai_in | sort: "nav_order", "last" -%}
+  {%- for ai_r in ai_rest -%}
+    {%- assign ai_key = "|" | append: ai_r.path | append: "|" -%}
+    {%- if ai_seen contains ai_key -%}{%- continue -%}{%- endif -%}
+    {%- assign ai_pages = ai_pages | push: ai_r -%}
+    {%- assign ai_seen = ai_seen | append: ai_r.path | append: "|" -%}
+  {%- endfor -%}
+{%- endfor -%}

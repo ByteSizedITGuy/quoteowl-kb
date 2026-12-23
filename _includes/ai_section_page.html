@@ -1,0 +1,27 @@
+{%- comment -%}
+  Machine-readable help center: one section's JSON index or full text.
+  Used by the generated pages under agents/sections/. Usage:
+  {% include ai_section_page.html kind="json" %}  or  kind="text"
+  The section comes from the calling page's ai_section.
+{%- endcomment -%}
+{%- include ai_ordered_pages.html -%}
+{%- assign ai_sp_prefix = "docs/" | append: page.ai_section | append: "/" -%}
+{%- assign ai_sp_pages = "" | split: "" -%}
+{%- for ai_sp_p in ai_pages -%}
+  {%- assign ai_sp_h = ai_sp_p.path | slice: 0, ai_sp_prefix.size -%}
+  {%- if ai_sp_h == ai_sp_prefix -%}{%- assign ai_sp_pages = ai_sp_pages | push: ai_sp_p -%}{%- endif -%}
+{%- endfor -%}
+{%- assign ai_sp_index = ai_sp_prefix | append: "index.md" -%}
+{%- assign ai_sp_sections = ai_sections | where: "path", ai_sp_index -%}
+{%- if include.kind == "json" -%}
+{%- include ai_json_doc.html pages=ai_sp_pages sections=ai_sp_sections scope=page.ai_section -%}
+{%- else -%}
+{%- assign ai_sp_sec = ai_sp_sections | first -%}
+{%- assign ai_sp_base = site.url | append: site.baseurl -%}
+# {{ site.title }}: {{ ai_sp_sec.title }}
+
+> Every article in the section "{{ ai_sp_sec.title }}" of the QuoteOwl help center, in menu order, as Markdown ({{ ai_sp_pages.size }} articles). It describes QuoteOwl as of version {{ site.quoteowl.product_version_documented | default: "the latest beta release" }}. Beta-only parts start with a line `> **Beta (since X.Y.Z):** ...`. Each article starts after a line `***` and an HTML comment `<!-- QUOTEOWL-HELP-ARTICLE: address -->`. Other sections: {{ ai_sp_base }}/llms.txt.
+{% for p in ai_sp_pages %}
+{% include ai_full_article.html page=p %}
+{%- endfor %}
+{%- endif -%}

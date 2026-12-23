@@ -1,0 +1,17 @@
+{%- comment -%}
+  Machine-readable help center: one article inside /llms-full.txt or a
+  section's llms.txt, with a delimiter block an agent can split on.
+  Usage: {% include ai_full_article.html page=some_page %}
+{%- endcomment -%}
+{%- include ai_page_meta.html page=include.page %}
+
+***
+
+<!-- QUOTEOWL-HELP-ARTICLE: {{ ai_m_url }} -->
+- Article: {{ include.page.title }}
+- URL: {{ ai_m_url }}
+- Markdown: {{ ai_m_md_url }}
+- Section: {{ ai_m_section_title }}
+- Beta: {% if ai_m_beta %}whole article is a beta feature{% if ai_m_beta_since %} (since {{ ai_m_beta_since }}){% endif %}{% elsif ai_m_contains_beta %}stable article with beta parts (marked "Beta" below){% else %}no{% endif %}
+
+{% include ai_md_body.html page=include.page %}

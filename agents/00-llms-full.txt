@@ -1,0 +1,17 @@
+---
+# Served at /llms-full.txt. Lives here, with a name starting "00-", so it is
+# built before the articles and reads their source text. See CONTRIBUTING.md.
+permalink: /llms-full.txt
+layout: none
+sitemap: false
+search_exclude: true
+nav_exclude: true
+---
+{%- include ai_ordered_pages.html -%}
+{%- assign ai_base = site.url | append: site.baseurl -%}
+# {{ site.title }}: full text
+
+> Every article of the QuoteOwl help center, in menu order, as Markdown. It describes QuoteOwl as of version {{ site.quoteowl.product_version_documented | default: "the latest beta release" }}{% if site.quoteowl.product_version_stable %} (stable channel: {{ site.quoteowl.product_version_stable }}){% endif %}. Beta-only parts start with a line `> **Beta (since X.Y.Z):** ...`. Each article starts after a line `***` and an HTML comment `<!-- QUOTEOWL-HELP-ARTICLE: address -->`. Index: {{ ai_base }}/llms.txt. Generated {{ site.time | date_to_xmlschema }}.
+{% for p in ai_pages %}
+{% include ai_full_article.html page=p %}
+{%- endfor %}

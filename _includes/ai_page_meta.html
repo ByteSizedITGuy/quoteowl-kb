@@ -1,0 +1,21 @@
+{%- comment -%}
+  Machine-readable help center: the ONE definition of an article's facts.
+  Usage: {% include ai_page_meta.html page=some_page %}
+  Sets: ai_m_slug, ai_m_section (page), ai_m_section_title, ai_m_url,
+  ai_m_md_url, ai_m_section_url, ai_m_is_section, ai_m_beta, ai_m_beta_since,
+  ai_m_contains_beta.
+  The Markdown copy of any page is its address followed by "index.md".
+{%- endcomment -%}
+{%- assign ai_m_base = site.url | append: site.baseurl -%}
+{%- assign ai_m_parts = include.page.path | split: "/" -%}
+{%- assign ai_m_slug = ai_m_parts[1] -%}
+{%- assign ai_m_section_path = "docs/" | append: ai_m_slug | append: "/index.md" -%}
+{%- assign ai_m_section = site.pages | where: "path", ai_m_section_path | first -%}
+{%- assign ai_m_section_title = ai_m_section.title | default: ai_m_slug -%}
+{%- assign ai_m_section_url = ai_m_base | append: "/docs/" | append: ai_m_slug | append: "/" -%}
+{%- assign ai_m_url = ai_m_base | append: include.page.url -%}
+{%- assign ai_m_md_url = ai_m_url | append: "index.md" -%}
+{%- if include.page.path == ai_m_section_path -%}{%- assign ai_m_is_section = true -%}{%- else -%}{%- assign ai_m_is_section = false -%}{%- endif -%}
+{%- if include.page.beta == true -%}{%- assign ai_m_beta = true -%}{%- else -%}{%- assign ai_m_beta = false -%}{%- endif -%}
+{%- assign ai_m_beta_since = include.page.beta_since -%}
+{%- if include.page.content contains "beta.html" -%}{%- assign ai_m_contains_beta = true -%}{%- else -%}{%- assign ai_m_contains_beta = false -%}{%- endif -%}

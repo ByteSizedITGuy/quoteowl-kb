@@ -1,0 +1,45 @@
+---
+# Served at /llms.txt. Lives here, with a name starting "00-", so it is built
+# before the articles and reads their source text. See CONTRIBUTING.md.
+permalink: /llms.txt
+layout: none
+sitemap: false
+search_exclude: true
+nav_exclude: true
+---
+{%- include ai_ordered_pages.html -%}
+{%- assign ai_base = site.url | append: site.baseurl -%}
+{%- assign ai_doc_ver = site.quoteowl.product_version_documented | default: "the latest beta release" -%}
+{%- assign ai_words = 0 -%}
+{%- for p in ai_pages -%}{%- assign ai_w = p.content | number_of_words -%}{%- assign ai_words = ai_words | plus: ai_w -%}{%- endfor -%}
+{%- assign ai_tokens = ai_words | times: 14 | divided_by: 10 -%}
+# {{ site.title }}
+
+> Public help center for QuoteOwl, a WordPress quoting plugin for managed service providers (MSPs) with Syncro PSA integration: setting it up, building and sending quotes, what the client sees, what happens after a quote is accepted, integrations, settings and troubleshooting. It describes QuoteOwl as of version {{ ai_doc_ver }}{% if site.quoteowl.product_version_stable %} (the stable release channel is at {{ site.quoteowl.product_version_stable }}){% endif %}; features that are only in the beta channel are marked.
+
+## How to use this help center (for AI agents)
+
+- Every link below goes to a clean Markdown copy of a page. The Markdown copy of any help page is its address followed by `index.md`: {{ ai_base }}/docs/quotes/discounts/ becomes {{ ai_base }}/docs/quotes/discounts/index.md.
+- JSON index of every article (title, addresses, section, description, headings, beta flags, word count): {{ ai_base }}/index.json. One section only: {{ ai_base }}/docs/SECTION/index.json, for example {{ ai_base }}/docs/quotes/index.json.
+- Full text of one section: {{ ai_base }}/docs/SECTION/llms.txt, for example {{ ai_base }}/docs/troubleshooting/llms.txt. Load these, or single articles, first.
+- Full text of the whole help center: {{ ai_base }}/llms-full.txt. It is large: {{ ai_pages.size }} articles, about {{ ai_words }} words, roughly {{ ai_tokens }} tokens. Prefer a section file or single articles unless you need everything.
+- Beta: QuoteOwl has a stable and a beta release channel. A whole article about a beta feature has `beta: true` and `beta_since` in its Markdown header; a beta part of an article starts with a line `> **Beta (since X.Y.Z):** ...`. A site on the stable channel does not have those parts until they reach stable. The list of beta articles is at {{ ai_base }}/beta/.
+- Callouts appear as `> **Note:**`, `> **Tip:**`, `> **Warning:**` and `> **Important:**`. Text in double curly brackets, such as `{{ "{{" }}client_name}}`, is a literal QuoteOwl placeholder, not a template error.
+- Human page about this: {{ ai_base }}/for-ai-agents/
+{% for sec in ai_sections %}
+## {{ sec.title }}
+{% assign ai_secslug = sec.path | split: "/" %}
+{%- assign ai_secprefix = "docs/" | append: ai_secslug[1] | append: "/" %}
+{% for p in ai_pages -%}
+{%- assign ai_h = p.path | slice: 0, ai_secprefix.size -%}
+{%- if ai_h == ai_secprefix -%}
+- [{% if p.path == sec.path %}{{ p.title }} (section overview){% else %}{{ p.title }}{% endif %}]({{ ai_base }}{{ p.url }}index.md){% if p.description %}: {{ p.description | strip_newlines }}{% endif %}{% if p.beta == true %} (Beta{% if p.beta_since %}, since {{ p.beta_since }}{% endif %}){% elsif p.content contains "beta.html" %} (has beta parts){% endif %}
+{% endif -%}
+{%- endfor -%}
+- [All of "{{ sec.title }}" as one file]({{ ai_base }}/docs/{{ ai_secslug[1] }}/llms.txt): the full text of every article in this section.
+{% endfor %}
+## Optional
+
+- [Full text of every article]({{ ai_base }}/llms-full.txt): about {{ ai_words }} words, roughly {{ ai_tokens }} tokens.
+- [JSON index]({{ ai_base }}/index.json): every article with its section, description, headings and beta flags.
+- [Beta features]({{ ai_base }}/beta/): the articles that cover beta-channel features.
