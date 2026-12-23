@@ -35,7 +35,7 @@ QuoteOwl is a WordPress plugin for managed service providers. You build a quote 
    - emails the person who created the quote, and anyone else on your notification list;
    - calls your webhook, if you set one up.
 
-   Each of these runs separately. If Syncro cannot be reached, the procurement order and the notifications are still created, and the push to Syncro is tried again later.
+   Each of these runs separately. If Syncro cannot be reached, the procurement order and the notifications are still created. For the billing in Syncro, see [Push status, failures and Retry]({{ "/docs/after-acceptance/syncro-push-status-and-retry/" | relative_url }}).
 
 {: .note }
 QuoteOwl bills what the client accepted, not everything that was on the quote. An optional item the client left out is not invoiced.

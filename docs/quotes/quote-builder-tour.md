@@ -128,7 +128,7 @@ Buttons appear when they apply to the quote's status.
 | **Save as Template** | When the quote has line items | See [Templates]({{ "/docs/quotes/templates/" | relative_url }}). |
 | **Clone Quote** | After the first save | See [Clone a quote]({{ "/docs/quotes/clone-a-quote/" | relative_url }}). |
 | **Mark as accepted…** | Sent or Viewed | Records an acceptance the customer gave by phone, email or in person. See [After a quote is accepted]({{ "/docs/after-acceptance/" | relative_url }}). |
-| **Push to Syncro** | Accepted | See [Integrations]({{ "/docs/integrations/" | relative_url }}). |
+| **Push to Syncro** | Accepted | Creates an invoice, estimate or ticket in Syncro by hand. See [Push an accepted quote to Syncro]({{ "/docs/after-acceptance/push-to-syncro/" | relative_url }}). |
 | **Tag Outcome** / **Update Outcome** | Accepted or Expired | See [Outcomes: won, lost, no decision]({{ "/docs/quotes/outcomes/" | relative_url }}). |
 | **Revise Quote** | Sent or Viewed | Replaces **Save** once the client has the quote. See [Revise a quote]({{ "/docs/quotes/revise-a-quote/" | relative_url }}). |
 | **Create Quote** / **Save** | Draft | Saves the quote. |

@@ -70,6 +70,11 @@ The quote's activity shows a "Post Acceptance Step Failed" entry. It does not sa
 | Tracker exists | The order's **Client Order Tracker** section. You can create it there. |
 | Reseller paperwork was sent | **Acceptance Details** on the quote, where you can resend it. |
 
+### When billing in Syncro fails
+{% include beta.html since="1.22.58" %}
+
+From version 1.22.58 a failed automatic push is emailed to your site's administration email address and shown on the procurement order and in the Syncro Push Log. QuoteOwl tries again by itself when Syncro certainly created nothing and the cause may pass, for example when Syncro could not be reached. Everything else waits for you. See [Push status, failures and Retry]({{ "/docs/after-acceptance/syncro-push-status-and-retry/" | relative_url }}).
+
 ## Related
 
 - [The acceptance email]({{ "/docs/after-acceptance/acceptance-notifications/" | relative_url }})

@@ -78,13 +78,31 @@ Use this when automatic push is off, or to create an extra record such as a tick
 
 On success the dialog shows the new record's ID and an **Open in Syncro** link. The dialog's **Push History** lists earlier pushes for the quote.
 
-{: .warning }
-A push by hand always creates **one** record holding all billable lines, whatever your push strategy is. If the quote was already billed by the automatic push, an **Invoice** pushed by hand creates a second invoice and bills the client twice. Check the Syncro Push Log and the customer in Syncro first.
-
 {: .note }
-An invoice pushed by hand is not linked to the procurement order. To track its payment, link it on the order. See [Payment status]({{ "/docs/after-acceptance/payment-status/" | relative_url }}).
+A push by hand always creates **one** record holding all billable lines, whatever your push strategy is.
 
-If you push the same kind of record by hand twice, the dialog warns "A {type} was already pushed on {date}. Pushing again will create a duplicate."
+### Push a quote that is already in Syncro
+{% include beta.html since="1.22.58" %}
+
+From version 1.22.58 QuoteOwl refuses to push the same quote twice. If it was already pushed, automatically or by hand, or an invoice is linked to its order, a new push is refused and the message names what is there: "This quote was already pushed to Syncro: invoice #… Pushing it again would create a duplicate." The same happens when an earlier push may have reached Syncro. An invoice or an estimate stops another of either. A ticket stops only another ticket.
+
+- **One part is billed and the other is not.** The message says which part is missing. An Admin clicks **Retry** beside that part in **Push History**, and only that part is billed.
+- **You want a second copy on purpose.** An Admin can push anyway: type `push again` in the box and click **Push anyway**. This creates a new record, and the client could be billed twice. Other users are told that only an Admin can do this.
+
+### Invoices are linked to the order
+{% include beta.html since="1.22.58" %}
+
+From version 1.22.58 every invoice QuoteOwl creates is linked to the quote's procurement order, also with the single invoice strategy and when you push by hand. QuoteOwl then follows its payment. If you use a site-wide payment link, the client's order tracker may show a pay button as a result. See [The payment button on the tracker]({{ "/docs/after-acceptance/order-tracker-payment-button/" | relative_url }}).
+
+An invoice that is already linked is not replaced.
+
+### Pushing by hand in earlier versions
+
+In version 1.22.57 and earlier, including the stable release:
+
+- A second push is not refused. If the quote was already billed by the automatic push, an **Invoice** pushed by hand creates a second invoice and bills the client twice. Check the Syncro Push Log and the customer in Syncro first.
+- If you push the same kind of record by hand twice, the dialog only warns "A {type} was already pushed on {date}. Pushing again will create a duplicate."
+- An invoice pushed by hand is not linked to the procurement order. To track its payment, link it on the order. See [Payment status]({{ "/docs/after-acceptance/payment-status/" | relative_url }}).
 
 ## Pushing twice automatically
 

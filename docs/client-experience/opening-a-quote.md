@@ -88,6 +88,11 @@ Archiving a quote withdraws it. The client link shows the "no longer available" 
 
 If you set a **View Limit** on the quote, the link stops opening once the client has opened it that many times. Your own opens while signed in do not count.
 
+#### Once the quote is accepted
+{% include beta.html since="1.22.58" %}
+
+From version 1.22.58 the limit applies only until the quote is accepted. An accepted quote opens for the client however often they have used the link. On the stable release the limit keeps counting after acceptance and can close the accepted page.
+
 ## Answering a client who says "the link doesn't work"
 
 1. Ask what the page says. The heading **Proposal Unavailable** with one of the sentences above tells you which case it is.

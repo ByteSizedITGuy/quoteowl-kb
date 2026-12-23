@@ -46,6 +46,11 @@ A user sees only the sidebar items their role allows. Items they cannot use are 
 {: .note }
 The **Dashboard** is shown to every role, but some of its panels read information only an Admin may see. A Manager or Rep sees **Health check failed** in place of the System Health row and an error in place of the procurement panel, and a Rep also sees an error in place of the sales figures. That is expected for those roles and does not mean something is broken.
 
+### Pushing to Syncro
+{% include beta.html since="1.22.58" %}
+
+Anyone who can edit an accepted quote can push it to Syncro by hand. From version 1.22.58 only an Admin can push a quote that is already in Syncro, or may be. **Retry** is for Admins only. See [Push an accepted quote to Syncro]({{ "/docs/after-acceptance/push-to-syncro/" | relative_url }}).
+
 ## The three per-user permissions
 
 These are the tick boxes in the team table. They apply to Reps and Managers. An Admin always has all three, and they cannot be switched off.

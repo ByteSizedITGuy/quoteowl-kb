@@ -22,9 +22,16 @@ The number beside **Procurement** in the menu counts things that need attention.
 
 - "N items need tracking": external vendor items that are more than three days old, have no tracking number and have not arrived.
 - "N items overdue": items whose latest estimated arrival date has passed with no actual delivery date.
-- "N sync errors": quotes with a failed invoice or estimate push that has not succeeded since. Only pushes of the single invoice strategy and pushes by hand are counted. A failed split billing push is not counted here. Find those with **Sync errors only**.
+- "N sync errors": quotes with a failed push to Syncro. What is counted depends on your version. See [What counts as a sync error](#what-counts-as-a-sync-error).
 
 Items on orders that are complete, cancelled or archived are not counted. When there is nothing to do, the dashboard reads "Procurement: All clear".
+
+### What counts as a sync error
+{% include beta.html since="1.22.58" %}
+
+From version 1.22.58 "N sync errors" counts every quote with something that was not pushed to Syncro, or may not have been: either side of split billing, a single invoice, an estimate or a ticket. The number may rise after you update, because it now includes old failures that were not counted before. **Sync errors only** lists the orders. A quote that has no order is counted too; find it in the **Syncro Push Log** with the filter **Needs attention**.
+
+In earlier versions, including the stable release, only failed invoice and estimate pushes of the single invoice strategy and pushes by hand are counted. Find failed split billing pushes with **Sync errors only**.
 
 ## List View and By Vendor
 
@@ -78,6 +85,11 @@ On the stable release the list has no tabs. A status filter that starts on **Ope
 | **Tracker** | **No tracker**, or **Active**, **Hidden** or **Superseded**, with how often the client opened it and any pay button clicks. |
 | **Sync** | A green check when the quote was pushed to Syncro, an amber dot when no push is recorded yet, a red cross when a push failed and has not succeeded since, and a grey dash for an order with no quote. |
 | **Updated** | The date of the last change. |
+
+### The grey circle in the Sync column
+{% include beta.html since="1.22.58" %}
+
+A grey circle means a failed push was dismissed and QuoteOwl has no record of that part in Syncro. The amber dot also shows while a push is running. See [Push status, failures and Retry]({{ "/docs/after-acceptance/syncro-push-status-and-retry/" | relative_url }}).
 
 ## Actions on a row
 {% include beta.html since="1.22.53" %}

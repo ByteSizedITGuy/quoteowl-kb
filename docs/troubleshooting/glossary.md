@@ -78,7 +78,7 @@ The words QuoteOwl uses, in plain language. Words in **bold** are written the wa
 : A setting in the quote's **Security** card. The client must type the password you give them before the quote opens.
 
 **View Limit**
-: The largest number of times the client link may be opened. When it is reached, the client sees a "Proposal Unavailable" page.
+: The largest number of times the client link may be opened. When it is reached, the client sees a "Proposal Unavailable" page. From version 1.22.58 it stops applying once the quote is accepted.
 
 ## Line items
 
@@ -334,6 +334,19 @@ These features are not on the stable channel yet.
 
 **Hidden from client** (section discount)
 : A section discount whose **Show this discount to the client** box is unticked. The client pays the lower prices and sees no banner, no crossed-out prices and no saving for it. The builder marks the section's discount badge "hidden from client".
+
+### Syncro push statuses
+
+{% include beta.html since="1.22.58" %}
+
+**Check Syncro**
+: The status of a push that failed although Syncro may have created the record. Look at the customer in Syncro before you retry.
+
+**Not Invoiced**
+: The status of an estimate that is in Syncro but was never turned into an invoice.
+
+**Dismiss**
+: An action in the Syncro Push Log that takes one failed push off the sync errors when you have dealt with it yourself. Nothing is sent to Syncro.
 
 ## Related
 

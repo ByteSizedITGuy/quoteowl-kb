@@ -27,6 +27,11 @@ An invoice is linked automatically only when QuoteOwl itself created it by pushi
 {: .note }
 The **Invoice Number** box on each card is a free-text label for your own reference. Typing a number there does not link anything.
 
+### Which invoices are linked from version 1.22.58
+{% include beta.html since="1.22.58" %}
+
+Every invoice QuoteOwl creates is linked. In earlier versions, including the stable release, an invoice created with the single invoice strategy or pushed by hand is not linked. Link it yourself.
+
 ## When QuoteOwl checks
 
 - **When you open the order.** QuoteOwl asks Syncro for the latest status, though not more often than every few minutes for the same order.
@@ -69,7 +74,7 @@ If the client's order tracker is live, marking the last unpaid side as paid also
 ### An invoice is linked but the status is still wrong
 
 1. Open the order. That triggers a fresh check.
-2. If a yellow banner appears beginning "Syncro sync error:", click **View Error Details**. Common reasons: "Invoice not found in Syncro." (the invoice was deleted; unlink it and link the right one) and "Circuit breaker open — Syncro API temporarily unavailable." (the connection is paused).
+2. If a yellow banner appears, read the reason. The banner begins "Could not refresh the payment status from Syncro:" from version 1.22.58. In earlier versions it begins "Syncro sync error:" and you click **View Error Details**. Common reasons: "Invoice not found in Syncro." (the invoice was deleted; unlink it and link the right one) and "Circuit breaker open — Syncro API temporarily unavailable." (the connection is paused).
 3. Check the status line. If it says "Set manually", someone fixed the status by hand; link the invoice to return it to automatic checking.
 4. Check the invoice in Syncro. If its balance due is not zero there, QuoteOwl is right.
 

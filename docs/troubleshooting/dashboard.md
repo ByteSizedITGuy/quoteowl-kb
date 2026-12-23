@@ -43,6 +43,13 @@ Items that have arrived or been cancelled, and items on finished orders, are not
 
 Users who cannot manage procurement see "Failed to load procurement summary" here.
 
+### What counts as a sync error
+{% include beta.html since="1.22.58" %}
+
+From version 1.22.58 **sync errors** counts every quote with something that was not pushed to Syncro, or may not have been: split billing, a single invoice, an estimate or a ticket. The number may rise after the update, because older failures are now counted too. A failure stops counting once that part is pushed, its invoice is linked, its payment is recorded by hand or its entry is dismissed.
+
+Under the box, **See the sync errors in the Syncro Push Log** opens the log. See [Push status, failures and Retry]({{ "/docs/after-acceptance/syncro-push-status-and-retry/" | relative_url }}).
+
 ### Archived orders
 
 {% include beta.html since="1.22.53" %}

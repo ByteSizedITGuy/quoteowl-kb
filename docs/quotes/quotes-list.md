@@ -45,7 +45,7 @@ Search also finds a quote by its reseller's name, and the search box reads **Sea
   - **Hot** (a flame): the client opened the quote three or more times in the last 48 hours.
   - A yellow dot: the client opened it once or twice in the last 48 hours.
   - A padlock: the quote is password protected.
-  - An eye with two numbers, such as **2/5**: views used out of the view limit.
+  - An eye with two numbers, such as **2/5**: views used out of the view limit. The first number can be higher than the second on an accepted quote. See [After the quote is accepted]({{ "/docs/quotes/password-and-view-limits/" | relative_url }}).
   - A number: how many follow-up reminders have gone out.
 - **Client.**
 - **Status.** Draft, Pending, Sent, Viewed, Accepted or Expired. When the client has opened the quote, the status shows the number of views; hover over it to see when each view happened. If you tagged an outcome (Won, Lost, No Decision) it appears here too. A finished quote that is not yet archived is marked **Archivable**. Nothing is archived automatically.

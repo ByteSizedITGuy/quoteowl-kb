@@ -32,10 +32,15 @@ A line under each side tells you where its status comes from:
 | "Set manually — the nightly Syncro poll will not change it." | You set it. QuoteOwl leaves it alone. |
 | "No Syncro invoice linked, so payment status cannot update on its own." | QuoteOwl has no invoice to read. Link one or set the status by hand. |
 
-An invoice is linked for you when QuoteOwl creates it in Syncro after acceptance. An invoice you created yourself in Syncro is not linked until you link it.
+An invoice is linked for you when split billing creates it in Syncro after acceptance. An invoice you created yourself in Syncro is not linked until you link it.
 
 {: .note }
 Both blocks always appear, even when the order has only one-time or only recurring items. Ignore the side the order has no items for.
+
+### Which invoices are linked for you
+{% include beta.html since="1.22.58" %}
+
+From version 1.22.58 every invoice QuoteOwl creates is linked, also with the single invoice strategy and when you push by hand. A single invoice that holds one-time and recurring items is linked to both sides. In earlier versions, including the stable release, link those invoices yourself.
 
 ## When QuoteOwl reads from Syncro
 

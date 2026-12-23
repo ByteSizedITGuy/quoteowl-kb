@@ -54,6 +54,15 @@ On the **Quotes** list, an eye badge such as **3/5** shows views used against th
 {: .warning }
 A client who opens the quote on their phone, then their laptop, then shows a colleague has used three views. Set the limit with room to spare, or a genuine buyer will be locked out. If that happens, revise the quote with a higher limit and send the new version.
 
+### After the quote is accepted
+{% include beta.html since="1.22.58" %}
+
+From version 1.22.58 the view limit applies only until the quote is accepted. After that the client can open the accepted page, and download its files, as often as they like: it is their record of what was agreed. A password still applies after acceptance.
+
+Opens are still counted, so the eye badge on an accepted quote can show more views than the limit, such as **7/5**. That is normal, and the client is not locked out.
+
+In earlier versions, including the stable release, the limit keeps counting after acceptance. A client who uses it up can no longer open the quote they accepted. Allow for that when you choose a number.
+
 ## The default view limit
 
 An administrator can set a **Default View Limit** for new quotes under **Settings**. A quote starts with that limit and you can change it on the draft. See [Settings and administration]({{ "/docs/settings/" | relative_url }}).

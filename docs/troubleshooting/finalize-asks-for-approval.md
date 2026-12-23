@@ -39,12 +39,19 @@ The margin and value rules look at the value of **every** line on the quote, inc
 
 1. Type why this pricing is right in **Reason for your approvers**. The field is required.
 2. Click **Submit for Approval**.
-3. The quote's status becomes **Pending Approval** and it appears on the **Approvals** screen. Tell one of your approvers that it is waiting.
+3. The quote's status becomes **Pending Approval** and it appears on the **Approvals** screen.
 4. Wait for the decision, or change the quote so it no longer breaks the rule (see "Withdraw" below).
 
 If the quote no longer breaks a rule when you submit, it is finalized straight away and the link dialog opens.
 
 **Who can submit:** the person who created the quote, or anyone who can approve quotes. Others see "Only the person who created this quote, or someone who can approve quotes, can submit it for internal approval. Ask one of them to finalize it."
+
+### Do I need to tell an approver?
+{% include beta.html since="1.22.58" %}
+
+Not from version 1.22.58. Everyone who can approve quotes, except the person who submitted this one, gets an email and a WordPress notice. If they say they got nothing, see [Making sure email is delivered]({{ "/docs/getting-started/email-delivery/" | relative_url }}). If you are the only person who can approve quotes, open **Approvals** yourself.
+
+In earlier versions, including the stable release, nobody is notified. Tell one of your approvers that the quote is waiting.
 
 ### What the approver does
 

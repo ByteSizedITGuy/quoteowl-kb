@@ -32,7 +32,7 @@ While the connection is paused:
 | Affected | What you see |
 |---|---|
 | Billing accepted quotes in Syncro | The push fails with "Syncro circuit breaker is open — API calls are temporarily blocked." |
-| Payment status checks | An order page shows "Syncro sync error: Circuit breaker open — Syncro API temporarily unavailable." The nightly check is skipped. |
+| Payment status checks | An order page shows "Circuit breaker open — Syncro API temporarily unavailable." The nightly check is skipped. |
 | Linking an invoice, importing a customer or product, creating a customer | "Syncro is temporarily unavailable after repeated failures. Try again in a few minutes." |
 
 The scheduled sync of products and customers is not paused by this.
@@ -40,7 +40,14 @@ The scheduled sync of products and customers is not paused by this.
 WordPress also shows a notice: "QuoteOwl: Syncro API connection issues detected. Automatic polling paused." The notice stays until you dismiss it, even after the connection recovers.
 
 {: .important }
-A quote accepted while the connection is paused is still accepted, and its procurement order is still created. Only the Syncro billing step fails. Afterwards, check the **Sync** column in **Procurement** and the Syncro Push Log. With split billing a push stopped by the pause leaves no row in the log. See [Push status, failures and Retry]({{ "/docs/after-acceptance/syncro-push-status-and-retry/" | relative_url }}).
+A quote accepted while the connection is paused is still accepted, and its procurement order is still created. Only the Syncro billing step fails. Afterwards, check the **Sync** column in **Procurement** and the Syncro Push Log. See [Push status, failures and Retry]({{ "/docs/after-acceptance/syncro-push-status-and-retry/" | relative_url }}).
+
+### Quotes accepted during a pause
+{% include beta.html since="1.22.58" %}
+
+From version 1.22.58 an automatic push stopped by the pause is recorded, emailed to your site's administration email address and tried again by itself: after 5 minutes, then 30 minutes, 2 hours and 12 hours. It shows as **Pending Retry**. A push by hand is not tried again; click **Retry** when the pause is over.
+
+In earlier versions, including the stable release, this works only with the single invoice strategy. With split billing a push stopped by the pause leaves no row in the log and is not retried.
 
 ## Check the state
 

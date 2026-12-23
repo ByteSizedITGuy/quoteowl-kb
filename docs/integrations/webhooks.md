@@ -145,6 +145,14 @@ Things to know about the contents:
 {: .important }
 The message contains personal details: the names and email addresses of the client contact and of the person who accepted. Treat the whole message as confidential and send it only to systems that are allowed to hold it.
 
+### The quote number
+{% include beta.html since="1.22.58" %}
+
+From version 1.22.58 the `quote` object has `quote_number`: the number printed on the quote, as text. Use it to match a message to a quote your team can look up.
+
+{: .warning }
+From the same version `quote.uuid` is no longer sent. In earlier versions, including the stable release, the `quote` object has `uuid` and no `quote_number`. If an automation reads `quote.uuid`, change it to `quote.quote_number`, or to `quote_id` if it only needs a value that identifies the quote on your site. Click **Send Test** after you update to see a message in the new form.
+
 ### Acknowledged items
 {% include beta.html since="1.22.54" %}
 

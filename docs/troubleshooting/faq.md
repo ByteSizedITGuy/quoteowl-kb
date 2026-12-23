@@ -254,6 +254,18 @@ Yes, on the beta channel. Tick **Client must acknowledge this item** on a line a
 
 Yes, on the beta channel. The Procurement list has **Open**, **Complete** and **Archived** tabs. Archiving an order also hides its client tracker link until you restore the order.
 
+### Can QuoteOwl bill a quote in Syncro twice?
+
+{% include beta.html since="1.22.58" %}
+
+From version 1.22.58 a second push of the same quote is refused, and the message names the invoice that is already there. Only an Admin can push anyway, by typing a phrase. If one part of a quote is missing in Syncro, **Retry** on that part bills it without billing the other part again. See [Push an accepted quote to Syncro]({{ "/docs/after-acceptance/push-to-syncro/" | relative_url }}).
+
+### Is my approver told that a quote is waiting?
+
+{% include beta.html since="1.22.58" %}
+
+Yes, from version 1.22.58. Everyone who can approve quotes, except the person who submitted it, gets an email and a WordPress notice. In earlier versions, including the stable release, tell your approver yourself.
+
 ## Related
 
 - [Glossary]({{ "/docs/troubleshooting/glossary/" | relative_url }})

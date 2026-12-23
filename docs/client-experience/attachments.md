@@ -41,6 +41,11 @@ A quote with no client-visible files has no **Documents** section at all.
 
 A file can be downloaded only while the quote page itself opens. When the client link shows a notice instead of the quote, because the quote is expired, archived, replaced by a newer version or over its view limit, the files cannot be downloaded either. On a password-protected quote the client enters the password before they can download.
 
+### View limits on an accepted quote
+{% include beta.html since="1.22.58" %}
+
+From version 1.22.58 a view limit no longer applies once the quote is accepted, so the client can keep downloading the files. A password still applies.
+
 ## On an accepted quote
 
 The **Documents** section stays on the accepted quote, so the client can come back for the files. It is inside the **View Proposal Details** fold-out, with the rest of the quote.

@@ -54,6 +54,13 @@ The fourth rule exists because "unpaid" is also the starting state of every orde
 {: .tip }
 To remove the button for a client who paid you another way, tick the **Payment Received** step or set the order's payment status to paid. See [Payment status]({{ "/docs/after-acceptance/payment-status/" | relative_url }}).
 
+### Invoices QuoteOwl creates are linked
+{% include beta.html since="1.22.58" %}
+
+From version 1.22.58 every invoice QuoteOwl creates is linked to the order, also with the single invoice strategy and when you push by hand. In earlier versions, including the stable release, only split billing links them. If you use a site-wide default link, a client may therefore see the button on orders where it did not show before.
+
+If you had set a side's payment status by hand and an invoice is then pushed for it, the side follows the new invoice from then on and starts as **Unpaid**.
+
 ## What the client sees
 
 ### The Payment card

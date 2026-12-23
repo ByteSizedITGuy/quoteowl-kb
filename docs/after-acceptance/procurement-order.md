@@ -51,6 +51,11 @@ This section creates and manages the page your client follows their order on. Se
 
 Two blocks, **One-Time Invoice** and **Recurring Invoice**, show the payment status of each side and let you link an invoice or set the status by hand. See [Payment status]({{ "/docs/after-acceptance/payment-status/" | relative_url }}).
 
+### Not pushed to Syncro
+{% include beta.html since="1.22.58" %}
+
+When part of the quote did not reach Syncro, a red box above this section lists each missing part with the reason and its own **Retry**. A part you dismissed is listed in a grey box. See [Push status, failures and Retry]({{ "/docs/after-acceptance/syncro-push-status-and-retry/" | relative_url }}).
+
 ## Internal Notes
 
 Type anything your team needs to know about the order. The note saves when you leave the box. It is labelled "Never exposed to clients" and it never appears on the tracker or in any email.

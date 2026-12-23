@@ -35,9 +35,23 @@ You can see trouble coming. The totals bar shows **Below N% floor** when the mar
 4. In **Reason for your approvers**, explain why the quote should go out as it is, for example "Competitive displacement — matching an incumbent's price for year one." A reason is required.
 5. Click **Submit for Approval**.
 
-The quote's status becomes **Pending Approval**, and your approvers are notified.
+The quote's status becomes **Pending Approval** and it appears in the **Approval Queue**.
 
 You can submit a quote if you created it or if you are an approver yourself.
+
+### How your approvers find out
+{% include beta.html since="1.22.58" %}
+
+From version 1.22.58 everyone who can approve quotes (Admins and Managers) is told at once:
+
+- an email with the subject "Quote '(title)' needs your approval";
+- a notice the next time they open a WordPress admin page. It is shown once.
+
+Both name the quote, who submitted it and its total value. For an approver with **View Cost** both also give the margin, and the email gives the reason. An approver without it gets no margin figures, and the email gives the reason only as "pricing review".
+
+The person who submits the quote is not notified, even if they are an approver themselves. If nobody else in your team can approve quotes, nobody is told. The quote still waits in the **Approval Queue**.
+
+In earlier versions, including the stable release, approvers are not notified. Tell one of them yourself that the quote is waiting.
 
 ## While a quote is awaiting approval
 

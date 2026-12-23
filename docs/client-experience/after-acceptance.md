@@ -90,7 +90,12 @@ Acceptance starts your follow-up work: billing records in Syncro when you have t
 
 **"Can I get a copy?"** The link keeps working as the record, and the client can print the page after opening **View Proposal Details**. You can also download the PDF from the quote in QuoteOwl and send it. See [Printing and the PDF]({{ "/docs/client-experience/printing-and-pdf/" | relative_url }}).
 
-**"The link stopped working."** An accepted quote stays open after its expiry date passes. It stops opening if you archive the quote, or if you set a view limit on the quote and the client has used it up. A view limit keeps counting after acceptance.
+**"The link stopped working."** An accepted quote stays open after its expiry date passes. It stops opening if you archive the quote. On the stable release it also stops opening when the quote has a view limit and the client has used it up.
+
+### View limits and passwords on an accepted quote
+{% include beta.html since="1.22.58" %}
+
+From version 1.22.58 a view limit stops applying once the quote is accepted. The client can open the accepted page as often as they like. If the quote has a password, the client still needs it.
 
 ## Related
 

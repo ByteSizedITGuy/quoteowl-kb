@@ -59,6 +59,16 @@ The test is marked **[TEST]**. No quote is created or changed.
 
 All of them use your site's email setup and your [branding]({{ "/docs/getting-started/branding/" | relative_url }}).
 
+### Approval requests
+{% include beta.html since="1.22.58" %}
+
+From version 1.22.58, when a quote is submitted for internal approval, everyone who can approve quotes gets an email and a WordPress notice, except the person who submitted it. An approver without the **View Cost** permission gets no margin figures. There is nothing to set up. In earlier versions, including the stable release, approvers are not notified. See [Approvals]({{ "/docs/quotes/approvals/" | relative_url }}).
+
+### Failed pushes to Syncro
+{% include beta.html since="1.22.58" %}
+
+When an automatic push to Syncro fails, QuoteOwl emails your site's **Administration Email Address**, which is set in WordPress under **Settings → General**. Make sure somebody reads that mailbox. In earlier versions, including the stable release, this email is sent only with the **Single invoice** strategy. See [Push status, failures and Retry]({{ "/docs/after-acceptance/syncro-push-status-and-retry/" | relative_url }}).
+
 ## Other ways to be told
 
 - The **Recently Accepted** list on the **Dashboard** shows the latest acceptances.

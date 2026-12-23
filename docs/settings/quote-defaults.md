@@ -106,6 +106,11 @@ Set **0** or **Unlimited** for no limit. New quotes start with this limit. The l
 {: .warning }
 Every opening of the client link counts, including the client reopening it from their email and forwarding it to colleagues. A low limit can lock a genuine client out. If you use one, tell your team how to raise it on a quote. Use the **Review link** or **Preview**, not the client link, when you want to look at a quote yourself: those do not count.
 
+### Accepted quotes
+{% include beta.html since="1.22.58" %}
+
+From version 1.22.58 a view limit stops applying once the quote is accepted. On the stable release it keeps counting, so a low limit can also lock a client out of the quote they accepted.
+
 ## Defaults set elsewhere
 
 | Default | Where |

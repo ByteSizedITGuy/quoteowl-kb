@@ -59,6 +59,11 @@ Your WordPress user has no QuoteOwl role. Being a WordPress Administrator does n
 
 The **Help** button for bug reports is also for Admins only. To get an item you do not see, ask an Admin to change your role.
 
+### "Only an Admin can push it anyway."
+{% include beta.html since="1.22.58" %}
+
+You tried to push a quote to Syncro that is already there, or may be. Another push could bill the client twice, so from version 1.22.58 only an Admin can do it. If part of the quote is missing in Syncro, ask an Admin to use **Retry** on that part. See [Push status, failures and Retry]({{ "/docs/after-acceptance/syncro-push-status-and-retry/" | relative_url }}).
+
 ### "I cannot see cost"
 
 Without **View Cost**, cost and margin are left out completely. Nothing is greyed out or shown as zero:

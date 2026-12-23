@@ -75,6 +75,11 @@ Prefer **Archive**. Old quotes still refer to these records.
 
 For Admins. When something is waiting it lists items that need tracking details, items that are overdue, and orders whose push to Syncro failed; click the panel to open **Procurement**. When nothing is waiting it reads **Procurement: All clear**. A Manager or Rep sees an error here instead, because they cannot open procurement. See [After a quote is accepted]({{ "/docs/after-acceptance/" | relative_url }}).
 
+### Sync errors
+{% include beta.html since="1.22.58" %}
+
+From version 1.22.58 the count also includes failed split billing pushes and failed tickets, so it may rise after you update. **See the sync errors in the Syncro Push Log**, under the panel, opens the log.
+
 ## Sales figures
 
 Six tiles summarise your quoting: **Quotes Sent**, **Quotes Viewed**, **Quotes Accepted**, **Win Rate** (accepted, out of accepted plus expired), **Avg Time to Accept** and **Hot Leads** with the value of that pipeline.
@@ -116,7 +121,10 @@ See the state under **Settings → Integrations → Circuit Breaker Status**:
 
 To end a pause early, for example after you have replaced an expired API key, click **Force Close Circuit** and confirm. Do this only once you have fixed the cause; otherwise the pause simply starts again.
 
-Pushes to Syncro that failed during the pause are retried automatically later.
+### Pushes that failed during a pause
+{% include beta.html since="1.22.58" %}
+
+From version 1.22.58 an automatic push that was stopped by the pause is retried by itself later, up to four times. In earlier versions, including the stable release, that happens only with the single invoice strategy. With split billing, check **Procurement** afterwards. See [Push status, failures and Retry]({{ "/docs/after-acceptance/syncro-push-status-and-retry/" | relative_url }}).
 
 ## Notices in the WordPress admin
 

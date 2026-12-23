@@ -82,6 +82,11 @@ The view limit cannot be changed on a quote that is already finalized. To stop t
 {: .tip }
 Your own checks do not use up views. Opening the client link while you are signed in to QuoteOwl is recorded as a staff view, and **Preview** and the review link are never counted.
 
+### The quote is already accepted
+{% include beta.html since="1.22.58" %}
+
+From version 1.22.58 a view limit does not apply to an accepted quote, so it cannot be the reason the link does not open. The eye badge may show more views than the limit, such as **7/5**; that is only a count. On the stable release a used-up limit also closes an accepted quote.
+
 ## The client cannot get past the password
 
 **Why:** the quote has **Password protect this quote** ticked. The client sees "Enter the password provided by" followed by your company name. A wrong password shows "Incorrect password. Please try again." After several wrong attempts the page pauses for a while and shows "Too many attempts. Please wait a moment and try again."
