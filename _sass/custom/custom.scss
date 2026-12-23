@@ -95,8 +95,25 @@ a.skip-to-main:active {
   }
 
   margin-left: -0.375rem;
-  background-color: $qo-logo-plate;
   border-radius: 6px;
+}
+
+// The light-lettered logo replaces the normal one in dark mode, on screen only:
+// printed pages are always light.
+.qo-logo--dark {
+  display: none;
+}
+
+@media screen {
+  html[data-qo-theme="dark"] {
+    .qo-logo {
+      display: none;
+    }
+
+    .qo-logo--dark {
+      display: block;
+    }
+  }
 }
 
 .qo-logo-suffix {

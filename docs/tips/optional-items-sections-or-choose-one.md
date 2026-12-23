@@ -69,7 +69,7 @@ QuoteOwl gives a client five kinds of choice. They look different on the page an
 ## Related
 
 - [Optional items and quantity changes]({{ "/docs/client-experience/optional-items-and-quantities/" | relative_url }})
-- [Optional sections]({{ "/docs/client-experience/optional-sections/" | relative_url }})
+- [How clients use optional sections]({{ "/docs/client-experience/optional-sections/" | relative_url }})
 - [Choose-one options, option cards and the comparison table]({{ "/docs/client-experience/choose-one-options/" | relative_url }})
 - [Term pricing choices]({{ "/docs/client-experience/term-pricing/" | relative_url }})
 - [Using options that start off without confusing totals]({{ "/docs/tips/default-off-options/" | relative_url }})

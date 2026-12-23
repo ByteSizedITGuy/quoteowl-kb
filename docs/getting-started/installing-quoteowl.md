@@ -14,9 +14,18 @@ QuoteOwl installs like any other WordPress plugin that comes as a .zip file. Do 
 
 - You are signed in to WordPress as an Administrator.
 - The site meets the [requirements]({{ "/docs/getting-started/requirements/" | relative_url }}).
-- You have the QuoteOwl plugin .zip file.
+- You can sign in to your QuoteOwl account at [quoteowl.tech](https://quoteowl.tech/login).
 
-## Steps
+## Download the plugin
+
+1. Sign in at [quoteowl.tech](https://quoteowl.tech/login).
+2. On your dashboard, under **Download Plugin**, click **Download QuoteOwl Plugin**. You get the current stable release as a .zip file. Do not unzip it.
+
+Your license key is on the same page, under **Your License**. You need it after installing.
+
+You only need the .zip file for the first installation. After that, updates arrive through WordPress. See [Updating QuoteOwl and release channels]({{ "/docs/getting-started/updating-quoteowl/" | relative_url }}).
+
+## Install the plugin
 
 1. In WordPress, go to **Plugins → Add New Plugin**.
 2. Click **Upload Plugin**, choose the QuoteOwl .zip file and click **Install Now**.

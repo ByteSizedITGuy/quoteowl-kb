@@ -88,7 +88,7 @@ You choose whether a project is part of the main total or priced separately.
 - **Part of the main total:** the project's amount is included in **One-Time** and the headline figure.
 - **Priced separately:** the project is left out of the headline, and the side panel shows it on its own **Project Total** row.
 
-A project can be an optional section. The client then includes or leaves out the whole project with one switch. See [Optional sections]({{ "/docs/client-experience/optional-sections/" | relative_url }}).
+A project can be an optional section. The client then includes or leaves out the whole project with one switch. See [How clients use optional sections]({{ "/docs/client-experience/optional-sections/" | relative_url }}).
 
 {: .note }
 Deliverables inside a project cannot be made optional and cannot have a client-adjustable quantity.

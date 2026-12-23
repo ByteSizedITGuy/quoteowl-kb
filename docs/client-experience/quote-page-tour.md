@@ -49,18 +49,18 @@ On a phone or a narrow window the same list becomes a row of buttons that stays 
 
 From top to bottom the client reads:
 
-1. **The Cost Summary**, when you switched it on for the quote. See [The Cost Summary]({{ "/docs/client-experience/cost-summary/" | relative_url }}).
+1. **The Cost Summary**, when you switched it on for the quote. See [How the Cost Summary looks to your client]({{ "/docs/client-experience/cost-summary/" | relative_url }}).
 2. **"Attn:"** followed by the contact's name, when the client record has a contact.
 3. **Overview content.** Any content blocks you placed in the Overview position, under an **Overview** label.
 4. **Your sections.** Each section has an icon, its title and a count such as "4 items", then your description if you wrote one, then its items as cards. Special kinds of section look different:
    - a choose-one group or section: [Choose-one options]({{ "/docs/client-experience/choose-one-options/" | relative_url }})
-   - an optional section: [Optional sections]({{ "/docs/client-experience/optional-sections/" | relative_url }})
+   - an optional section: [How clients use optional sections]({{ "/docs/client-experience/optional-sections/" | relative_url }})
    - a term pricing section: [Term pricing choices]({{ "/docs/client-experience/term-pricing/" | relative_url }})
    - a project: [Content blocks, ROI figures and project timelines]({{ "/docs/client-experience/content-roi-and-projects/" | relative_url }})
 5. **The totals.** See [Live totals, the financial breakdown and savings]({{ "/docs/client-experience/totals-and-savings/" | relative_url }}).
 6. **ROI figures**, when you added any.
 7. **More content blocks**, in the positions after the items and before the next steps. (Blocks in the position before the items come earlier, directly above your first section.)
-8. **Documents**, when you attached files the client may download. See [Attachments]({{ "/docs/client-experience/attachments/" | relative_url }}).
+8. **Documents**, when you attached files the client may download. See [How clients download attachments]({{ "/docs/client-experience/attachments/" | relative_url }}).
 9. **Next Steps.** A summary of the totals, then the controls to accept. See [Confirming selections and the Accept button]({{ "/docs/client-experience/confirming-and-accepting/" | relative_url }}).
 10. **Notes**, when you wrote quote notes.
 11. **Terms & Conditions**, as a fold-out, when your terms are set to be shown on the page.

@@ -112,7 +112,7 @@ Every opening of the client link counts, including the client reopening it from 
 |---|---|
 | Light or dark client pages | [Client page theme]({{ "/docs/settings/client-page-theme/" | relative_url }}) |
 | Cost Summary display | [Cost Summary categories and defaults]({{ "/docs/settings/cost-summary-settings/" | relative_url }}) |
-| Reminder emails | [Follow-up reminders]({{ "/docs/settings/follow-up-reminders/" | relative_url }}) |
+| Reminder emails | [Follow-up reminder settings]({{ "/docs/settings/follow-up-reminders/" | relative_url }}) |
 | Terms | [Terms and conditions]({{ "/docs/settings/terms-and-conditions/" | relative_url }}) |
 | Extra acceptance fields | [Acceptance form fields]({{ "/docs/settings/acceptance-form-fields/" | relative_url }}) |
 | Approval rules | [Pricing governance]({{ "/docs/settings/pricing-governance/" | relative_url }}) |

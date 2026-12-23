@@ -1,12 +1,12 @@
 ---
-title: Follow-up reminders
+title: Follow-up reminder settings
 parent: Settings and administration
 nav_order: 5
 group: quotes
 description: Set up automatic reminder emails for open quotes, choose their timing and wording, and review what was sent.
 ---
 
-# Follow-up reminders
+# Follow-up reminder settings
 
 QuoteOwl can email a client automatically when a quote has been sitting open: once if they have not opened it, and again if they opened it but did not accept. In the product these are called follow-ups, reminders or nudges; they are the same thing.
 

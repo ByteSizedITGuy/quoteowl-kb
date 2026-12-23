@@ -69,7 +69,7 @@ Any optional item or optional section adds **Confirm Configuration** before the 
 ## Related
 
 - [Optional items and quantity changes]({{ "/docs/client-experience/optional-items-and-quantities/" | relative_url }})
-- [Optional sections]({{ "/docs/client-experience/optional-sections/" | relative_url }})
+- [How clients use optional sections]({{ "/docs/client-experience/optional-sections/" | relative_url }})
 - [Live totals, the financial breakdown and savings]({{ "/docs/client-experience/totals-and-savings/" | relative_url }})
-- [The Cost Summary]({{ "/docs/client-experience/cost-summary/" | relative_url }})
+- [How the Cost Summary looks to your client]({{ "/docs/client-experience/cost-summary/" | relative_url }})
 - [A pre-send checklist]({{ "/docs/tips/pre-send-checklist/" | relative_url }})

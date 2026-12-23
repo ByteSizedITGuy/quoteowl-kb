@@ -13,7 +13,7 @@ Your license key connects this site to your QuoteOwl license. It is what lets th
 ## Before you start
 
 - You have the QuoteOwl **Admin** role.
-- You have your license key.
+- You have your license key. Sign in at [quoteowl.tech](https://quoteowl.tech/login) and copy it from **Your License** on your dashboard.
 - The setup wizard's first three steps are complete. Until then QuoteOwl opens the wizard instead of the Settings screen.
 
 ## Enter the key

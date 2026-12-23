@@ -68,8 +68,8 @@ Defaults and rules for quotes and for what the client sees.
 | **Test email** | Sends you a test message. | [Notifications and the test email]({{ "/docs/settings/notifications/" | relative_url }}) |
 | **Terms & Conditions** | The terms a client agrees to when accepting. | [Terms and conditions]({{ "/docs/settings/terms-and-conditions/" | relative_url }}) |
 | **Acceptance Form Fields** | Extra fields the client fills in when accepting. | [Acceptance form fields]({{ "/docs/settings/acceptance-form-fields/" | relative_url }}) |
-| **Follow-Up Nudges** | Automatic reminder emails. | [Follow-up reminders]({{ "/docs/settings/follow-up-reminders/" | relative_url }}) |
-| **Follow-Up History** | Every reminder attempted, and a button to run reminders now. | [Follow-up reminders]({{ "/docs/settings/follow-up-reminders/" | relative_url }}) |
+| **Follow-Up Nudges** | Automatic reminder emails. | [Follow-up reminder settings]({{ "/docs/settings/follow-up-reminders/" | relative_url }}) |
+| **Follow-Up History** | Every reminder attempted, and a button to run reminders now. | [Follow-up reminder settings]({{ "/docs/settings/follow-up-reminders/" | relative_url }}) |
 | **Security Defaults** | The default limit on how many times a quote can be opened. | [Quote defaults]({{ "/docs/settings/quote-defaults/" | relative_url }}) |
 | **Pricing Governance** | Margin floors, discount limits and the approval threshold. | [Pricing governance]({{ "/docs/settings/pricing-governance/" | relative_url }}) |
 

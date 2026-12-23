@@ -116,6 +116,6 @@ From version 1.22.56 the option is labelled **Selected option** and can no longe
 
 - [Structuring a quote for good, better, best]({{ "/docs/tips/good-better-best/" | relative_url }})
 - [Optional items, optional sections or choose-one?]({{ "/docs/tips/optional-items-sections-or-choose-one/" | relative_url }})
-- [Optional sections]({{ "/docs/client-experience/optional-sections/" | relative_url }})
+- [How clients use optional sections]({{ "/docs/client-experience/optional-sections/" | relative_url }})
 - [Live totals, the financial breakdown and savings]({{ "/docs/client-experience/totals-and-savings/" | relative_url }})
 - [Building and sending quotes]({{ "/docs/quotes/" | relative_url }})

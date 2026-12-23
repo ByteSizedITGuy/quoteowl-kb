@@ -57,7 +57,7 @@ An item the client acknowledged at acceptance carries an **Acknowledged** badge 
 ### Attached documents
 {% include beta.html since="1.22.54" %}
 
-When the quote has files the client may download, the **Documents** section is also inside **View Proposal Details**, so the client can come back for the files. See [Attachments]({{ "/docs/client-experience/attachments/" | relative_url }}).
+When the quote has files the client may download, the **Documents** section is also inside **View Proposal Details**, so the client can come back for the files. See [How clients download attachments]({{ "/docs/client-experience/attachments/" | relative_url }}).
 
 ### Choose-one sets on an accepted quote
 {% include beta.html since="1.22.56" %}

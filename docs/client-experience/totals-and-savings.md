@@ -119,7 +119,7 @@ The **Financials breakdown** button is in the side panel, which is shown on a co
 
 ## Related
 
-- [The Cost Summary]({{ "/docs/client-experience/cost-summary/" | relative_url }})
+- [How the Cost Summary looks to your client]({{ "/docs/client-experience/cost-summary/" | relative_url }})
 - [Optional items and quantity changes]({{ "/docs/client-experience/optional-items-and-quantities/" | relative_url }})
 - [Making discounts visible so savings sell]({{ "/docs/tips/make-discounts-visible/" | relative_url }})
 - [Using options that start off without confusing totals]({{ "/docs/tips/default-off-options/" | relative_url }})

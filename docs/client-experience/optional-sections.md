@@ -1,12 +1,12 @@
 ---
-title: Optional sections
+title: How clients use optional sections
 parent: What your client sees
 nav_order: 7
 group: choices
 description: Understand how a client includes or leaves out a whole section with one switch, and how the totals respond.
 ---
 
-# Optional sections
+# How clients use optional sections
 
 An optional section lets the client take or leave a whole section with one switch, for example a "Backup add-on" section with five items in it. Every item in the section comes or goes together. This article describes what the client sees.
 

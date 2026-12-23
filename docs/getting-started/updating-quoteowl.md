@@ -40,6 +40,18 @@ You see one of:
 
 The WordPress **Dashboard → Updates** screen's own check also asks QuoteOwl to look again.
 
+## Install an update from a .zip file
+
+You do not normally need this: updates arrive through WordPress. If you prefer to install a release by hand:
+
+1. Sign in at [quoteowl.tech](https://quoteowl.tech/login) and click **All versions & channels** on your dashboard.
+2. Click **Download** next to the release you want. Choose a version higher than the one your site runs.
+3. In WordPress, go to **Plugins → Add New Plugin → Upload Plugin**, choose the .zip file and click **Install Now**.
+4. Click **Replace current with uploaded**. Your license, settings and quotes stay as they are.
+5. Save your permalinks and clear your caches, as in steps 3 and 4 of [Install an update](#install-an-update).
+
+The page lists recent releases for the channels your license includes. It shows downloads only while your license is active.
+
 ## Release channels
 
 A channel decides which releases your site is offered.

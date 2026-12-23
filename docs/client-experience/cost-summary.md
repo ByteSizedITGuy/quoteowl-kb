@@ -1,12 +1,12 @@
 ---
-title: The Cost Summary
+title: How the Cost Summary looks to your client
 parent: What your client sees
 nav_order: 10
 group: figures
 description: Understand the summary a client sees at the top of a quote when you switch the Cost Summary on.
 ---
 
-# The Cost Summary
+# How the Cost Summary looks to your client
 
 The Cost Summary is an optional panel at the top of the quote that answers two questions before the client reads a single line item: what does this cost, and what is the money for. You switch it on per quote. This article describes what the client sees.
 

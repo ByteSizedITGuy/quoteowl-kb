@@ -79,7 +79,7 @@ When a quote is signed through Zoho Sign, the signed document is a separate PDF 
 ## Related
 
 - [Right after acceptance]({{ "/docs/client-experience/after-acceptance/" | relative_url }})
-- [The Cost Summary]({{ "/docs/client-experience/cost-summary/" | relative_url }})
-- [Attachments]({{ "/docs/client-experience/attachments/" | relative_url }})
+- [How the Cost Summary looks to your client]({{ "/docs/client-experience/cost-summary/" | relative_url }})
+- [How clients download attachments]({{ "/docs/client-experience/attachments/" | relative_url }})
 - [Building and sending quotes]({{ "/docs/quotes/" | relative_url }})
 - [The quote PDF]({{ "/docs/quotes/quote-pdf/" | relative_url }})

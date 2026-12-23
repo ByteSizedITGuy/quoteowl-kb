@@ -38,7 +38,7 @@ Because a client can only reach a quote through the link in the email, set up a 
 
 ## A license key
 
-You need a QuoteOwl license key to receive updates. See [Entering your license key]({{ "/docs/getting-started/license-key/" | relative_url }}).
+You need a QuoteOwl license key to receive updates. You find it on your dashboard when you sign in at [quoteowl.tech](https://quoteowl.tech/login). See [Entering your license key]({{ "/docs/getting-started/license-key/" | relative_url }}).
 
 ## A Syncro account
 

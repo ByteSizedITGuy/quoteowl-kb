@@ -73,7 +73,7 @@ This applies even when the client changes nothing. A quote with one optional ite
 
 ## Related
 
-- [Optional sections]({{ "/docs/client-experience/optional-sections/" | relative_url }})
+- [How clients use optional sections]({{ "/docs/client-experience/optional-sections/" | relative_url }})
 - [Choose-one options, option cards and the comparison table]({{ "/docs/client-experience/choose-one-options/" | relative_url }})
 - [Live totals, the financial breakdown and savings]({{ "/docs/client-experience/totals-and-savings/" | relative_url }})
 - [Using options that start off without confusing totals]({{ "/docs/tips/default-off-options/" | relative_url }})

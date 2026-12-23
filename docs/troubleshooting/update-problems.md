@@ -71,7 +71,7 @@ You can confirm what QuoteOwl thinks of your server on the Dashboard: the **Env*
 If WordPress reports that the update could not be verified, or you see the notice "A QuoteOwl update was rejected because it failed integrity verification. This may indicate a security issue. Please contact support.", QuoteOwl refused to install the download. Nothing on your site was changed.
 
 1. Click **Check Now** and try the update again later.
-2. If it is rejected again, do not install the plugin from another source. Contact support. See [How to contact support]({{ "/docs/troubleshooting/contact-support/" | relative_url }}).
+2. If it is rejected again, contact support, and do not install a copy of the plugin from anywhere other than your own account at [quoteowl.tech](https://quoteowl.tech/login). See [How to contact support]({{ "/docs/troubleshooting/contact-support/" | relative_url }}).
 
 ## Notices about PHP
 

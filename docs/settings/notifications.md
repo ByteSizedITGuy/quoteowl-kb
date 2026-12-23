@@ -53,7 +53,7 @@ The test is marked **[TEST]**. No quote is created or changed.
 | Email | Goes to | Set up in |
 |---|---|---|
 | The quote email | The client | Sent from the quote. See [Building and sending quotes]({{ "/docs/quotes/" | relative_url }}). |
-| Follow-up reminders | The client | [Follow-up reminders]({{ "/docs/settings/follow-up-reminders/" | relative_url }}) |
+| Follow-up reminders | The client | [Follow-up reminder settings]({{ "/docs/settings/follow-up-reminders/" | relative_url }}) |
 | Order tracker emails | The client | Sent from the procurement order. See [After a quote is accepted]({{ "/docs/after-acceptance/" | relative_url }}). |
 | Signature notices | Depends on your e-signature settings | The e-signature settings. See [Integrations]({{ "/docs/integrations/" | relative_url }}). |
 

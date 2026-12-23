@@ -98,7 +98,7 @@ See [After a quote is accepted]({{ "/docs/after-acceptance/" | relative_url }}) 
 
 ## If the client does not respond
 
-- Turn on follow-up reminders for the quote. See [Follow-up reminders]({{ "/docs/settings/follow-up-reminders/" | relative_url }}).
+- Turn on follow-up reminders for the quote. See [Follow-up reminder settings]({{ "/docs/settings/follow-up-reminders/" | relative_url }}).
 - A quote can no longer be accepted after its expiry date. Revise it to make a new offer.
 - If the client agreed by phone, by email or in person, record that with **Mark as accepted…** on the quote. Anyone who can edit the quote can do this; only an Admin or a Manager can do it after the quote's expiry date.
 

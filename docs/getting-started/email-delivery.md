@@ -76,6 +76,6 @@ The quote email carries your company name, logo and accent colour, and a button 
 ## Related
 
 - [Notifications and the test email]({{ "/docs/settings/notifications/" | relative_url }})
-- [Follow-up reminders]({{ "/docs/settings/follow-up-reminders/" | relative_url }})
+- [Follow-up reminder settings]({{ "/docs/settings/follow-up-reminders/" | relative_url }})
 - [Dashboard health indicators]({{ "/docs/settings/dashboard-health/" | relative_url }})
 - [Troubleshooting and FAQ]({{ "/docs/troubleshooting/" | relative_url }})

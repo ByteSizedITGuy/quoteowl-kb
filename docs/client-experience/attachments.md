@@ -1,5 +1,5 @@
 ---
-title: Attachments
+title: How clients download attachments
 parent: What your client sees
 nav_order: 12
 group: figures
@@ -8,7 +8,7 @@ beta: true
 beta_since: "1.22.54"
 ---
 
-# Attachments
+# How clients download attachments
 
 {% include beta.html since="1.22.54" %}
 
