@@ -2,6 +2,7 @@
 title: The QuoteOwl screen is blank or will not load
 parent: Troubleshooting and FAQ
 nav_order: 16
+group: site
 description: Get the QuoteOwl screens working again when they are blank, show "Something went wrong", or refuse to load or save, especially after an update.
 ---
 

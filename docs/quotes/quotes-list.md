@@ -2,6 +2,7 @@
 title: The quotes list
 parent: Building and sending quotes
 nav_order: 1
+group: start
 description: Find any quote, see where it stands, and act on it from the Quotes screen.
 ---
 

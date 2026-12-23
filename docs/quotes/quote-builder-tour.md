@@ -2,6 +2,7 @@
 title: A tour of the quote builder
 parent: Building and sending quotes
 nav_order: 3
+group: start
 description: Learn what every part of the quote builder screen is for, from the header fields to the totals bar, and how saving works.
 ---
 

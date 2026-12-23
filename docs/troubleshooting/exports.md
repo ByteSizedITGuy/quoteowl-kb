@@ -1,7 +1,8 @@
 ---
 title: "Exports, outcomes and template figures"
 parent: Troubleshooting and FAQ
-nav_order: 32
+nav_order: 22
+group: reports
 description: Export a quote as a data file, tag quotes as won or lost, read a template's win rate, and save a copy of your settings.
 ---
 

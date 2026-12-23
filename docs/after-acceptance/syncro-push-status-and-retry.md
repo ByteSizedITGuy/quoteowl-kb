@@ -1,7 +1,8 @@
 ---
 title: Push status, failures and Retry
 parent: After a quote is accepted
-nav_order: 12
+nav_order: 6
+group: billing
 description: Find out whether a quote reached Syncro, read the push history, and retry a failed push without billing a client twice.
 ---
 

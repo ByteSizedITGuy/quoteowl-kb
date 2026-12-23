@@ -1,7 +1,8 @@
 ---
 title: A logo is not showing in the PDF
 parent: Troubleshooting and FAQ
-nav_order: 17
+nav_order: 11
+group: quoting
 description: Find out why your logo or your client's logo is missing from a quote PDF, and which image types to use so it appears.
 ---
 

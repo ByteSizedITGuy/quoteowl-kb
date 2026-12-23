@@ -129,49 +129,438 @@ a.skip-to-main:active {
   }
 }
 
-.nav-list {
-  .nav-list-item {
-    font-size: 0.9375rem !important;
+// Screen-reader-only text (counts and button names in the menu).
+.qo-sr-only {
+  position: absolute !important;
+  width: 1px !important;
+  height: 1px !important;
+  padding: 0 !important;
+  margin: -1px !important;
+  overflow: hidden !important;
+  clip: rect(0, 0, 0, 0) !important;
+  white-space: nowrap !important;
+  border: 0 !important;
+}
 
-    .nav-list-link {
-      color: $body-text-color;
+// The menu: sections (icon, title, article count) that open onto named
+// groups of articles. Built in _includes/components/site_nav.html.
+// The theme's menu rules are overridden here; the theme's hover gradient is
+// switched off everywhere in the menu.
 
-      &:hover {
-        color: $body-heading-color;
-        background-color: $feedback-color;
-        background-image: none;
-      }
+.site-nav.qo-nav {
+  padding-right: 0.5rem;
+  padding-left: 0.5rem;
 
-      &.active {
-        font-weight: 600;
-        color: $qo-accent-strong;
-        background-color: $qo-accent-soft;
-        background-image: none;
-        box-shadow: inset 3px 0 0 $qo-accent;
-      }
+  a,
+  a:hover {
+    background-image: none;
+  }
+}
 
-      &:focus-visible {
-        outline-offset: -2px;
-      }
+.qo-nav .qo-nav-list {
+  padding: 0 0 1rem;
+  margin: 0;
+}
+
+// Every menu link: no theme padding or fixed line height; rows set their own.
+.site-nav.qo-nav .nav-list .nav-list-item .nav-list-link {
+  min-height: 0;
+  padding: 0;
+  line-height: inherit;
+  background-image: none;
+}
+
+// ---- Top-level pages (Home, Beta features)
+
+.site-nav.qo-nav .nav-list .nav-list-item.qo-nav-page {
+  font-size: 0.9375rem !important;
+}
+
+.site-nav.qo-nav .nav-list .nav-list-item .qo-nav-page-link {
+  display: flex;
+  gap: 0.625rem;
+  align-items: center;
+  padding: 0.4375rem 0.5rem;
+  font-weight: 500;
+  color: $body-text-color;
+  border-radius: 8px;
+
+  &:hover {
+    color: $body-heading-color;
+    background-color: $feedback-color;
+  }
+
+  &.active {
+    font-weight: 700;
+    color: $qo-accent-strong;
+    background-color: $qo-accent-soft;
+    box-shadow: inset 3px 0 0 $qo-accent;
+  }
+}
+
+.qo-nav-page-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.75rem;
+  height: 1.75rem;
+  color: $qo-muted;
+
+  .qo-icon {
+    width: 1.125rem;
+    height: 1.125rem;
+  }
+}
+
+// A rule between the eight sections and the pages listed after them.
+.qo-nav-section + .qo-nav-page--after {
+  padding-top: 0.5rem;
+  margin-top: 0.5rem;
+  border-top: 1px solid $border-color;
+}
+
+.qo-nav-page + .qo-nav-section--first {
+  padding-top: 0.5rem;
+  margin-top: 0.5rem;
+  border-top: 1px solid $border-color;
+}
+
+// ---- Sections
+
+.site-nav.qo-nav .nav-list .nav-list-item.qo-nav-section {
+  margin-bottom: 0.125rem;
+  font-size: 0.9375rem !important;
+}
+
+.qo-nav-section-row {
+  position: relative;
+  display: flex;
+  align-items: stretch;
+  border-radius: 10px;
+}
+
+.site-nav.qo-nav .nav-list .nav-list-item .qo-nav-section-link {
+  display: flex;
+  flex: 1 1 auto;
+  gap: 0.625rem;
+  align-items: center;
+  min-width: 0;
+  padding: 0.4375rem 2.25rem 0.4375rem 0.5rem;
+  color: $body-heading-color;
+  border-radius: 10px;
+
+  &:hover {
+    background-color: $feedback-color;
+
+    .qo-nav-section-title {
+      text-decoration: underline;
+      text-underline-offset: 0.2em;
     }
+  }
 
-    .nav-list-expander {
-      color: $qo-muted;
+  &.active {
+    background-color: $qo-accent-soft;
+    box-shadow: inset 3px 0 0 $qo-accent;
+  }
+}
 
-      &:hover {
-        color: $body-heading-color;
-        background-color: $feedback-color;
-        background-image: none;
-      }
+.qo-nav-section-icon {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: 1.75rem;
+  height: 1.75rem;
+  color: $qo-accent-strong;
+  background-color: $qo-accent-soft;
+  border: 1px solid $qo-accent-soft-border;
+  border-radius: 7px;
 
-      &:focus-visible {
-        outline-offset: -2px;
-      }
-    }
+  .qo-icon {
+    width: 1rem;
+    height: 1rem;
+  }
+}
 
-    > .nav-list .nav-list-item .nav-list-link {
-      font-size: 0.875rem;
-    }
+.qo-nav-section-text {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.qo-nav-section-title {
+  font-weight: 600;
+  line-height: 1.3;
+  overflow-wrap: anywhere;
+}
+
+.qo-nav-section-meta {
+  margin-top: 0.0625rem;
+  font-size: 0.75rem;
+  font-weight: 500;
+  line-height: 1.3;
+  color: $qo-muted;
+}
+
+.qo-nav-start {
+  font-weight: 700;
+  color: $qo-accent-strong;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+// The section the reader is in: a solid icon tile.
+.qo-nav-section.is-current > .qo-nav-section-row .qo-nav-section-icon {
+  color: #fff;
+  background-color: $qo-indigo-600;
+  border-color: $qo-indigo-600;
+}
+
+.qo-nav-section.is-current > .qo-nav-section-row .qo-nav-section-title {
+  color: $qo-accent-strong;
+}
+
+// Getting started: a tinted card with a "Start here" line, so a new reader
+// finds the beginning.
+.qo-nav-section--start > .qo-nav-section-row {
+  background-color: $qo-accent-soft;
+  border: 1px solid $qo-accent-soft-border;
+}
+
+.site-nav.qo-nav .nav-list .nav-list-item .qo-nav-section--start .qo-nav-section-link:hover {
+  background-color: transparent;
+}
+
+.qo-nav-section--start > .qo-nav-section-row .qo-nav-section-icon {
+  color: #fff;
+  background-color: $qo-indigo-600;
+  border-color: $qo-indigo-600;
+}
+
+.qo-nav-section--start {
+  margin-bottom: 0.5rem !important;
+}
+
+// Fold buttons (sections and groups).
+.qo-nav-toggle {
+  font-family: inherit;
+  cursor: pointer;
+  background: none;
+  border: 0;
+}
+
+.qo-nav-section-toggle {
+  position: absolute;
+  top: 50%;
+  right: 0.25rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2rem;
+  height: 2rem;
+  padding: 0;
+  margin-top: -1rem;
+  color: $qo-muted;
+  border-radius: 8px;
+
+  .qo-icon {
+    width: 1rem;
+    height: 1rem;
+    transition: transform 150ms ease;
+  }
+
+  &:hover {
+    color: $body-heading-color;
+    background-color: $feedback-color;
+  }
+}
+
+.qo-nav-section.is-open > .qo-nav-section-row .qo-nav-section-toggle .qo-icon {
+  transform: rotate(90deg);
+}
+
+// Without JavaScript the fold buttons cannot work, so they are not shown:
+// the current section is open with all its groups, and every section title
+// links to a page that lists all of its articles.
+html:not(.qo-js) .qo-nav-toggle {
+  display: none !important;
+}
+
+// ---- Groups inside an open section
+
+.qo-nav-groups {
+  display: none;
+  padding: 0.25rem 0 0.625rem;
+  margin: 0;
+  list-style: none;
+}
+
+.qo-nav-section.is-open > .qo-nav-groups {
+  display: block;
+}
+
+.qo-nav-group {
+  margin: 0 0 0.125rem 1.25rem;
+  font-size: 0.875rem;
+}
+
+.qo-nav-group-head {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+  width: 100%;
+  padding: 0.5rem 0.5rem 0.3125rem 0.75rem;
+  margin: 0;
+  font-size: 0.6875rem;
+  font-weight: 700;
+  line-height: 1.3;
+  color: $qo-muted;
+  text-align: left;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  border-radius: 6px;
+
+  .qo-nav-chevron {
+    flex-shrink: 0;
+    width: 0.875rem;
+    height: 0.875rem;
+    transition: transform 150ms ease;
+  }
+}
+
+button.qo-nav-group-head:hover {
+  color: $body-heading-color;
+  background-color: $feedback-color;
+}
+
+.qo-nav-group.is-open > .qo-nav-group-head .qo-nav-chevron {
+  transform: rotate(90deg);
+}
+
+.qo-nav-group-title {
+  flex: 1 1 auto;
+}
+
+.qo-nav-group-count {
+  flex-shrink: 0;
+  min-width: 1.25rem;
+  padding: 0 0.3125rem;
+  font-size: 0.6875rem;
+  font-weight: 600;
+  text-align: center;
+  letter-spacing: 0;
+  border: 1px solid $border-color;
+  border-radius: 999px;
+}
+
+.qo-nav-group.is-current > .qo-nav-group-head {
+  color: $qo-accent-strong;
+}
+
+.qo-nav-items {
+  padding: 0 0 0.25rem;
+  margin: 0 0 0 0.75rem;
+  list-style: none;
+  border-left: 1px solid $qo-border-strong;
+}
+
+// With JavaScript, a group is folded unless it is open. Without it, every
+// group is shown.
+html.qo-js .qo-nav-group:not(.is-open) > .qo-nav-items {
+  display: none;
+}
+
+.site-nav.qo-nav .nav-list .nav-list-item.qo-nav-item {
+  font-size: 0.875rem !important;
+}
+
+.site-nav.qo-nav .nav-list .nav-list-item .qo-nav-link {
+  display: flex;
+  gap: 0.5rem;
+  align-items: flex-start;
+  padding: 0.3125rem 0.5rem 0.3125rem 0.75rem;
+  margin-left: -1px;
+  line-height: 1.4;
+  color: $body-text-color;
+  border-left: 2px solid transparent;
+  border-radius: 0 6px 6px 0;
+
+  &:hover {
+    color: $body-heading-color;
+    background-color: $feedback-color;
+    border-left-color: $qo-muted;
+  }
+
+  &.active {
+    font-weight: 700;
+    color: $qo-accent-strong;
+    background-color: $qo-accent-soft;
+    border-left: 3px solid $qo-accent;
+  }
+
+  &:focus-visible {
+    outline-offset: -2px;
+  }
+}
+
+.qo-nav-link-text {
+  flex: 1 1 auto;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.qo-nav-step {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: 1.25rem;
+  height: 1.25rem;
+  margin-top: 0.0625rem;
+  font-size: 0.6875rem;
+  font-weight: 700;
+  color: $qo-muted;
+  border: 1px solid $qo-border-strong;
+  border-radius: 999px;
+}
+
+.site-nav.qo-nav .qo-nav-link.active .qo-nav-step {
+  color: #fff;
+  background-color: $qo-indigo-600;
+  border-color: $qo-indigo-600;
+}
+
+.qo-nav-beta {
+  flex-shrink: 0;
+  padding: 0.0625rem 0.4375rem;
+  margin-top: 0.0625rem;
+  font-size: 0.625rem;
+  font-weight: 700;
+  line-height: 1.5;
+  color: $qo-beta-tag-text;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  background-color: $qo-beta-tag-bg;
+  border: 1px solid $qo-beta-tag-border;
+  border-radius: 999px;
+}
+
+// Search results: the section and group a result belongs to.
+.qo-search-where {
+  display: flex;
+  gap: 0.375rem;
+  align-items: center;
+  margin-bottom: 0.125rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  line-height: 1.3;
+  color: $qo-muted;
+
+  .qo-icon {
+    flex-shrink: 0;
+    width: 0.875rem;
+    height: 0.875rem;
+    color: $qo-accent-strong;
   }
 }
 
@@ -911,6 +1300,129 @@ $qo-icon-important: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg
   color: $qo-muted;
 }
 
+// Section pages: articles under the same groups as the menu.
+
+.main-content .qo-jump {
+  padding: 0.875rem 1rem 1rem;
+  margin: 1.75rem 0 0.5rem;
+  background-color: $qo-surface-alt;
+  border: 1px solid $border-color;
+  border-radius: $qo-radius-lg;
+}
+
+.main-content .qo-jump-label {
+  margin: 0 0 0.625rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: $qo-muted;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.main-content .qo-jump-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+
+  > li {
+    margin: 0;
+
+    &::before {
+      display: none;
+    }
+  }
+}
+
+.main-content .qo-jump-link {
+  display: inline-flex;
+  gap: 0.5rem;
+  align-items: center;
+  min-height: 2.25rem;
+  padding: 0.3125rem 0.5rem 0.3125rem 0.875rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  line-height: 1.3;
+  color: $body-heading-color;
+  text-decoration: none;
+  background-color: $qo-surface;
+  border: 1px solid $qo-border-strong;
+  border-radius: 999px;
+
+  &:hover {
+    color: $qo-accent-strong;
+    background-color: $qo-accent-soft;
+    border-color: $qo-accent;
+  }
+}
+
+.qo-jump-count {
+  min-width: 1.5rem;
+  padding: 0.0625rem 0.4375rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: $qo-accent-strong;
+  text-align: center;
+  background-color: $qo-accent-soft;
+  border-radius: 999px;
+}
+
+.main-content .qo-toc-group {
+  margin-top: 2rem;
+  scroll-margin-top: 1rem;
+}
+
+.main-content .qo-toc-group-head {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 0.75rem;
+  align-items: baseline;
+  padding-bottom: 0.5rem;
+  margin-bottom: 0.75rem;
+  border-bottom: 2px solid $qo-accent-soft-border;
+}
+
+.main-content h2.qo-toc-group-title {
+  margin: 0;
+  font-size: 1.25rem !important;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.qo-toc-group-count {
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: $qo-muted;
+}
+
+.qo-toc--grouped .qo-toc-link {
+  display: flex !important;
+  gap: 0.875rem;
+  align-items: flex-start;
+}
+
+.qo-toc-body {
+  display: block;
+  min-width: 0;
+}
+
+.qo-toc-step {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: 1.75rem;
+  height: 1.75rem;
+  margin-top: -0.0625rem;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  color: #fff;
+  background-color: $qo-indigo-600;
+  border-radius: 999px;
+}
+
 // ---------------------------------------------------------------- Landing page
 
 .qo-hero {
@@ -1264,6 +1776,24 @@ $qo-icon-important: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg
   color: $qo-muted;
 }
 
+.qo-card-groups {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.375rem;
+  margin-top: 0.875rem;
+}
+
+.qo-card-group {
+  padding: 0.125rem 0.5rem;
+  font-size: 0.75rem;
+  font-weight: 500;
+  line-height: 1.4;
+  color: $body-text-color;
+  background-color: $qo-surface-alt;
+  border: 1px solid $border-color;
+  border-radius: 6px;
+}
+
 .qo-card-meta {
   display: inline-flex;
   gap: 0.375rem;
@@ -1425,6 +1955,15 @@ $qo-icon-important: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg
     display: none;
   }
 
+  // Without JavaScript the menu button does nothing, so the menu is shown.
+  html:not(.qo-js) .site-nav {
+    display: block;
+  }
+
+  html:not(.qo-js) #menu-button {
+    display: none;
+  }
+
   .site-nav.nav-open {
     max-height: 60vh;
     padding-bottom: 0.5rem;
@@ -1470,6 +2009,14 @@ $qo-icon-important: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg
 
   .nav-list .nav-list-item .nav-list-link.active {
     border-left: 3px solid Highlight;
+  }
+
+  .qo-nav-section-icon,
+  .qo-nav-step,
+  .qo-nav-beta,
+  .qo-toc-step,
+  .qo-jump-link {
+    border: 1px solid CanvasText;
   }
 
   .qo-beta-tag,

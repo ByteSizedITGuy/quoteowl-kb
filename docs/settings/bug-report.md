@@ -1,7 +1,8 @@
 ---
 title: Sending a bug report
 parent: Settings and administration
-nav_order: 18
+nav_order: 19
+group: site
 description: Create a diagnostic file for QuoteOwl support, and know exactly what it does and does not contain.
 ---
 

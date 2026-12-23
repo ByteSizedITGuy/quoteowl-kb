@@ -1,7 +1,8 @@
 ---
 title: "The \"credentials can no longer be read\" notice"
 parent: Troubleshooting and FAQ
-nav_order: 13
+nav_order: 19
+group: site
 description: Know why QuoteOwl asks you to re-enter saved credentials after your site's security keys change, and exactly what to enter where.
 ---
 

@@ -2,6 +2,7 @@
 title: Templates and bundles for speed
 parent: Tips and tricks
 nav_order: 5
+group: speed
 description: Use templates for quotes you send often and bundles for products you always sell together.
 ---
 

@@ -1,7 +1,8 @@
 ---
 title: Tracker steps
 parent: After a quote is accepted
-nav_order: 32
+nav_order: 16
+group: tracker
 description: Edit the progress steps on a client's order tracker and understand how each step is shown to the client.
 ---
 

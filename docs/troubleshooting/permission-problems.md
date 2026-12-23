@@ -1,7 +1,8 @@
 ---
 title: "Permission problems: I cannot see cost, a colleague's quote, or a menu"
 parent: Troubleshooting and FAQ
-nav_order: 18
+nav_order: 10
+group: quoting
 description: Find out which QuoteOwl role or permission controls what you can see, and how an Admin changes it.
 ---
 

@@ -1,7 +1,8 @@
 ---
 title: Live totals, the financial breakdown and savings
 parent: What your client sees
-nav_order: 7
+nav_order: 9
+group: figures
 description: Explain every total and savings figure on the client page, and how each one changes as the client makes choices.
 ---
 

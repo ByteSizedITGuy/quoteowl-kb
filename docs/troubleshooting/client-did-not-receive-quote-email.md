@@ -1,7 +1,8 @@
 ---
 title: The client did not receive the quote email
 parent: Troubleshooting and FAQ
-nav_order: 2
+nav_order: 3
+group: client
 description: Work out whether the quote email was sent at all, where it went, and how to get the quote to your client today.
 ---
 

@@ -1,7 +1,8 @@
 ---
 title: Products or customers are missing or out of date after a sync
 parent: Troubleshooting and FAQ
-nav_order: 9
+nav_order: 13
+group: syncro
 description: Bring a missing Syncro customer or product into QuoteOwl, and understand why a price or a record did not change after a sync.
 ---
 

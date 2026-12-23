@@ -1,7 +1,8 @@
 ---
 title: How to read your quote
 parent: What your client sees
-nav_order: 20
+nav_order: 3
+group: page
 description: A plain-language guide to the quote page that you can copy and send to your clients.
 ---
 

@@ -1,7 +1,8 @@
 ---
 title: Terms and conditions
 parent: Settings and administration
-nav_order: 4
+nav_order: 8
+group: client
 description: Choose whether clients must agree to your terms when accepting, and supply the terms as a link or as text.
 ---
 

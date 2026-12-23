@@ -2,6 +2,7 @@
 title: Password protection and view limits
 parent: Building and sending quotes
 nav_order: 29
+group: send
 description: Protect a quote with a password, or limit how many times its link can be opened.
 ---
 

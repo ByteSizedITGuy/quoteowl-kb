@@ -2,6 +2,7 @@
 title: Revise a quote
 parent: Building and sending quotes
 nav_order: 32
+group: after
 description: Change a quote the client already has by creating a new version, and understand what happens to the old version and its link.
 ---
 

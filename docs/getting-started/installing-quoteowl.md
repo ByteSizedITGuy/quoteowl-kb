@@ -2,6 +2,7 @@
 title: Installing QuoteOwl
 parent: Getting started
 nav_order: 3
+group: install
 description: Upload and activate the QuoteOwl plugin, and understand what activation checks and sets up.
 ---
 

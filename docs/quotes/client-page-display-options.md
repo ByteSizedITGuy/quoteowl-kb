@@ -1,7 +1,8 @@
 ---
 title: Display options for the client page
 parent: Building and sending quotes
-nav_order: 23
+nav_order: 22
+group: content
 description: Choose per quote how totals, savings, item cards and the note under the totals appear to the client.
 ---
 

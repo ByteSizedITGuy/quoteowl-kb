@@ -1,7 +1,8 @@
 ---
 title: See what your client did on the tracker
 parent: After a quote is accepted
-nav_order: 37
+nav_order: 21
+group: tracker
 description: Check whether a client opened their order tracker, clicked the pay button, and when tracker emails were sent.
 beta: true
 beta_since: "1.22.53"

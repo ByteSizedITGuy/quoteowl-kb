@@ -1,7 +1,8 @@
 ---
 title: A procurement order
 parent: After a quote is accepted
-nav_order: 21
+nav_order: 9
+group: procurement
 description: Work through one procurement order, from tracking numbers and delivery dates to internal notes and bulk status updates.
 ---
 

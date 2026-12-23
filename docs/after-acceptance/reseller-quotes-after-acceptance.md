@@ -1,7 +1,8 @@
 ---
 title: Reseller quotes after acceptance
 parent: After a quote is accepted
-nav_order: 50
+nav_order: 23
+group: more
 description: Know who is invoiced, what paperwork you receive and what the end customer sees when a reseller quote is accepted.
 ---
 

@@ -2,6 +2,7 @@
 title: Products and the catalog
 parent: Settings and administration
 nav_order: 12
+group: data
 description: Find products, set their price, cost and billing type, protect them from discounts, record vendor details and archive what you no longer sell.
 ---
 

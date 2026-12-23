@@ -1,7 +1,8 @@
 ---
 title: The procurement list
 parent: After a quote is accepted
-nav_order: 20
+nav_order: 8
+group: procurement
 description: Find, filter and archive procurement orders, and act on an order's client tracker straight from the list.
 ---
 

@@ -1,7 +1,8 @@
 ---
 title: Vendor-billed lines
 parent: Building and sending quotes
-nav_order: 18
+nav_order: 12
+group: pricing
 description: Show the client a service they will pay the vendor for directly, without counting it in your totals, margin or invoice.
 ---
 

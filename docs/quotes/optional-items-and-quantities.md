@@ -1,7 +1,8 @@
 ---
 title: Optional items and adjustable quantities
 parent: Building and sending quotes
-nav_order: 13
+nav_order: 15
+group: sections
 description: Let the client switch an item on or off, choose whether it starts included, and let them change a quantity within limits you set.
 ---
 

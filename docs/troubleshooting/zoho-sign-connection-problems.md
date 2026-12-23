@@ -1,7 +1,8 @@
 ---
 title: Zoho Sign connection problems
 parent: Troubleshooting and FAQ
-nav_order: 12
+nav_order: 15
+group: syncro
 description: Read the ZohoSign connection status, understand each error message, and reconnect so signature requests go out again.
 ---
 

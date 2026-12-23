@@ -2,6 +2,7 @@
 title: Frequently asked questions
 parent: Troubleshooting and FAQ
 nav_order: 1
+group: common
 description: Short answers to the questions QuoteOwl users ask most, with links to the full articles.
 ---
 

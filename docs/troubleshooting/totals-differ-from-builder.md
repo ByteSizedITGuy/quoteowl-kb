@@ -1,7 +1,8 @@
 ---
 title: Totals on the client page differ from the quote builder
 parent: Troubleshooting and FAQ
-nav_order: 5
+nav_order: 8
+group: quoting
 description: Find out why the total your client sees is not the number you expected, and which figure in QuoteOwl to compare it with.
 ---
 

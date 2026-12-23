@@ -1,7 +1,8 @@
 ---
 title: Expiry
 parent: Building and sending quotes
-nav_order: 34
+nav_order: 33
+group: after
 description: Set how long a quote stays open, close one early, and know what the client sees when a quote has expired.
 ---
 

@@ -1,7 +1,8 @@
 ---
 title: Printing and the PDF
 parent: What your client sees
-nav_order: 17
+nav_order: 19
+group: look
 description: Know what a client gets when they print the quote page, and how the PDF you download differs.
 ---
 

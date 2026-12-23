@@ -1,7 +1,8 @@
 ---
 title: Signed documents with Zoho Sign
 parent: After a quote is accepted
-nav_order: 40
+nav_order: 22
+group: more
 description: Follow a quote's signature after acceptance, email copies of the signed document and download the signed PDF.
 ---
 

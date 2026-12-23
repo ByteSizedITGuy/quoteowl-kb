@@ -1,7 +1,8 @@
 ---
 title: A quote cannot be edited
 parent: Troubleshooting and FAQ
-nav_order: 6
+nav_order: 7
+group: quoting
 description: Understand why a quote is greyed out or refuses your change, and how to revise, withdraw or copy it instead.
 ---
 

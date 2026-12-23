@@ -1,7 +1,8 @@
 ---
 title: The order tracker
 parent: After a quote is accepted
-nav_order: 30
+nav_order: 14
+group: tracker
 description: Understand what the client order tracker is, what your client sees on it and what it never shows.
 ---
 

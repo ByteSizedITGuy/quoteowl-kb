@@ -2,6 +2,7 @@
 title: Adding your team
 parent: Getting started
 nav_order: 10
+group: setup
 description: Give your colleagues a QuoteOwl role so they can see the plugin and build quotes.
 ---
 

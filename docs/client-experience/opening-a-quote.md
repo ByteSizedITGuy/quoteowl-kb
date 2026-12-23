@@ -2,6 +2,7 @@
 title: How a client opens a quote
 parent: What your client sees
 nav_order: 2
+group: page
 description: Know what your client receives, what a password-protected quote asks for, and what they see when a link is expired, replaced or archived.
 ---
 

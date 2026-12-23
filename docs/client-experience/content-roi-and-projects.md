@@ -1,7 +1,8 @@
 ---
 title: Content blocks, ROI figures and project timelines
 parent: What your client sees
-nav_order: 9
+nav_order: 11
+group: figures
 description: Understand how your written content, ROI figures and project phases appear on the client's quote page.
 ---
 

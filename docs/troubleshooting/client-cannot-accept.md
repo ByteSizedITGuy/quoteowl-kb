@@ -1,7 +1,8 @@
 ---
 title: The client cannot click Accept
 parent: Troubleshooting and FAQ
-nav_order: 4
+nav_order: 5
+group: client
 description: Find out what is holding the Accept button back on your client's page and talk them through it, or record the acceptance for them.
 ---
 

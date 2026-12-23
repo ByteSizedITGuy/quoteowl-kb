@@ -1,0 +1,21 @@
+{%- comment -%}
+  One group of articles in the side menu. Called by components/site_nav.html.
+  Parameters: slug, key, title, pages (already sorted), collapse, numbered.
+  Uses and advances qo_step (the step number in a numbered section).
+  The group label is plain text here; assets/js/quoteowl.js turns it into a
+  button that folds the group. Without JavaScript every group is expanded.
+{%- endcomment -%}
+{%- assign qo_gid = "qo-nav-g-" | append: include.slug | append: "-" | append: include.key -%}
+<li id="{{ qo_gid }}" class="qo-nav-group{% unless include.collapse %} is-open{% endunless %}" data-qo-group="{{ include.key }}">
+  <div class="qo-nav-group-head" id="{{ qo_gid }}-label"><span class="qo-nav-group-title">{{ include.title }}</span><span class="qo-nav-group-count"><span class="qo-sr-only">, </span>{{ include.pages.size }}<span class="qo-sr-only"> {% if include.pages.size == 1 %}article{% else %}articles{% endif %}</span></span></div>
+  <ul class="qo-nav-items" id="{{ qo_gid }}-items" aria-labelledby="{{ qo_gid }}-label">
+    {%- for qo_a in include.pages -%}
+    {%- assign qo_step = qo_step | plus: 1 %}
+    <li class="nav-list-item qo-nav-item"><a href="{{ qo_a.url | relative_url }}" class="nav-list-link qo-nav-link">
+      {%- if include.numbered -%}<span class="qo-nav-step" aria-hidden="true">{{ qo_step }}</span>{%- endif -%}
+      <span class="qo-nav-link-text">{{ qo_a.title }}</span>
+      {%- if qo_a.beta == true %} <span class="qo-nav-beta">Beta</span>{%- endif -%}
+    </a></li>
+    {%- endfor %}
+  </ul>
+</li>

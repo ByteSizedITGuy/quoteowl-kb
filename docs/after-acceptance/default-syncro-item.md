@@ -1,7 +1,8 @@
 ---
 title: The default Syncro item for custom lines
 parent: After a quote is accepted
-nav_order: 13
+nav_order: 7
+group: billing
 description: Choose the Syncro product that custom quote lines are filed under when they are billed.
 ---
 

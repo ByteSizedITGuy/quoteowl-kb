@@ -1,7 +1,8 @@
 ---
 title: Create a procurement order without a quote
 parent: After a quote is accepted
-nav_order: 22
+nav_order: 10
+group: procurement
 description: Enter a procurement order by hand for work that never had a quote, such as an order placed over the phone.
 ---
 

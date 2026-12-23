@@ -1,7 +1,8 @@
 ---
 title: The order tracker page
 parent: What your client sees
-nav_order: 15
+nav_order: 17
+group: accepting
 description: Know what a client sees on the order tracker page after they accept a quote.
 ---
 

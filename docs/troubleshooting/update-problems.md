@@ -1,7 +1,8 @@
 ---
 title: "Update problems: no update offered, channels and PHP notices"
 parent: Troubleshooting and FAQ
-nav_order: 14
+nav_order: 17
+group: site
 description: Find out why your site is not offered a QuoteOwl update, choose the right release channel, and understand the PHP version notices.
 ---
 

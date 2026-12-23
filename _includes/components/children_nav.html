@@ -1,99 +1,80 @@
 {%- comment -%}
-  Include as: {%- include components/children_nav.html -%}
-  Depends on: page, site, nav_breadcrumbs.
-  Results in: HTML for the children-navigation component.
-  Includes: components/nav/sorted.html, toc_heading_custom.html.
-  Overwrites:
-    nav_ancestor_links, nav_top_node_titles, nav_child_candidates, nav_children,
-    nav_child, nav_child_ok, nav_child_ancestor, nav_sorted.
+  QuoteOwl Help Center: the list of articles at the foot of a page that has
+  children. Replaces the theme's file of the same name (Just the Docs v0.10.1).
+
+  On the eight section pages the articles are shown under the same groups, in
+  the same order, as in the side menu (_data/nav_groups.yml and each article's
+  `group`), with a jump list at the top when a section has three or more
+  groups. Each row shows the article's description and, when it has one, a
+  Beta tag. Pages excluded from the menu (nav_exclude: true) are never listed.
+
+  Any other page with children gets a single plain list.
 {%- endcomment -%}
 
-{%- comment -%}
-  Whether a page has any children is checked efficiently by inspecting the cached
-  site_nav. If the page has no children, nav_children is set to an empty array;
-  otherwise nav_children is left unset. (The site_nav is rendered the first time
-  it is included, and that may overwrite various variables.)
-{%- endcomment -%}
-
-{%- if page.has_children == false -%}
-  {%- assign nav_children = "" | split: "" -%}
-{%- else -%}
-
-  {%- capture site_nav -%}
-  {%- include_cached components/site_nav.html all=true -%}
-  {%- endcapture -%}
-
-  {%- assign nav_children = nil -%}
-
-  {%- capture nav_list_link -%}
-  <a href="{{ page.url | relative_url }}" class="nav-list-link">
-  {%- endcapture -%}
-
-  {%- capture nav_list_simple -%}
-  <ul class="nav-list">
-  {%- endcapture -%}
-
-  {%- assign nav_child_start = site_nav
-        | split: nav_list_link | last
-        | split: "</a>" | slice: 1 | first -%}
-
-  {%- assign nav_child_test = nav_child_start 
-        | remove_first: nav_list_simple | prepend: nav_list_simple -%}
-    
-  {%- if nav_child_start != nav_child_test -%}
-    {%- assign nav_children = "" | split: "" -%}
-  {%- endif -%}
-
+{%- assign qo_cn_parts = page.path | split: "/" -%}
+{%- assign qo_cn_slug = nil -%}
+{%- if qo_cn_parts[0] == "docs" and qo_cn_parts.size == 3 and qo_cn_parts[2] == "index.md" -%}
+  {%- for qo_s in site.data.sections -%}
+    {%- if qo_s.slug == qo_cn_parts[1] -%}{%- assign qo_cn_slug = qo_s.slug -%}{%- endif -%}
+  {%- endfor -%}
 {%- endif -%}
 
-{%- unless nav_children -%}
-
-  {%- comment -%}
-    The layout is assumed to include components/breadcrumbs.html before this file,
-    otherwise it needs to be included here.
-  {%- endcomment -%}
-
-  {%- assign nav_ancestors = "" | split: "" -%}
-  {%- for nav_link in nav_breadcrumbs -%}
-    {%- assign nav_title = nav_link | split: ">" | slice: 1 | first | append: ">" | remove: "</a>" -%}
-    {%- assign nav_ancestors = nav_ancestors | push: nav_title -%}
-  {%- endfor -%}
-
-  {%- assign nav_parenthood = site[page.collection] | default: site.html_pages
-    | where_exp: "item", "item.title != nil" | group_by: "parent" -%}
-
-  {%- assign nav_top_nodes = nav_parenthood
-      | where_exp: "item", "item.name == ''" | map: "items" | first -%}
-
-  {% assign nav_top_node_titles = nav_top_nodes | map: "title" -%}
-
-  {%- include components/nav/children.html node=page ancestors=nav_ancestors all=true -%}
-
-{%- endunless -%}
-
-{%- if nav_children.size >= 1 -%}
-
-  {%- if page.child_nav_order == 'desc' or page.child_nav_order == 'reversed' -%}
-    {%- assign nav_children = nav_children | reverse -%}
+{%- if qo_cn_slug -%}
+{%- include qo-nav/section-pages.html slug=qo_cn_slug -%}
+{%- if qo_sec_pages.size > 0 -%}
+{%- assign qo_cn_groups = "" | split: "" -%}
+{%- for qo_g in qo_sec_conf.groups -%}
+  {%- assign qo_gp = qo_sec_pages | where: "group", qo_g.key -%}
+  {%- if qo_gp.size > 0 -%}{%- assign qo_cn_groups = qo_cn_groups | push: qo_g -%}{%- endif -%}
+{%- endfor -%}
+{%- assign qo_cn_group_count = qo_cn_groups.size -%}
+{%- if qo_sec_loose.size > 0 -%}{%- assign qo_cn_group_count = qo_cn_group_count | plus: 1 -%}{%- endif -%}
+{%- assign qo_step = 0 -%}
+<div class="qo-toc qo-toc--grouped{% if qo_sec_conf.numbered %} qo-toc--numbered{% endif %}">
+  {%- if qo_cn_group_count >= 3 %}
+  <nav class="qo-jump" aria-label="Topics in this section">
+    <p class="qo-jump-label" aria-hidden="true">Topics in this section</p>
+    <ul class="qo-jump-list">
+      {%- for qo_g in qo_cn_groups -%}
+      {%- assign qo_gp = qo_sec_pages | where: "group", qo_g.key %}
+      <li><a class="qo-jump-link" href="#group-{{ qo_g.key }}">{{ qo_g.title }} <span class="qo-jump-count"><span class="qo-sr-only">, </span>{{ qo_gp.size }}<span class="qo-sr-only"> {% if qo_gp.size == 1 %}article{% else %}articles{% endif %}</span></span></a></li>
+      {%- endfor -%}
+      {%- if qo_sec_loose.size > 0 %}
+      <li><a class="qo-jump-link" href="#group-ungrouped">More articles <span class="qo-jump-count"><span class="qo-sr-only">, </span>{{ qo_sec_loose.size }}<span class="qo-sr-only"> articles</span></span></a></li>
+      {%- endif %}
+    </ul>
+  </nav>
   {%- endif -%}
+  {%- for qo_g in qo_cn_groups -%}
+    {%- assign qo_gp = qo_sec_pages | where: "group", qo_g.key -%}
+    {%- include components/nav/sorted.html pages=qo_gp -%}
+    {%- include qo-nav/toc-group.html key=qo_g.key title=qo_g.title pages=nav_sorted numbered=qo_sec_conf.numbered -%}
+  {%- endfor -%}
+  {%- if qo_sec_loose.size > 0 -%}
+    {%- include components/nav/sorted.html pages=qo_sec_loose -%}
+    {%- include qo-nav/toc-group.html key="ungrouped" title="More articles" pages=nav_sorted numbered=qo_sec_conf.numbered -%}
+  {%- endif %}
+</div>
+{%- endif -%}
 
-{%- comment -%}
-  QuoteOwl Help Center: the list below replaces the theme's plain list so each
-  article shows its one-line description and a Beta tag. Everything above this
-  comment is the theme's own (Just the Docs v0.10.1, MIT licence), unchanged.
-{%- endcomment -%}
+{%- elsif page.has_children == true -%}
+{%- assign qo_cn_pages = site.html_pages
+      | where: "parent", page.title
+      | where_exp: "p", "p.nav_exclude != true" -%}
+{%- if qo_cn_pages.size > 0 -%}
+{%- include components/nav/sorted.html pages=qo_cn_pages -%}
 <section class="qo-toc" aria-labelledby="in-this-section">
 {% include toc_heading_custom.html %}
 <ul class="qo-toc-list">
-  {% for nav_child in nav_children %}
+  {%- for qo_a in nav_sorted %}
   <li class="qo-toc-item">
-    <a class="qo-toc-link" href="{{ nav_child.url | relative_url }}">
-      <span class="qo-toc-title">{{ nav_child.title }}{% if nav_child.beta %} <span class="qo-beta-tag qo-beta-tag--small">Beta</span>{% endif %}</span>
-      {% if nav_child.description %}<span class="qo-toc-desc">{{ nav_child.description }}</span>{% endif %}
+    <a class="qo-toc-link" href="{{ qo_a.url | relative_url }}">
+      <span class="qo-toc-title">{{ qo_a.title }}{% if qo_a.beta %} <span class="qo-beta-tag qo-beta-tag--small">Beta</span>{% endif %}</span>
+      {% if qo_a.description %}<span class="qo-toc-desc">{{ qo_a.description }}</span>{% endif %}
     </a>
   </li>
-  {% endfor %}
+  {%- endfor %}
 </ul>
 </section>
-
+{%- endif -%}
 {%- endif -%}

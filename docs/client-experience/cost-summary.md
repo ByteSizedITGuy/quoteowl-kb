@@ -1,7 +1,8 @@
 ---
 title: The Cost Summary
 parent: What your client sees
-nav_order: 8
+nav_order: 10
+group: figures
 description: Understand the summary a client sees at the top of a quote when you switch the Cost Summary on.
 ---
 

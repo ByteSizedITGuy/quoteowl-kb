@@ -2,6 +2,7 @@
 title: How QuoteOwl works
 parent: Getting started
 nav_order: 1
+group: before
 description: Understand the path a quote takes from your catalog to a client link, an acceptance and billing in Syncro.
 ---
 

@@ -2,6 +2,7 @@
 title: What QuoteOwl does with Syncro
 parent: Integrations
 nav_order: 1
+group: syncro
 description: Understand what QuoteOwl reads from Syncro, what it creates there, and what access the Syncro API token needs.
 ---
 

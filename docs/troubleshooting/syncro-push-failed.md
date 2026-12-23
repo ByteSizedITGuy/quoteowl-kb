@@ -1,7 +1,8 @@
 ---
 title: The Syncro push failed or shows an error
 parent: Troubleshooting and FAQ
-nav_order: 8
+nav_order: 12
+group: syncro
 description: Find the reason an accepted quote did not reach Syncro, fix it, and push again without billing your client twice.
 ---
 

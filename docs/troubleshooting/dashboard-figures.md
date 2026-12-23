@@ -1,7 +1,8 @@
 ---
 title: "Dashboard figures: what each number means"
 parent: Troubleshooting and FAQ
-nav_order: 31
+nav_order: 21
+group: reports
 description: Understand exactly how Quotes Sent, Quotes Viewed, Quotes Accepted, Win Rate, Avg Time to Accept and Hot Leads are counted, and whose quotes are included.
 ---
 

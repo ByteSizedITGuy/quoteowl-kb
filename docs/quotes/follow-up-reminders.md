@@ -2,6 +2,7 @@
 title: Follow-up reminders
 parent: Building and sending quotes
 nav_order: 30
+group: send
 description: Have QuoteOwl email the client a reminder while a quote is open, and choose per quote whether and which reminders go out.
 ---
 

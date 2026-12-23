@@ -1,7 +1,8 @@
 ---
 title: Payment status
 parent: After a quote is accepted
-nav_order: 25
+nav_order: 12
+group: procurement
 description: See whether an order's invoices are paid, link an invoice you created in Syncro, or set the payment status yourself.
 ---
 

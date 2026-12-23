@@ -2,6 +2,7 @@
 title: Entering your license key
 parent: Getting started
 nav_order: 5
+group: install
 description: Save and verify your QuoteOwl license key, and understand what each license status means.
 ---
 

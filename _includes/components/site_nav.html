@@ -1,0 +1,96 @@
+{%- comment -%}
+  QuoteOwl Help Center: the side menu. Replaces the theme's file of the same
+  name (Just the Docs v0.10.1).
+
+  The menu is the same on every page, so it is built once and cached
+  (include_cached). Which section, group and article is open on the current
+  page is marked afterwards in components/sidebar.html, by text replacement on
+  three markers that appear exactly once each in this output:
+    id="qo-nav-s-SLUG" class="nav-list-item qo-nav-section        a section
+    id="qo-nav-g-SLUG-KEY" class="qo-nav-group                    a group
+    <a href="URL" class="nav-list-link                            any link
+  Keep those markers byte for byte if you edit this file.
+
+  Structure: Home and other top-level pages are plain links. Each of the eight
+  sections (_data/sections.yml) lists its articles under the groups in
+  _data/nav_groups.yml, in that file's order; articles inside a group follow
+  nav_order. Pages with nav_exclude: true are never listed.
+
+  The theme's breadcrumbs, children list and no-JavaScript menu styles read
+  the theme's own menu markup; this site replaces all three
+  (components/breadcrumbs.html, components/children_nav.html,
+  css/activation.scss.liquid), so nothing else depends on this markup.
+{%- endcomment -%}
+{%- assign qo_top = site.html_pages
+      | where_exp: "p", "p.title != nil"
+      | where_exp: "p", "p.parent == nil"
+      | where_exp: "p", "p.nav_exclude != true" -%}
+{%- include components/nav/sorted.html pages=qo_top -%}
+{%- assign qo_top = nav_sorted -%}
+{%- assign qo_seen_section = false -%}
+<nav aria-label="Main" id="site-nav" class="site-nav qo-nav">
+  <ul class="nav-list qo-nav-list">
+    {%- for qo_node in qo_top -%}
+      {%- assign qo_slug = nil -%}
+      {%- assign qo_icon = nil -%}
+      {%- for qo_s in site.data.sections -%}
+        {%- assign qo_s_url = "/docs/" | append: qo_s.slug | append: "/" -%}
+        {%- if qo_node.url == qo_s_url -%}
+          {%- assign qo_slug = qo_s.slug -%}
+          {%- assign qo_icon = qo_s.icon -%}
+        {%- endif -%}
+      {%- endfor -%}
+
+      {%- if qo_slug -%}
+        {%- include qo-nav/section-pages.html slug=qo_slug -%}
+        {%- assign qo_sid = "qo-nav-s-" | append: qo_slug -%}
+        <li id="{{ qo_sid }}" class="nav-list-item qo-nav-section{% unless qo_seen_section %} qo-nav-section--first{% endunless %}{% if qo_slug == 'getting-started' %} qo-nav-section--start{% endif %}" data-qo-section="{{ qo_slug }}">
+          <div class="qo-nav-section-row">
+            <a href="{{ qo_node.url | relative_url }}" class="nav-list-link qo-nav-section-link">
+              <span class="qo-nav-section-icon">{% include qo-icon.html name=qo_icon %}</span>
+              <span class="qo-nav-section-text">
+                <span class="qo-nav-section-title">{{ qo_node.title }}</span>
+                <span class="qo-nav-section-meta"><span class="qo-sr-only">, </span>
+                  {%- if qo_slug == 'getting-started' -%}<span class="qo-nav-start">Start here</span> &middot; {{ qo_sec_pages.size }} steps
+                  {%- else -%}{{ qo_sec_pages.size }} {% if qo_sec_pages.size == 1 %}article{% else %}articles{% endif %}{%- endif -%}
+                </span>
+              </span>
+            </a>
+            {%- if qo_sec_pages.size > 0 %}
+            <button type="button" class="qo-nav-toggle qo-nav-section-toggle" aria-expanded="false" aria-controls="{{ qo_sid }}-groups">
+              {%- include qo-icon.html name="chevron" -%}<span class="qo-sr-only">Articles in {{ qo_node.title }}</span>
+            </button>
+            {%- endif %}
+          </div>
+          {%- if qo_sec_pages.size > 0 %}
+          <ul class="qo-nav-groups" id="{{ qo_sid }}-groups">
+            {%- assign qo_step = 0 -%}
+            {%- for qo_g in qo_sec_conf.groups -%}
+              {%- assign qo_gp = qo_sec_pages | where: "group", qo_g.key -%}
+              {%- if qo_gp.size == 0 -%}{%- continue -%}{%- endif -%}
+              {%- include components/nav/sorted.html pages=qo_gp -%}
+              {%- assign qo_gp = nav_sorted -%}
+              {%- include qo-nav/nav-group.html slug=qo_slug key=qo_g.key title=qo_g.title pages=qo_gp collapse=qo_sec_conf.collapse numbered=qo_sec_conf.numbered -%}
+            {%- endfor -%}
+            {%- if qo_sec_loose.size > 0 -%}
+              {%- include components/nav/sorted.html pages=qo_sec_loose -%}
+              {%- include qo-nav/nav-group.html slug=qo_slug key="ungrouped" title="More articles" pages=nav_sorted collapse=qo_sec_conf.collapse numbered=qo_sec_conf.numbered -%}
+            {%- endif %}
+          </ul>
+          {%- endif %}
+        </li>
+        {%- assign qo_seen_section = true -%}
+      {%- else -%}
+        {%- if qo_node.url == "/" -%}{%- assign qo_icon = "home" -%}
+        {%- elsif qo_node.url == "/beta/" -%}{%- assign qo_icon = "flask" -%}
+        {%- else -%}{%- assign qo_icon = "document" -%}{%- endif -%}
+        <li class="nav-list-item qo-nav-page{% if qo_seen_section %} qo-nav-page--after{% endif %}">
+          <a href="{{ qo_node.url | relative_url }}" class="nav-list-link qo-nav-page-link">
+            <span class="qo-nav-page-icon">{% include qo-icon.html name=qo_icon %}</span>
+            <span class="qo-nav-page-title">{{ qo_node.title }}</span>
+          </a>
+        </li>
+      {%- endif -%}
+    {%- endfor -%}
+  </ul>
+</nav>

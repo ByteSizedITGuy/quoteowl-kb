@@ -2,6 +2,7 @@
 title: A tour of the client quote page
 parent: What your client sees
 nav_order: 1
+group: page
 description: Know every part of the page your client opens, on a computer and on a phone, so you can describe it to them.
 ---
 

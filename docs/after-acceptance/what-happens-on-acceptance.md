@@ -2,6 +2,7 @@
 title: What happens when a client accepts
 parent: After a quote is accepted
 nav_order: 1
+group: accepted
 description: Follow what QuoteOwl does, and in what order, from the moment a client accepts a quote.
 ---
 

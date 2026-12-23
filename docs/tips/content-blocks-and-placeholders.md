@@ -2,6 +2,7 @@
 title: Content blocks and placeholders for consistency
 parent: Tips and tricks
 nav_order: 6
+group: speed
 description: Write your standard proposal content once and have each quote fill in the client's details automatically.
 ---
 

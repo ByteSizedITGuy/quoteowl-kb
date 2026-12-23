@@ -2,6 +2,7 @@
 title: The acceptance email
 parent: After a quote is accepted
 nav_order: 2
+group: accepted
 description: Choose who on your team is emailed when a client accepts a quote, and know what the email and the client's confirmation contain.
 ---
 

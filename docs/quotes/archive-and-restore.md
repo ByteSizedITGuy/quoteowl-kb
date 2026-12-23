@@ -1,7 +1,8 @@
 ---
 title: Archive and restore quotes
 parent: Building and sending quotes
-nav_order: 35
+nav_order: 36
+group: after
 description: Move finished or abandoned quotes out of the way, understand what archiving does to the client's link, and bring a quote back.
 ---
 

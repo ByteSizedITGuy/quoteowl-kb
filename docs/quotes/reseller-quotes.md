@@ -1,7 +1,8 @@
 ---
 title: Reseller quotes
 parent: Building and sending quotes
-nav_order: 19
+nav_order: 13
+group: pricing
 description: Write a quote for an end customer on behalf of a reseller, with the reseller's buy price worked out on every line.
 ---
 

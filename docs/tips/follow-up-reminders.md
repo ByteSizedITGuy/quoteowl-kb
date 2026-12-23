@@ -2,6 +2,7 @@
 title: Follow-up reminder etiquette
 parent: Tips and tricks
 nav_order: 12
+group: sending
 description: Use automatic follow-up reminders so they help a quote along without annoying your client.
 ---
 

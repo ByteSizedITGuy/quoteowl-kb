@@ -2,6 +2,7 @@
 title: Making discounts visible so savings sell
 parent: Tips and tricks
 nav_order: 4
+group: structure
 description: Set up discounts so the client sees the original price, the saving and the total saved on the quote page.
 ---
 

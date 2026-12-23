@@ -1,7 +1,8 @@
 ---
 title: The Cost Summary
 parent: Building and sending quotes
-nav_order: 22
+nav_order: 23
+group: content
 description: Put one headline figure and a chart of what it pays for at the top of a quote, and control how much detail the client sees.
 ---
 

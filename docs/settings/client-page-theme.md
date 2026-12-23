@@ -1,7 +1,8 @@
 ---
 title: Client page theme
 parent: Settings and administration
-nav_order: 7
+nav_order: 11
+group: client
 description: Choose whether clients first see your quote pages in light mode, dark mode, or whatever their own device uses.
 ---
 

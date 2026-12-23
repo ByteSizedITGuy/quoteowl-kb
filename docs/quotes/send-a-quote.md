@@ -2,6 +2,7 @@
 title: Send a quote
 parent: Building and sending quotes
 nav_order: 28
+group: send
 description: Email a finalized quote to the client or copy its link, check who it goes to, and use the review link when you want a look that is not tracked.
 ---
 

@@ -1,7 +1,8 @@
 ---
 title: Pricing governance
 parent: Settings and administration
-nav_order: 11
+nav_order: 4
+group: quotes
 description: Set a margin floor, a maximum discount and a value threshold so that quotes outside your rules need internal approval before they reach a client.
 ---
 

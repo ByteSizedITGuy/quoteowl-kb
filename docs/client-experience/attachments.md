@@ -1,7 +1,8 @@
 ---
 title: Attachments
 parent: What your client sees
-nav_order: 10
+nav_order: 12
+group: figures
 description: Understand how a client finds and downloads the files you attached to a quote.
 beta: true
 beta_since: "1.22.54"

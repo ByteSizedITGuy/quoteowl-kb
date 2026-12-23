@@ -2,6 +2,7 @@
 title: Quote defaults
 parent: Settings and administration
 nav_order: 3
+group: quotes
 description: Set how long quotes stay open and how totals, savings, item cards, notes, attachments and view limits start out on every new quote.
 ---
 

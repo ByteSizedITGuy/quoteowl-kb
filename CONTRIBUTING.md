@@ -28,9 +28,26 @@ File names are lowercase words joined by hyphens, e.g. `docs/quotes/optional-ite
 title: Optional items
 parent: Building and sending quotes
 nav_order: 12
+group: sections
 description: One sentence that says what the reader will be able to do.
 ---
 ```
+
+## Groups in the menu
+
+Inside each section, articles are listed under named groups ("Start a quote", "Pricing and margin" and so on). The groups, their names and their order are in one file: `_data/nav_groups.yml`. The side menu, the section page and the breadcrumb all read it.
+
+To place a new article:
+
+1. Open `_data/nav_groups.yml` and find its section (the folder name, e.g. `quotes`).
+2. Pick the group a reader would look in, and put its `key` in the article's front matter: `group: pricing`.
+3. Set `nav_order` to place it inside the group. Numbers run through the whole section in menu order (1, 2, 3 ...), so give it the number of the article it should follow plus one, and add one to every later article in the section. Order articles by how often customers need them, most used first.
+
+To add, rename or reorder a group, edit `_data/nav_groups.yml` only: change `title` to rename, move the entry to reorder, add an entry with a new `key` to add a group. Never change a `key` that articles use without changing those articles too. Group names are short, plain and describe a task or a topic, not a feature name alone.
+
+An article with no `group`, or with a key that is not in its section's list, still appears, under "More articles" at the end of the section. That heading means something needs fixing.
+
+The menu shows each article's full `title`; long titles wrap. There is no separate short menu label.
 
 ## Beta features
 

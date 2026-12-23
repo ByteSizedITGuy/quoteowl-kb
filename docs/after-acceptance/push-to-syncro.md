@@ -1,7 +1,8 @@
 ---
 title: Push an accepted quote to Syncro
 parent: After a quote is accepted
-nav_order: 10
+nav_order: 4
+group: billing
 description: Bill an accepted quote in Syncro automatically or by hand, and choose between separate one-time and recurring invoices or a single invoice.
 ---
 

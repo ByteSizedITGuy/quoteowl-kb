@@ -1,7 +1,8 @@
 ---
 title: Acceptance form fields
 parent: Settings and administration
-nav_order: 5
+nav_order: 9
+group: client
 description: Add your own fields, such as a PO number, to the form a client completes when accepting a quote.
 ---
 

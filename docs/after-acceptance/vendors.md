@@ -1,7 +1,8 @@
 ---
 title: Vendors
 parent: After a quote is accepted
-nav_order: 24
+nav_order: 13
+group: procurement
 description: Keep a list of the vendors you buy from and attach them to products so procurement items show who to order from.
 ---
 

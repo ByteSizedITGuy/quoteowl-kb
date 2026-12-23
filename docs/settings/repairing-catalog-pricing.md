@@ -1,7 +1,8 @@
 ---
 title: Repairing catalog pricing
 parent: Settings and administration
-nav_order: 13
+nav_order: 16
+group: data
 description: Put one product, a handful of products or the whole catalog back to the cost and price held in Syncro.
 ---
 

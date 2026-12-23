@@ -1,7 +1,8 @@
 ---
 title: The acceptance dialog
 parent: What your client sees
-nav_order: 12
+nav_order: 14
+group: accepting
 description: Know every field a client fills in to accept a quote, including your custom fields, terms and per-item acknowledgements.
 ---
 

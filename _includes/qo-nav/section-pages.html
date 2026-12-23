@@ -1,0 +1,27 @@
+{%- comment -%}
+  QuoteOwl Help Center: the articles of one section, and its group settings.
+  Usage: {%- include qo-nav/section-pages.html slug="quotes" -%}
+  Sets (in the caller's scope):
+    qo_sec_folder  "docs/quotes/"
+    qo_sec_pages   every real article of the section: a page in the section's
+                   folder that has a title and a parent and is not excluded
+                   from the menu. Pages generated for other purposes
+                   (nav_exclude: true) are never counted or listed.
+    qo_sec_conf    the section's entry in _data/nav_groups.yml (may be nil)
+    qo_sec_keys    the section's group keys, in order
+    qo_sec_loose   articles whose group is missing or not listed for the section
+{%- endcomment -%}
+{%- assign qo_sec_folder = "docs/" | append: include.slug | append: "/" -%}
+{%- assign qo_sec_pages = site.html_pages
+      | where_exp: "p", "p.path contains qo_sec_folder"
+      | where_exp: "p", "p.title != nil"
+      | where_exp: "p", "p.parent != nil"
+      | where_exp: "p", "p.nav_exclude != true" -%}
+{%- assign qo_sec_conf = site.data.nav_groups[include.slug] -%}
+{%- assign qo_sec_keys = qo_sec_conf.groups | map: "key" -%}
+{%- assign qo_sec_loose = "" | split: "" -%}
+{%- for qo_p in qo_sec_pages -%}
+  {%- unless qo_sec_keys contains qo_p.group -%}
+    {%- assign qo_sec_loose = qo_sec_loose | push: qo_p -%}
+  {%- endunless -%}
+{%- endfor -%}

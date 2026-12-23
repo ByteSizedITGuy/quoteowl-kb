@@ -1,7 +1,8 @@
 ---
 title: The payment button on the tracker
 parent: After a quote is accepted
-nav_order: 34
+nav_order: 19
+group: tracker
 description: Give a client a pay button on their order tracker and know exactly when it shows and when it goes away.
 ---
 

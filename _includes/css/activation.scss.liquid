@@ -1,0 +1,11 @@
+{%- comment -%}
+  QuoteOwl Help Center: replaces the theme's file of the same name
+  (Just the Docs v0.10.1). The theme generated per-page CSS here to show the
+  current page in its own menu markup when JavaScript is off. This site's menu
+  is already marked for the current page when it is built
+  (components/sidebar.html), so all that is left is to switch off the
+  highlight the theme's no-JavaScript stylesheet gives every menu link.
+{%- endcomment -%}
+    .site-nav ul li a {
+      background-image: none;
+    }

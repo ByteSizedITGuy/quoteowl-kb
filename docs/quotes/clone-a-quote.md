@@ -1,7 +1,8 @@
 ---
 title: Clone a quote
 parent: Building and sending quotes
-nav_order: 33
+nav_order: 34
+group: after
 description: Copy a quote into a new, independent draft to reuse its contents for another offer.
 ---
 

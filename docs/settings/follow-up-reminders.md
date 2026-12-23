@@ -1,7 +1,8 @@
 ---
 title: Follow-up reminders
 parent: Settings and administration
-nav_order: 9
+nav_order: 5
+group: quotes
 description: Set up automatic reminder emails for open quotes, choose their timing and wording, and review what was sent.
 ---
 

@@ -1,7 +1,8 @@
 ---
 title: Finalize asks for approval or is refused
 parent: Troubleshooting and FAQ
-nav_order: 7
+nav_order: 9
+group: quoting
 description: Understand why Finalize opens an internal approval request or shows an error, and what to do to get the quote out.
 ---
 

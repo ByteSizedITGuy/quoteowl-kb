@@ -1,7 +1,8 @@
 ---
 title: Term pricing choices
 parent: What your client sees
-nav_order: 6
+nav_order: 8
+group: choices
 description: Understand how a client compares commitment terms, picks one, and sees what the longer term saves.
 ---
 

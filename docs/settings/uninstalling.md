@@ -2,6 +2,7 @@
 title: Uninstalling QuoteOwl
 parent: Settings and administration
 nav_order: 20
+group: site
 description: Know the difference between deactivating and deleting QuoteOwl, what each does to your data, and what to save first.
 ---
 

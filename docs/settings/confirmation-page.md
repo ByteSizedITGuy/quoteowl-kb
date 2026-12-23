@@ -1,7 +1,8 @@
 ---
 title: The confirmation page
 parent: Settings and administration
-nav_order: 6
+nav_order: 10
+group: client
 description: Write the message a client sees straight after accepting a quote, and add a button for the next step.
 ---
 

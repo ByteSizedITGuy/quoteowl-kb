@@ -2,6 +2,7 @@
 title: Backdating the issue date
 parent: Tips and tricks
 nav_order: 10
+group: sending
 description: Set a quote's issue date to the day you actually made the offer, and understand what follows from it.
 ---
 

@@ -2,6 +2,7 @@
 title: Create a customer in Syncro from QuoteOwl
 parent: Integrations
 nav_order: 5
+group: syncro
 description: Add a brand-new customer from QuoteOwl, with a search of Syncro first so you do not create a duplicate.
 ---
 

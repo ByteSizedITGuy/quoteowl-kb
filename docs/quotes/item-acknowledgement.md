@@ -1,7 +1,8 @@
 ---
 title: Item acknowledgement
 parent: Building and sending quotes
-nav_order: 15
+nav_order: 20
+group: sections
 description: Require the client to tick a statement for a specific item before they can accept the quote.
 beta: true
 beta_since: "1.22.54"

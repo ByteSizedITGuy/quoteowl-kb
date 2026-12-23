@@ -2,6 +2,7 @@
 title: The content block library
 parent: Settings and administration
 nav_order: 15
+group: data
 description: Create and manage reusable written content, such as an executive summary or SLA commitment, that your team can drop into quotes.
 ---
 

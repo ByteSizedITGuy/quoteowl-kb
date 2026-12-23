@@ -1,7 +1,8 @@
 ---
 title: Previewing what your client will see
 parent: What your client sees
-nav_order: 19
+nav_order: 4
+group: page
 description: Check a quote the way your client will see it, before and after you send it, without affecting view tracking.
 ---
 

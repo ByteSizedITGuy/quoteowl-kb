@@ -2,6 +2,7 @@
 title: A pre-send checklist
 parent: Tips and tricks
 nav_order: 8
+group: sending
 description: Run through these checks before you finalize a quote, because a finalized quote cannot be edited.
 ---
 

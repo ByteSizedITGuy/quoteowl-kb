@@ -1,7 +1,8 @@
 ---
 title: Optional items and quantity changes
 parent: What your client sees
-nav_order: 3
+nav_order: 5
+group: choices
 description: Understand how a client adds or removes optional items and changes quantities, and what happens to the totals.
 ---
 

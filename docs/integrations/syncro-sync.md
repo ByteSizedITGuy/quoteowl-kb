@@ -2,6 +2,7 @@
 title: Sync products and customers from Syncro
 parent: Integrations
 nav_order: 3
+group: syncro
 description: Keep your QuoteOwl catalog and client list in step with Syncro, and know which of your own settings a sync never overwrites.
 ---
 

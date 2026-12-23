@@ -1,7 +1,8 @@
 ---
 title: Attachments
 parent: Building and sending quotes
-nav_order: 24
+nav_order: 25
+group: content
 description: Attach documents to a quote, keep them internal or let the client download them, and know the file types and size limits.
 beta: true
 beta_since: "1.22.54"

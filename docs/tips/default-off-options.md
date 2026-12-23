@@ -2,6 +2,7 @@
 title: Using options that start off without confusing totals
 parent: Tips and tricks
 nav_order: 3
+group: structure
 description: Offer extras that start unticked while keeping the total the client sees honest and easy to explain.
 ---
 

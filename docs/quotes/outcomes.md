@@ -1,7 +1,8 @@
 ---
 title: "Outcomes: won, lost, no decision"
 parent: Building and sending quotes
-nav_order: 36
+nav_order: 37
+group: after
 description: Record how a quote ended and why, so your win rate and template figures mean something.
 ---
 

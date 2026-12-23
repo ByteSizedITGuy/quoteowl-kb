@@ -1,0 +1,130 @@
+# Groups inside each section of the menu.
+#
+# Every article says which group it belongs to with one front matter line:
+#
+#   group: pricing
+#
+# The value is a `key` from its own section's list below. The menu, the
+# section page and the breadcrumb all read this file, so a group is renamed or
+# moved here and nowhere else. Groups are shown in the order listed; articles
+# inside a group are shown in `nav_order` order.
+#
+# An article with no `group`, or a key that is not listed for its section, is
+# still shown: under "More articles" at the end of its section. Treat that as a
+# mistake to fix, not a place to put things.
+#
+# Per section:
+#   collapse  true: in the menu, only the group holding the open article starts
+#             expanded (for long sections). false: every group starts expanded.
+#   numbered  true: the menu numbers the articles as steps (Getting started).
+
+getting-started:
+  collapse: false
+  numbered: true
+  groups:
+    - key: before
+      title: Before you install
+    - key: install
+      title: Install and connect
+    - key: setup
+      title: Finish setting up
+    - key: live
+      title: Go live and stay current
+
+quotes:
+  collapse: true
+  groups:
+    - key: start
+      title: Start a quote
+    - key: lines
+      title: Line items
+    - key: pricing
+      title: Pricing and margin
+    - key: sections
+      title: Sections and options
+    - key: content
+      title: Content and presentation
+    - key: send
+      title: Review and send
+    - key: after
+      title: After sending
+
+client-experience:
+  collapse: true
+  groups:
+    - key: page
+      title: The quote page
+    - key: choices
+      title: Choices the client makes
+    - key: figures
+      title: Totals and content
+    - key: accepting
+      title: Accepting and after
+    - key: look
+      title: Look, print and access
+
+after-acceptance:
+  collapse: true
+  groups:
+    - key: accepted
+      title: When a client accepts
+    - key: billing
+      title: Billing in Syncro
+    - key: procurement
+      title: Procurement
+    - key: tracker
+      title: The client's order tracker
+    - key: more
+      title: Signatures and resellers
+
+integrations:
+  collapse: false
+  groups:
+    - key: syncro
+      title: Syncro
+    - key: zoho
+      title: Zoho Sign
+    - key: other
+      title: Email, payments and webhooks
+
+settings:
+  collapse: true
+  groups:
+    - key: start
+      title: Start here
+    - key: quotes
+      title: Quote defaults and rules
+    - key: client
+      title: What clients see and agree to
+    - key: data
+      title: Catalog, clients and content
+    - key: site
+      title: Looking after the site
+
+troubleshooting:
+  collapse: true
+  groups:
+    - key: common
+      title: Common questions
+    - key: client
+      title: Problems your client reports
+    - key: quoting
+      title: Quotes and approval
+    - key: syncro
+      title: Syncro, payments and signatures
+    - key: site
+      title: Site, updates and notices
+    - key: reports
+      title: Dashboard and reports
+    - key: help
+      title: Getting help
+
+tips:
+  collapse: false
+  groups:
+    - key: structure
+      title: Structuring a quote
+    - key: speed
+      title: Working faster
+    - key: sending
+      title: Sending and following up

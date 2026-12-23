@@ -1,7 +1,8 @@
 ---
 title: What is billed in Syncro
 parent: After a quote is accepted
-nav_order: 11
+nav_order: 5
+group: billing
 description: Know exactly which lines, quantities and prices of an accepted quote end up on the Syncro invoice.
 ---
 

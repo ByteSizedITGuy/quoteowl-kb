@@ -1,7 +1,8 @@
 ---
 title: Confirming selections and the Accept button
 parent: What your client sees
-nav_order: 11
+nav_order: 13
+group: accepting
 description: Know the steps a client takes to accept, why the Accept button can be unavailable, and the reason the page shows.
 ---
 

@@ -1,7 +1,8 @@
 ---
 title: Dashboard health indicators
 parent: Settings and administration
-nav_order: 19
+nav_order: 17
+group: site
 description: Read the System Health row and the other status panels on the QuoteOwl dashboard, and know what to do about each state.
 ---
 

@@ -1,7 +1,8 @@
 ---
 title: Notifications and the test email
 parent: Settings and administration
-nav_order: 10
+nav_order: 6
+group: quotes
 description: Choose who is emailed when a client accepts a quote, and send a test to check that the notification arrives.
 ---
 

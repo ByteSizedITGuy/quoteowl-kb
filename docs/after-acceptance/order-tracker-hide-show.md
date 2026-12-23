@@ -1,7 +1,8 @@
 ---
 title: Hide or show an order tracker
 parent: After a quote is accepted
-nav_order: 36
+nav_order: 20
+group: tracker
 description: Close a client's order tracker link, open it again, and know which events hide a tracker for you.
 ---
 

@@ -2,6 +2,7 @@
 title: Finalize a quote
 parent: Building and sending quotes
 nav_order: 27
+group: send
 description: Finalize a draft so the client's copy is frozen and gets its link, and know what is locked afterwards and what you can still change.
 ---
 

@@ -1,0 +1,59 @@
+{%- comment -%}
+  QuoteOwl Help Center: the side bar. Replaces the theme's file of the same
+  name (Just the Docs v0.10.1); the header and footer parts are the theme's.
+
+  The menu itself (components/site_nav.html) is built once for the whole site.
+  Here it is marked for this page, so the open section, the open group and the
+  current article are right before any JavaScript runs, and stay right with
+  JavaScript switched off.
+{%- endcomment -%}
+
+<div class="side-bar">
+  <div class="site-header" role="banner">
+    <a href="{{ '/' | relative_url }}" class="site-title lh-tight">{% include title.html %}</a>
+    <button id="menu-button" class="site-button btn-reset" aria-label="Toggle menu" aria-pressed="false">
+      <svg viewBox="0 0 24 24" class="icon" aria-hidden="true"><use xlink:href="#svg-menu"></use></svg>
+    </button>
+  </div>
+
+  {%- capture qo_nav -%}{%- include_cached components/site_nav.html -%}{%- endcapture -%}
+
+  {%- comment -%} The current page's own link. {%- endcomment -%}
+  {%- assign qo_here = page.url | relative_url -%}
+  {%- capture qo_find -%}<a href="{{ qo_here }}" class="nav-list-link{%- endcapture -%}
+  {%- capture qo_put -%}<a aria-current="page" href="{{ qo_here }}" class="nav-list-link active{%- endcapture -%}
+  {%- assign qo_nav = qo_nav | replace_first: qo_find, qo_put -%}
+
+  {%- comment -%} The section and group this page belongs to. {%- endcomment -%}
+  {%- assign qo_path_parts = page.path | split: "/" -%}
+  {%- if qo_path_parts[0] == "docs" and qo_path_parts.size == 3 -%}
+    {%- assign qo_here_slug = qo_path_parts[1] -%}
+    {%- capture qo_find -%}id="qo-nav-s-{{ qo_here_slug }}" class="nav-list-item qo-nav-section{%- endcapture -%}
+    {%- capture qo_put -%}{{ qo_find }} is-open is-current{%- endcapture -%}
+    {%- assign qo_nav = qo_nav | replace_first: qo_find, qo_put -%}
+    {%- if page.parent and page.nav_exclude != true -%}
+      {%- assign qo_here_keys = site.data.nav_groups[qo_here_slug].groups | map: "key" -%}
+      {%- if qo_here_keys contains page.group -%}
+        {%- assign qo_here_group = page.group -%}
+      {%- else -%}
+        {%- assign qo_here_group = "ungrouped" -%}
+      {%- endif -%}
+      {%- capture qo_find -%}id="qo-nav-g-{{ qo_here_slug }}-{{ qo_here_group }}" class="qo-nav-group{%- endcapture -%}
+      {%- capture qo_put -%}{{ qo_find }} is-open is-current{%- endcapture -%}
+      {%- assign qo_nav = qo_nav | replace_first: qo_find, qo_put -%}
+    {%- endif -%}
+  {%- endif -%}
+
+  {{ qo_nav }}
+
+  {% capture nav_footer_custom %}
+    {%- include nav_footer_custom.html -%}
+  {% endcapture %}
+  {% if nav_footer_custom != "" %}
+    {{ nav_footer_custom }}
+  {% else %}
+    <footer class="site-footer">
+      This site uses <a href="https://github.com/just-the-docs/just-the-docs">Just the Docs</a>, a documentation theme for Jekyll.
+    </footer>
+  {% endif %}
+</div>

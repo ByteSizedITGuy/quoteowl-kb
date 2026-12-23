@@ -2,6 +2,7 @@
 title: Activity and view tracking
 parent: Building and sending quotes
 nav_order: 31
+group: after
 description: See when a client opened a quote, what else happened to it, and how to stop a view that was not the client's from counting.
 ---
 

@@ -1,7 +1,8 @@
 ---
 title: Cost Summary categories and defaults
 parent: Settings and administration
-nav_order: 8
+nav_order: 7
+group: quotes
 description: Manage the categories a quote's cost is broken down into on the Cost Summary, and choose what new quotes show beside each one.
 ---
 

@@ -2,6 +2,7 @@
 title: Line item fields
 parent: Building and sending quotes
 nav_order: 5
+group: lines
 description: Set a line's name, description, billing type, quantity, cost, price and discount, and read the markers QuoteOwl shows on each line.
 ---
 

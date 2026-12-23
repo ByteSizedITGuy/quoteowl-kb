@@ -2,6 +2,7 @@
 title: Import a customer or product while quoting
 parent: Integrations
 nav_order: 4
+group: syncro
 description: Bring one customer or one product in from Syncro at the moment you need it, without running a full sync.
 ---
 

@@ -2,6 +2,7 @@
 title: Connecting Syncro and the first sync
 parent: Getting started
 nav_order: 6
+group: install
 description: Connect QuoteOwl to your Syncro account, run the first sync of customers and products, and know how later syncs work.
 ---
 

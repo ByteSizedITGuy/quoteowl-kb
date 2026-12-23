@@ -78,10 +78,123 @@
     markWideTables();
     window.addEventListener('resize', markWideTables);
 
+    var nav = document.getElementById('site-nav');
+    if (nav && nav.classList.contains('qo-nav')) {
+      initMenu(nav);
+      initSearchLabels(nav);
+    }
+
     var keys = document.querySelector('.qo-hero-search-keys kbd');
     if (keys && /Mac|iPhone|iPad/.test(window.navigator.platform || '')) {
       keys.textContent = '⌘';
     }
+  }
+
+  // ------------------------------------------------------------ Side menu
+  // Sections and groups fold. The page is built with the current section and
+  // group already open (and, without JavaScript, every group open); this adds
+  // the buttons and remembers what the reader opened or closed for the rest
+  // of the browser session (sessionStorage only, no cookies).
+
+  var MENU_KEY = 'qo-kb-menu';
+  var CHEVRON = '<svg class="qo-icon qo-nav-chevron" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 6l6 6-6 6"/></svg>';
+
+  function each(list, fn) {
+    Array.prototype.forEach.call(list, fn);
+  }
+
+  function readMenu() {
+    try { return JSON.parse(window.sessionStorage.getItem(MENU_KEY)) || {}; } catch (e) { return {}; }
+  }
+
+  function saveMenu(id, open) {
+    var state = readMenu();
+    state[id] = open ? 1 : 0;
+    try { window.sessionStorage.setItem(MENU_KEY, JSON.stringify(state)); } catch (e) {}
+  }
+
+  function foldable(item, button, state) {
+    if (!item.classList.contains('is-current') && Object.prototype.hasOwnProperty.call(state, item.id)) {
+      item.classList.toggle('is-open', !!state[item.id]);
+    }
+    button.setAttribute('aria-expanded', item.classList.contains('is-open') ? 'true' : 'false');
+    button.addEventListener('click', function (e) {
+      e.preventDefault();
+      var open = item.classList.toggle('is-open');
+      button.setAttribute('aria-expanded', open ? 'true' : 'false');
+      saveMenu(item.id, open);
+    });
+  }
+
+  function initMenu(nav) {
+    var state = readMenu();
+
+    each(nav.querySelectorAll('.qo-nav-group'), function (group) {
+      var head = group.querySelector('.qo-nav-group-head');
+      var list = group.querySelector('.qo-nav-items');
+      if (!head || !list || head.tagName === 'BUTTON') { return; }
+      var button = document.createElement('button');
+      button.type = 'button';
+      button.className = head.className + ' qo-nav-toggle';
+      button.id = head.id;
+      while (head.firstChild) { button.appendChild(head.firstChild); }
+      button.insertAdjacentHTML('beforeend', CHEVRON);
+      button.setAttribute('aria-controls', list.id);
+      head.parentNode.replaceChild(button, head);
+      foldable(group, button, state);
+    });
+
+    each(nav.querySelectorAll('.qo-nav-section'), function (section) {
+      var button = section.querySelector('.qo-nav-section-toggle');
+      if (button) { foldable(section, button, state); }
+    });
+  }
+
+  // ------------------------------------------------------------ Search
+  // Each search result is labelled with the section and group it belongs to,
+  // read from the side menu, so a reader can tell two similar titles apart.
+
+  function initSearchLabels(nav) {
+    var results = document.getElementById('search-results');
+    if (!results || !window.MutationObserver) { return; }
+    var where = {};
+
+    each(nav.querySelectorAll('.qo-nav-section'), function (section) {
+      var title = section.querySelector('.qo-nav-section-title');
+      var icon = section.querySelector('.qo-nav-section-icon');
+      var sectionLink = section.querySelector('.qo-nav-section-link');
+      var info = { section: title ? title.textContent : '', group: '', icon: icon ? icon.innerHTML : '' };
+      if (sectionLink) { where[sectionLink.getAttribute('href') || window.location.pathname] = info; }
+      each(section.querySelectorAll('.qo-nav-group'), function (group) {
+        var groupTitle = group.querySelector('.qo-nav-group-title');
+        each(group.querySelectorAll('a.qo-nav-link'), function (link) {
+          // The theme removes the address from the link to the page being read.
+          where[link.getAttribute('href') || window.location.pathname] = {
+            section: info.section,
+            group: groupTitle ? groupTitle.textContent : '',
+            icon: info.icon
+          };
+        });
+      });
+    });
+
+    function label() {
+      each(results.querySelectorAll('.search-result'), function (result) {
+        var title = result.querySelector('.search-result-title');
+        if (!title || title.querySelector('.qo-search-where')) { return; }
+        var info = where[(result.getAttribute('href') || '').split('#')[0]];
+        if (!info) { return; }
+        var tag = document.createElement('span');
+        tag.className = 'qo-search-where';
+        tag.innerHTML = info.icon;
+        var text = document.createElement('span');
+        text.textContent = info.group ? info.section + ' › ' + info.group : info.section;
+        tag.appendChild(text);
+        title.insertBefore(tag, title.firstChild);
+      });
+    }
+
+    new window.MutationObserver(label).observe(results, { childList: true, subtree: true });
   }
 
   if (document.readyState === 'loading') {

@@ -1,7 +1,8 @@
 ---
 title: Choose-one options, option cards and the comparison table
 parent: What your client sees
-nav_order: 4
+nav_order: 6
+group: choices
 description: Understand how a client picks one option from a set, and when the options appear as cards or as a comparison table.
 ---
 

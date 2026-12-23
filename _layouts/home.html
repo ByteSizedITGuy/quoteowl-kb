@@ -20,7 +20,7 @@ layout: default
 </section>
 
 {%- assign qo_start_title = "Getting started" -%}
-{%- assign qo_start_pages = site.html_pages | where: "parent", qo_start_title -%}
+{%- assign qo_start_pages = site.html_pages | where: "parent", qo_start_title | where_exp: "p", "p.nav_exclude != true" -%}
 <section class="qo-start" aria-labelledby="qo-start-title">
   <div class="qo-start-intro">
     <p class="qo-kicker">New here?</p>
@@ -60,13 +60,22 @@ layout: default
       {%- assign qo_url = "/docs/" | append: qo_s.slug | append: "/" -%}
       {%- assign qo_page = site.html_pages | where: "url", qo_url | first -%}
       {%- assign qo_title = qo_page.title | default: qo_s.title -%}
-      {%- assign qo_count = site.html_pages | where: "parent", qo_title | size -%}
+      {%- comment -%} Real articles only: the same count as the side menu. {%- endcomment -%}
+      {%- include qo-nav/section-pages.html slug=qo_s.slug -%}
+      {%- assign qo_count = qo_sec_pages.size -%}
+      {%- assign qo_cid = "qo-card-" | append: qo_s.slug -%}
       <li class="qo-card">
-        <a class="qo-card-link" href="{{ qo_url | relative_url }}">
+        <a class="qo-card-link" href="{{ qo_url | relative_url }}" aria-labelledby="{{ qo_cid }}-title {{ qo_cid }}-meta" aria-describedby="{{ qo_cid }}-desc {{ qo_cid }}-groups">
           <span class="qo-card-icon">{% include qo-icon.html name=qo_s.icon %}</span>
-          <span class="qo-card-title">{{ qo_title }}</span>
-          {%- if qo_page.description -%}<span class="qo-card-desc">{{ qo_page.description }}</span>{%- endif -%}
-          <span class="qo-card-meta">{% if qo_count == 1 %}1 article{% elsif qo_count > 1 %}{{ qo_count }} articles{% else %}Browse{% endif %} {% include qo-icon.html name="arrow" %}</span>
+          <span class="qo-card-title" id="{{ qo_cid }}-title">{{ qo_title }}</span>
+          {%- if qo_page.description -%}<span class="qo-card-desc" id="{{ qo_cid }}-desc">{{ qo_page.description }}</span>{%- endif -%}
+          <span class="qo-card-groups" id="{{ qo_cid }}-groups">
+            {%- for qo_g in qo_sec_conf.groups -%}
+              {%- assign qo_gp = qo_sec_pages | where: "group", qo_g.key -%}
+              {%- if qo_gp.size > 0 -%}<span class="qo-card-group">{{ qo_g.title }}</span>{% unless forloop.last %}<span class="qo-sr-only">, </span>{% endunless %}{%- endif -%}
+            {%- endfor -%}
+          </span>
+          <span class="qo-card-meta" id="{{ qo_cid }}-meta">{% if qo_count == 1 %}1 article{% elsif qo_count > 1 %}{{ qo_count }} articles{% else %}Browse{% endif %} {% include qo-icon.html name="arrow" %}</span>
         </a>
       </li>
     {%- endfor -%}

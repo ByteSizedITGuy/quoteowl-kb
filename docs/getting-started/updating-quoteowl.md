@@ -2,6 +2,7 @@
 title: Updating QuoteOwl and release channels
 parent: Getting started
 nav_order: 13
+group: live
 description: Install QuoteOwl updates, check for a new version on demand, and choose between the stable and beta channels.
 ---
 

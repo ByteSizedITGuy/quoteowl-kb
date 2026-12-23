@@ -2,6 +2,7 @@
 title: When to revise and when to clone
 parent: Tips and tricks
 nav_order: 11
+group: sending
 description: Choose between a new version of the same quote and a separate new quote, and know what each does to the client's link.
 ---
 

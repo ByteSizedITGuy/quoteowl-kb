@@ -2,6 +2,7 @@
 title: Keeping quote lines in step with your catalog
 parent: Tips and tricks
 nav_order: 7
+group: speed
 description: Bring a quote's lines up to date after your catalog changes, without losing the edits you made on purpose.
 ---
 

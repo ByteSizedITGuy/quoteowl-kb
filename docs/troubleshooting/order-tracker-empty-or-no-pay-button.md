@@ -1,7 +1,8 @@
 ---
 title: The order tracker shows nothing, or the Pay button is missing
 parent: Troubleshooting and FAQ
-nav_order: 11
+nav_order: 6
+group: client
 description: Work out why your client's order tracker is empty, unavailable or has no payment button, and fix it from the procurement order.
 ---
 

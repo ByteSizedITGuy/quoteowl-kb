@@ -1,7 +1,8 @@
 ---
 title: Bundles
 parent: Building and sending quotes
-nav_order: 6
+nav_order: 7
+group: lines
 description: Group products you usually sell together into a bundle and add them all to a quote in one click.
 ---
 

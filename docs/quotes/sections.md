@@ -1,7 +1,8 @@
 ---
 title: Sections
 parent: Building and sending quotes
-nav_order: 9
+nav_order: 14
+group: sections
 description: Group a quote's items into sections, choose the right section type, and reorder, edit or delete sections.
 ---
 

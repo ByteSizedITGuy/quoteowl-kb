@@ -2,6 +2,7 @@
 title: Using the review link to check a quote
 parent: Tips and tricks
 nav_order: 9
+group: sending
 description: Read a sent quote, or share it for comment, without marking it viewed or disturbing your follow-ups.
 ---
 

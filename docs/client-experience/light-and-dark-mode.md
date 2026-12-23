@@ -1,7 +1,8 @@
 ---
 title: Light and dark mode
 parent: What your client sees
-nav_order: 16
+nav_order: 18
+group: look
 description: Choose the theme clients first see on your quote pages, and know how the client's own toggle works.
 ---
 

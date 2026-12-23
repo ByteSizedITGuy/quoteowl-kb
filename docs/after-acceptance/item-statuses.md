@@ -1,7 +1,8 @@
 ---
 title: Item statuses
 parent: After a quote is accepted
-nav_order: 23
+nav_order: 11
+group: procurement
 description: Pick the right status for each procurement item and know the exact wording your client reads for it.
 ---
 

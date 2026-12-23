@@ -2,6 +2,7 @@
 title: Connect QuoteOwl to Syncro
 parent: Integrations
 nav_order: 2
+group: syncro
 description: Enter your Syncro subdomain and API token, validate the connection and save it.
 ---
 

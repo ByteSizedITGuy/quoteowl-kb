@@ -1,7 +1,8 @@
 ---
 title: How to contact support
 parent: Troubleshooting and FAQ
-nav_order: 20
+nav_order: 24
+group: help
 description: Know what to try first, what to send, and how to reach QuoteOwl support so your problem is solved quickly.
 ---
 

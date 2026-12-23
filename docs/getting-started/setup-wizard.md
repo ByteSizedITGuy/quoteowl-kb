@@ -2,6 +2,7 @@
 title: The setup wizard
 parent: Getting started
 nav_order: 4
+group: install
 description: Complete the five steps of the QuoteOwl setup wizard and know which ones you can skip.
 ---
 

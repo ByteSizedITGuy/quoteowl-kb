@@ -2,6 +2,7 @@
 title: Optional items, optional sections or choose-one?
 parent: Tips and tricks
 nav_order: 2
+group: structure
 description: Pick the right kind of client choice for what you are offering, so the quote page stays easy to use.
 ---
 

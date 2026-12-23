@@ -1,7 +1,8 @@
 ---
 title: Outgoing webhooks
 parent: Integrations
-nav_order: 20
+nav_order: 11
+group: other
 description: Send a signed message to another system whenever a quote is accepted, and verify it on the receiving side.
 ---
 

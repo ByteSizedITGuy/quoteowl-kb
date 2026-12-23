@@ -1,7 +1,8 @@
 ---
 title: Choose-one sections and section groups
 parent: Building and sending quotes
-nav_order: 10
+nav_order: 16
+group: sections
 description: Offer the client a choice of one item, or one whole package, and mark the option you recommend.
 ---
 

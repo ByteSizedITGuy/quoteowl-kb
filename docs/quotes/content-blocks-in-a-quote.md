@@ -1,7 +1,8 @@
 ---
 title: Content blocks in a quote
 parent: Building and sending quotes
-nav_order: 20
+nav_order: 21
+group: content
 description: Place reusable text such as an executive summary or service terms in a quote, tailor it for this client, and use placeholders that fill themselves in.
 ---
 

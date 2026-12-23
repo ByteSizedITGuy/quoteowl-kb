@@ -2,6 +2,7 @@
 title: Making sure email is delivered
 parent: Getting started
 nav_order: 8
+group: setup
 description: Set up reliable email for your WordPress site and use the Test email button to check that QuoteOwl's messages arrive.
 ---
 

@@ -1,7 +1,8 @@
 ---
 title: Project sections
 parent: Building and sending quotes
-nav_order: 12
+nav_order: 19
+group: sections
 description: Quote a phased project or statement of work, priced as fixed price or time and materials, inside or beside the quote total.
 ---
 

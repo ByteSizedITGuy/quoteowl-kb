@@ -1,7 +1,8 @@
 ---
 title: The client says the link does not work
 parent: Troubleshooting and FAQ
-nav_order: 3
+nav_order: 4
+group: client
 description: Match what your client sees when they open a quote link to its cause, and get them a working link.
 ---
 

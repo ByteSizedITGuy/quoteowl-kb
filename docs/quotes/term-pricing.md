@@ -1,7 +1,8 @@
 ---
 title: Term pricing sections
 parent: Building and sending quotes
-nav_order: 11
+nav_order: 17
+group: sections
 description: Offer a lower price for a longer commitment by giving a section contract terms, each with its own discount.
 ---
 

@@ -1,7 +1,8 @@
 ---
 title: Margin, cost and who can see them
 parent: Building and sending quotes
-nav_order: 25
+nav_order: 10
+group: pricing
 description: Read the margin figures in the quote builder, and understand what a user without cost permission sees and can change.
 ---
 

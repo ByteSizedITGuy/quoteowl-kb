@@ -1,7 +1,8 @@
 ---
 title: Credit lines
 parent: Building and sending quotes
-nav_order: 17
+nav_order: 11
+group: pricing
 description: Take a fixed amount off a quote's one-time or monthly total with a credit the client sees as its own line.
 ---
 

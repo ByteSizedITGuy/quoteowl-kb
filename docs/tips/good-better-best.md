@@ -2,6 +2,7 @@
 title: Structuring a quote for good, better, best
 parent: Tips and tricks
 nav_order: 1
+group: structure
 description: Build a three-option quote that shows clearly on the client page and steers the client to the option you recommend.
 ---
 

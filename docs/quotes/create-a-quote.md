@@ -2,6 +2,7 @@
 title: Create a quote and choose the client
 parent: Building and sending quotes
 nav_order: 2
+group: start
 description: Start a new quote, from scratch or from a template, and pick, import or create the client it is for.
 ---
 

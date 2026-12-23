@@ -1,7 +1,8 @@
 ---
 title: Optional sections
 parent: Building and sending quotes
-nav_order: 14
+nav_order: 18
+group: sections
 description: Let the client add or remove a whole section, or a whole project, with a single switch.
 ---
 

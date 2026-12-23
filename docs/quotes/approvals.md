@@ -2,6 +2,7 @@
 title: Approvals
 parent: Building and sending quotes
 nav_order: 26
+group: send
 description: Understand when a quote needs internal approval, submit it with a reason, and approve or return quotes as an approver.
 ---
 

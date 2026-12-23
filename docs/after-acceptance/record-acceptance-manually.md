@@ -2,6 +2,7 @@
 title: Record an acceptance yourself
 parent: After a quote is accepted
 nav_order: 3
+group: accepted
 description: Mark a quote as accepted when the customer said yes by phone, by email or in person.
 ---
 

@@ -2,6 +2,7 @@
 title: Requirements
 parent: Getting started
 nav_order: 2
+group: before
 description: Check that your WordPress site, hosting, email and Syncro account are ready before you install QuoteOwl.
 ---
 

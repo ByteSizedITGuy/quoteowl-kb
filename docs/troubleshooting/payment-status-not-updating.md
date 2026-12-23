@@ -1,7 +1,8 @@
 ---
 title: Payment status is not updating
 parent: Troubleshooting and FAQ
-nav_order: 10
+nav_order: 14
+group: syncro
 description: Find out why a procurement order still shows Unpaid after the client paid, and link the invoice or set the status yourself.
 ---
 

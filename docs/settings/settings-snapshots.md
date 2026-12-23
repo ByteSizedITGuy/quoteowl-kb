@@ -1,7 +1,8 @@
 ---
 title: Settings snapshots
 parent: Settings and administration
-nav_order: 17
+nav_order: 18
+group: site
 description: Save a copy of your QuoteOwl settings and restore it later.
 ---
 

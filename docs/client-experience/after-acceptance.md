@@ -1,7 +1,8 @@
 ---
 title: Right after acceptance
 parent: What your client sees
-nav_order: 13
+nav_order: 15
+group: accepting
 description: Know what a client sees the moment they accept, what the accepted page keeps as the record, and who is emailed.
 ---
 

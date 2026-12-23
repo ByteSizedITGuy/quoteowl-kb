@@ -1,0 +1,25 @@
+{%- comment -%}
+  One group of article rows on a section page. Called by
+  components/children_nav.html. Parameters: key, title, pages (already
+  sorted), numbered. Uses and advances qo_step.
+{%- endcomment -%}
+<section class="qo-toc-group" aria-labelledby="group-{{ include.key }}">
+  <div class="qo-toc-group-head">
+    <h2 class="qo-toc-group-title" id="group-{{ include.key }}">{{ include.title }}</h2>
+    <span class="qo-toc-group-count">{{ include.pages.size }} {% if include.pages.size == 1 %}article{% else %}articles{% endif %}</span>
+  </div>
+  <ul class="qo-toc-list">
+    {%- for qo_a in include.pages -%}
+    {%- assign qo_step = qo_step | plus: 1 %}
+    <li class="qo-toc-item">
+      <a class="qo-toc-link" href="{{ qo_a.url | relative_url }}">
+        {%- if include.numbered %}<span class="qo-toc-step" aria-hidden="true">{{ qo_step }}</span>{% endif %}
+        <span class="qo-toc-body">
+          <span class="qo-toc-title">{{ qo_a.title }}{% if qo_a.beta == true %} <span class="qo-beta-tag qo-beta-tag--small">Beta</span>{% endif %}</span>
+          {%- if qo_a.description %}<span class="qo-toc-desc">{{ qo_a.description }}</span>{% endif %}
+        </span>
+      </a>
+    </li>
+    {%- endfor %}
+  </ul>
+</section>

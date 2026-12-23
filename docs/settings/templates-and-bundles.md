@@ -1,7 +1,8 @@
 ---
 title: Templates and bundles
 parent: Settings and administration
-nav_order: 16
+nav_order: 14
+group: data
 description: Manage the templates and product bundles your team uses to build quotes faster.
 ---
 

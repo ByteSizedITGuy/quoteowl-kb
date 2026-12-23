@@ -1,7 +1,8 @@
 ---
 title: Glossary
 parent: Troubleshooting and FAQ
-nav_order: 40
+nav_order: 2
+group: common
 description: Plain definitions of the words QuoteOwl uses on its screens and on your client's page.
 ---
 

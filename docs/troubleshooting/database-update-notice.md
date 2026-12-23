@@ -1,7 +1,8 @@
 ---
 title: A database update notice appears
 parent: Troubleshooting and FAQ
-nav_order: 15
+nav_order: 18
+group: site
 description: Understand the "QuoteOwl could not finish a database update" notice and what to do about it.
 ---
 

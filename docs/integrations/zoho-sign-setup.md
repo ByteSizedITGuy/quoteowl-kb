@@ -1,7 +1,8 @@
 ---
 title: Set up Zoho Sign
 parent: Integrations
-nav_order: 10
+nav_order: 7
+group: zoho
 description: Connect QuoteOwl to your Zoho Sign account so clients sign accepted quotes electronically.
 ---
 

@@ -1,7 +1,8 @@
 ---
 title: Templates
 parent: Building and sending quotes
-nav_order: 7
+nav_order: 6
+group: lines
 description: Save a quote's line items and notes as a template, start new quotes from it, and see how each template performs.
 ---
 

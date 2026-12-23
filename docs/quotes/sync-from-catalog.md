@@ -2,6 +2,7 @@
 title: Sync a line from the catalog
 parent: Building and sending quotes
 nav_order: 8
+group: lines
 description: Bring a quote's catalog items up to date with your current catalog, choosing exactly which values to replace.
 ---
 

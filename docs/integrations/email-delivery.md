@@ -1,7 +1,8 @@
 ---
 title: Email delivery
 parent: Integrations
-nav_order: 40
+nav_order: 9
+group: other
 description: Make sure the emails QuoteOwl sends reach your clients, and test your site's email from inside QuoteOwl.
 ---
 

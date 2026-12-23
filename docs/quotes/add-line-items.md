@@ -2,6 +2,7 @@
 title: Add line items
 parent: Building and sending quotes
 nav_order: 4
+group: lines
 description: Add catalog products, several products at once, bundles and custom lines to a quote, and import a product from Syncro without leaving the quote.
 ---
 

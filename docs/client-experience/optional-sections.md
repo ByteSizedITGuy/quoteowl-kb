@@ -1,7 +1,8 @@
 ---
 title: Optional sections
 parent: What your client sees
-nav_order: 5
+nav_order: 7
+group: choices
 description: Understand how a client includes or leaves out a whole section with one switch, and how the totals respond.
 ---
 

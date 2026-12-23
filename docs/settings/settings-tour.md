@@ -2,6 +2,7 @@
 title: A tour of the Settings screen
 parent: Settings and administration
 nav_order: 1
+group: start
 description: Find any QuoteOwl setting, tab by tab and card by card.
 ---
 

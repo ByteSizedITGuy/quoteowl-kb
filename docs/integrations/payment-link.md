@@ -1,7 +1,8 @@
 ---
 title: Payment link for the order tracker
 parent: Integrations
-nav_order: 30
+nav_order: 10
+group: other
 description: Set a default payment link so new order trackers can show your clients a pay button.
 ---
 

@@ -1,7 +1,8 @@
 ---
 title: The client note on the tracker
 parent: After a quote is accepted
-nav_order: 33
+nav_order: 18
+group: tracker
 description: Write, change or clear the note your client reads on their order tracker.
 ---
 

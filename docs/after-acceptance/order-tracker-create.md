@@ -1,7 +1,8 @@
 ---
 title: Create an order tracker and choose what the client sees
 parent: After a quote is accepted
-nav_order: 31
+nav_order: 15
+group: tracker
 description: Switch the order tracker on for a quote, create one for an existing order and pick the items your client can see.
 ---
 

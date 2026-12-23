@@ -1,7 +1,8 @@
 ---
 title: Discounts
 parent: Building and sending quotes
-nav_order: 16
+nav_order: 9
+group: pricing
 description: Discount a single line by a percentage, an amount or a quantity tier, discount a whole section, and protect items that must never be discounted.
 ---
 

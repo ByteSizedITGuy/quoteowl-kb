@@ -1,7 +1,8 @@
 ---
 title: Choose which quotes need a signature
 parent: Integrations
-nav_order: 11
+nav_order: 8
+group: zoho
 description: Require an electronic signature on every quote or only on some, and know what the client goes through to sign.
 ---
 

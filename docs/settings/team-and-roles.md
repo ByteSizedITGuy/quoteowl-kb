@@ -2,6 +2,7 @@
 title: Team, roles and permissions
 parent: Settings and administration
 nav_order: 2
+group: start
 description: Understand what Admins, Managers and Reps can do, set per-user permissions for cost and other people's quotes, and manage your team list.
 ---
 

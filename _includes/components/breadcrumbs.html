@@ -1,0 +1,33 @@
+{%- comment -%}
+  QuoteOwl Help Center: breadcrumbs. Replaces the theme's file of the same name
+  (Just the Docs v0.10.1), which worked them out from the theme's own menu
+  markup. The help center has two levels, so they are read directly:
+    Section / Group / Article
+  The group links to its heading on the section page. Same markup and classes
+  as the theme's breadcrumbs.
+{%- endcomment -%}
+
+{%- if page.url != "/" and page.parent and page.title -%}
+{%- assign qo_bc_section = site.html_pages | where: "title", page.parent | where_exp: "p", "p.parent == nil" | first -%}
+{%- assign qo_bc_group = nil -%}
+{%- if qo_bc_section -%}
+  {%- assign qo_bc_parts = qo_bc_section.url | split: "/" -%}
+  {%- assign qo_bc_slug = qo_bc_parts | last -%}
+  {%- for qo_bc_g in site.data.nav_groups[qo_bc_slug].groups -%}
+    {%- if qo_bc_g.key == page.group -%}{%- assign qo_bc_group = qo_bc_g -%}{%- endif -%}
+  {%- endfor -%}
+{%- endif -%}
+<nav aria-label="Breadcrumb" class="breadcrumb-nav">
+  <ol class="breadcrumb-nav-list">
+    {%- if qo_bc_section %}
+    <li class="breadcrumb-nav-list-item"><a href="{{ qo_bc_section.url | relative_url }}">{{ qo_bc_section.title }}</a></li>
+    {%- else %}
+    <li class="breadcrumb-nav-list-item"><span>{{ page.parent }}</span></li>
+    {%- endif %}
+    {%- if qo_bc_group %}
+    <li class="breadcrumb-nav-list-item"><a href="{{ qo_bc_section.url | relative_url }}#group-{{ qo_bc_group.key }}">{{ qo_bc_group.title }}</a></li>
+    {%- endif %}
+    <li class="breadcrumb-nav-list-item"><span>{{ page.title }}</span></li>
+  </ol>
+</nav>
+{%- endif -%}

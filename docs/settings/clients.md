@@ -1,7 +1,8 @@
 ---
 title: Clients
 parent: Settings and administration
-nav_order: 14
+nav_order: 13
+group: data
 description: Find a client, add a new one, upload their logo, see their quote history and mark a client as a reseller.
 ---
 

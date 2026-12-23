@@ -1,7 +1,8 @@
 ---
 title: Signing with Zoho Sign
 parent: What your client sees
-nav_order: 14
+nav_order: 16
+group: accepting
 description: Know what a client sees when a quote asks for a Zoho Sign signature after acceptance.
 ---
 

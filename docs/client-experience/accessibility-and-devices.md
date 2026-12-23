@@ -1,7 +1,8 @@
 ---
 title: Accessibility and device support
 parent: What your client sees
-nav_order: 18
+nav_order: 20
+group: look
 description: Know how the client quote page works on phones and with keyboards, screen readers, reduced motion and high contrast.
 ---
 

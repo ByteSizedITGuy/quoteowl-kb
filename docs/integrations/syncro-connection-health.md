@@ -2,6 +2,7 @@
 title: Syncro connection health
 parent: Integrations
 nav_order: 6
+group: syncro
 description: Read the Syncro health indicators, understand what a paused connection stops, and reset it.
 ---
 

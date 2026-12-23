@@ -1,7 +1,8 @@
 ---
 title: Preview and send the order tracker
 parent: After a quote is accepted
-nav_order: 35
+nav_order: 17
+group: tracker
 description: Check an order tracker as the client will see it, then email the link or copy it.
 ---
 

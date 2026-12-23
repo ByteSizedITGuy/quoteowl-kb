@@ -2,6 +2,7 @@
 title: The Getting Started checklist
 parent: Getting started
 nav_order: 11
+group: setup
 description: Use the in-product checklist to see what is left to set up, and control the Getting Started banner.
 ---
 

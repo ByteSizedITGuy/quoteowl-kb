@@ -1,7 +1,8 @@
 ---
 title: ROI blocks
 parent: Building and sending quotes
-nav_order: 21
+nav_order: 24
+group: content
 description: Show the client what a risk costs them each year, and how your quote compares, with ROI blocks built from eight scenario types.
 ---
 

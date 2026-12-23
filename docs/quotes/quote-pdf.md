@@ -1,7 +1,8 @@
 ---
 title: The quote PDF
 parent: Building and sending quotes
-nav_order: 37
+nav_order: 35
+group: after
 description: Download a PDF of a finalized quote for your records or to pass on, and know what it contains.
 ---
 

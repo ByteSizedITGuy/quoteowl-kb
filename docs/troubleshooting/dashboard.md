@@ -1,7 +1,8 @@
 ---
 title: "The Dashboard: widgets and health indicators"
 parent: Troubleshooting and FAQ
-nav_order: 30
+nav_order: 20
+group: reports
 description: Read every part of the QuoteOwl Dashboard and know what each health status means and what to do about it.
 ---
 
