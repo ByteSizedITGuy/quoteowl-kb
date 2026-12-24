@@ -153,6 +153,11 @@ From version 1.22.58 the `quote` object has `quote_number`: the number printed o
 {: .warning }
 From the same version `quote.uuid` is no longer sent. In earlier versions, including the stable release, the `quote` object has `uuid` and no `quote_number`. If an automation reads `quote.uuid`, change it to `quote.quote_number`, or to `quote_id` if it only needs a value that identifies the quote on your site. Click **Send Test** after you update to see a message in the new form.
 
+### A message can arrive twice
+{% include beta.html since="1.22.59" %}
+
+If the work after an acceptance stops part-way, QuoteOwl may start it again, and a message that was already sent can be sent a second time. Use `quote_id` to recognise an acceptance you have already handled.
+
 ### Acknowledged items
 {% include beta.html since="1.22.54" %}
 

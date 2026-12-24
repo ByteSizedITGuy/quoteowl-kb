@@ -75,6 +75,23 @@ The quote's activity shows a "Post Acceptance Step Failed" entry. It does not sa
 
 From version 1.22.58 a failed automatic push is emailed to your site's administration email address and shown on the procurement order and in the Syncro Push Log. QuoteOwl tries again by itself when Syncro certainly created nothing and the cause may pass, for example when Syncro could not be reached. Everything else waits for you. See [Push status, failures and Retry]({{ "/docs/after-acceptance/syncro-push-status-and-retry/" | relative_url }}).
 
+### When the follow-up work does not start or stops half-way
+{% include beta.html since="1.22.59" %}
+
+From version 1.22.59 QuoteOwl checks every few minutes for accepted quotes whose follow-up work never started or stopped part-way.
+
+- **Accepted within the last 24 hours:** QuoteOwl starts the work again, once.
+- **Accepted earlier, before you updated, or archived since:** QuoteOwl does not start the work, because you may already have handled the quote by hand.
+
+You get an email at your site's administration email address, titled "Accepted quotes need your attention", when QuoteOwl did not start the work, when part of it failed the second time, or when it had stopped part-way. The email names each quote and what to check.
+
+{: .important }
+Read the Syncro line in the email before you bill anything by hand. If it says QuoteOwl will still send an invoice, do not bill that part yourself. If you prefer to bill it by hand, dismiss it in the **Syncro Push Log** first, so the client is not billed twice.
+
+After you update you may get this email about older quotes. If you already handled a quote, there is nothing to do.
+
+In earlier versions, including the stable release, nothing tells you. If an accepted quote has no procurement order after a few minutes, use the checks above.
+
 ## Related
 
 - [The acceptance email]({{ "/docs/after-acceptance/acceptance-notifications/" | relative_url }})

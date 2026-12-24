@@ -53,6 +53,11 @@ Not from version 1.22.58. Everyone who can approve quotes, except the person who
 
 In earlier versions, including the stable release, nobody is notified. Tell one of your approvers that the quote is waiting.
 
+### The request cannot be saved
+{% include beta.html since="1.22.59" text="Fixed in the beta release channel." %}
+
+In versions before 1.22.59, including the stable release, a quote that breaks all three rules at once (margin floor, value threshold and maximum discount) cannot be submitted. The message is "The approval request could not be saved, so the quote was not submitted. Try again.", and trying again does not help. Change the quote so that it breaks only two of the rules, or ask an Admin to raise one of the limits while you submit it.
+
 ### What the approver does
 
 Admins and Managers can approve. They open **Approvals** in the QuoteOwl menu, where each waiting quote shows the rule it broke, the client, the amount and the reason you gave.

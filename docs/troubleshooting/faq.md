@@ -260,6 +260,12 @@ Yes, on the beta channel. The Procurement list has **Open**, **Complete** and **
 
 From version 1.22.58 a second push of the same quote is refused, and the message names the invoice that is already there. Only an Admin can push anyway, by typing a phrase. If one part of a quote is missing in Syncro, **Retry** on that part bills it without billing the other part again. See [Push an accepted quote to Syncro]({{ "/docs/after-acceptance/push-to-syncro/" | relative_url }}).
 
+### A quote was accepted but there is no procurement order. What happened?
+
+{% include beta.html since="1.22.59" %}
+
+The follow-up work did not start or did not finish. From version 1.22.59 QuoteOwl notices this, starts the work again for a quote accepted in the last 24 hours, and emails your site's administration address when something needs you. See [What happens when a client accepts]({{ "/docs/after-acceptance/what-happens-on-acceptance/" | relative_url }}).
+
 ### Is my approver told that a quote is waiting?
 
 {% include beta.html since="1.22.58" %}
