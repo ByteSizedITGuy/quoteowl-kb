@@ -35,7 +35,7 @@ The client can switch the page between light and dark with the **Dark mode** but
 On a phone the items table becomes a stack of cards.
 
 ### The Payment card
-{% include beta.html since="1.22.52" %}
+{% include beta.html since="1.22.53" %}
 
 The pay button sits in a **Payment** card between **Order Progress** and **Items**, with a line that says whether payment is due, partly paid or paid. On the stable release there is no card: the button is at the bottom of the page, below **Notes**.
 

@@ -116,7 +116,7 @@ The payment step is ticked for you when the order is paid, as long as the step h
 
 ### The Payment card and Waiting steps
 
-{% include beta.html since="1.22.52" %}
+{% include beta.html since="1.22.53" %}
 
 On the beta channel the client's tracker shows a **Payment** card between the progress and the items. It reads "Payment due", "Partially paid — balance due" or "Paid", and holds the pay button, or the **View Invoice** link on a paid order. On the stable channel the button or link is shown on its own, without a card.
 

@@ -300,7 +300,7 @@ These features are not on the stable channel yet.
 
 ### Payment card and Waiting steps
 
-{% include beta.html since="1.22.52" %}
+{% include beta.html since="1.22.53" %}
 
 **Payment card**
 : The card on the order tracker that tells the client "Payment due", "Partially paid — balance due" or "Paid", with the pay button.

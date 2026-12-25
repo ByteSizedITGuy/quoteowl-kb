@@ -64,7 +64,7 @@ If you had set a side's payment status by hand and an invoice is then pushed for
 ## What the client sees
 
 ### The Payment card
-{% include beta.html since="1.22.52" %}
+{% include beta.html since="1.22.53" %}
 
 When the button shows, the tracker has a **Payment** card between **Order Progress** and **Items**:
 
