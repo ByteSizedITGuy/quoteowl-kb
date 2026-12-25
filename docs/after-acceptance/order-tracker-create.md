@@ -72,7 +72,7 @@ While no item is visible the order page warns "No items on this order are visibl
 For a live or hidden tracker the section also holds the client note, the tracker steps and the payment link.
 
 ### Archived orders
-{% include beta.html since="1.22.53" %}
+{% include beta.html since="1.22.54" %}
 
 On an archived order the section reads "This order is archived. Its client tracker link stays hidden until the order is restored from the Archived tab of the order list." A tracker created for an archived order starts hidden.
 

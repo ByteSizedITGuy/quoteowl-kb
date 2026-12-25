@@ -52,7 +52,7 @@ Under the box, **See the sync errors in the Syncro Push Log** opens the log. See
 
 ### Archived orders
 
-{% include beta.html since="1.22.53" %}
+{% include beta.html since="1.22.54" %}
 
 On the beta channel you can archive procurement orders. Items on an archived order are not counted in the first two lines.
 

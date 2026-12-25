@@ -250,7 +250,7 @@ Yes, on the beta channel. Tick **Client must acknowledge this item** on a line a
 
 ### Can I archive procurement orders?
 
-{% include beta.html since="1.22.53" %}
+{% include beta.html since="1.22.54" %}
 
 Yes, on the beta channel. The Procurement list has **Open**, **Complete** and **Archived** tabs. Archiving an order also hides its client tracker link until you restore the order.
 

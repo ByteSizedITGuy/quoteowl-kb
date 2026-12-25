@@ -32,7 +32,7 @@ Until you make items visible, the **Items** card reads: "Your order is being pro
 The page never shows prices, costs, vendor names or your internal notes.
 
 ### The Payment card and waiting steps
-{% include beta.html since="1.22.53" %}
+{% include beta.html since="1.22.54" %}
 
 When the tracker asks for payment, a **Payment** card sits between **Order Progress** and **Items**. It says "Payment due", "Partially paid — balance due" or "Paid", and carries a pay button in your brand colour. On a paid order the button reads **View Invoice**. On the stable release the pay button sits below the cards instead.
 

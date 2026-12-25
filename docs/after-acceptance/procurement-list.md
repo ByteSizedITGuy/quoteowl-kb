@@ -63,7 +63,7 @@ The list shows 25 orders per page, newest first.
 You set an order's status yourself, on the order page. QuoteOwl never changes it. Item statuses do not roll up into the order status, and the order status does not change its items.
 
 ## Open, Complete and Archived tabs
-{% include beta.html since="1.22.53" %}
+{% include beta.html since="1.22.54" %}
 
 | Tab | Holds |
 |---|---|
@@ -74,7 +74,7 @@ You set an order's status yourself, on the order page. QuoteOwl never changes it
 On the stable release the list has no tabs. A status filter that starts on **Open Orders** does the same job, and the order number is the link to the order.
 
 ## What each row shows
-{% include beta.html since="1.22.53" %}
+{% include beta.html since="1.22.54" %}
 
 | Column | Shows |
 |---|---|
@@ -92,7 +92,7 @@ On the stable release the list has no tabs. A status filter that starts on **Ope
 A grey circle means a failed push was dismissed and QuoteOwl has no record of that part in Syncro. The amber dot also shows while a push is running. See [Push status, failures and Retry]({{ "/docs/after-acceptance/syncro-push-status-and-retry/" | relative_url }}).
 
 ## Actions on a row
-{% include beta.html since="1.22.53" %}
+{% include beta.html since="1.22.54" %}
 
 Each row ends with icon buttons. Hover over one to read its label.
 
@@ -105,7 +105,7 @@ Each row ends with icon buttons. Hover over one to read its label.
 - **Archive order** or **Restore order**.
 
 ## Archive and restore orders
-{% include beta.html since="1.22.53" %}
+{% include beta.html since="1.22.54" %}
 
 Archive an order to clear it out of your working lists without deleting anything.
 
@@ -125,7 +125,7 @@ To bring an order back, open the **Archived** tab, click **Restore order** and c
 You archive and restore from the list. The order page has no archive button.
 
 ## Act on several orders at once
-{% include beta.html since="1.22.53" %}
+{% include beta.html since="1.22.54" %}
 
 1. Tick the box on each row, or tick the box in the header to select the page.
 2. Click **Archive Selected** or **Hide Client Links**. On the **Archived** tab the button is **Restore Selected**.
