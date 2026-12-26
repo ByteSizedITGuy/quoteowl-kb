@@ -41,7 +41,7 @@ When you create a quote, the **New Quote** screen offers "Start from scratch or 
 - **Review the quote after starting from a template.** A template gives you lines. Check the sections, the client-specific quantities and the content blocks before sending.
 
 ### Standard attachments on a template
-{% include beta.html since="1.22.54" %}
+{% include beta.html since="1.22.55" %}
 
 You can attach files to a template, for example your standard service agreement. A quote started from the template gets those files, each with the client-visible setting it has on the template. Check the list before you send.
 

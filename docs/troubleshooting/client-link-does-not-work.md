@@ -54,7 +54,7 @@ If the newer version's **Expires** date has passed, the old link still leads to 
 
 ### When someone used Expire on the newer version
 
-{% include beta.html since="1.22.54" %}
+{% include beta.html since="1.22.55" %}
 
 On the beta channel, once a later version has been sent, earlier versions stay closed. If someone has since used **Expire** on the later version, the earlier link shows "This proposal has been replaced by a later version and is no longer available." with no prices. Revise the latest version and send the new one. On the stable channel, an earlier version opens again at its own prices when the later one's status is set to **Expired**. If the earlier version must stay closed there, archive it.
 

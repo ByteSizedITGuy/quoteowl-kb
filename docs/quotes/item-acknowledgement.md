@@ -5,12 +5,12 @@ nav_order: 20
 group: sections
 description: Require the client to tick a statement for a specific item before they can accept the quote.
 beta: true
-beta_since: "1.22.54"
+beta_since: "1.22.55"
 ---
 
 # Item acknowledgement
 
-{% include beta.html since="1.22.54" %}
+{% include beta.html since="1.22.55" %}
 
 Some items come with a condition the client must knowingly agree to: a non-refundable licence, a minimum contract term, hardware with a restocking fee, a service that excludes something. Item acknowledgement puts a statement on that item, and the client must tick it before they can accept the quote.
 

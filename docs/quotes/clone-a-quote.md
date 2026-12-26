@@ -46,7 +46,7 @@ The copy belongs to you, whoever created the original.
 
 ### Attachments on a clone
 
-{% include beta.html since="1.22.54" %}
+{% include beta.html since="1.22.55" %}
 
 Attachments are copied, but every file becomes **internal only** on the copy. A clone may be going to a different client, so nothing is shown to a client until you tick **Client can download** again. See [Attachments]({{ "/docs/quotes/attachments/" | relative_url }}).
 

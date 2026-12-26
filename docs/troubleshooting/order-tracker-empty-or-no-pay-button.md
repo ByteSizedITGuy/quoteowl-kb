@@ -72,7 +72,7 @@ If the section says the tracker "was superseded by a newer revision of the quote
 
 ### Hidden trackers on the beta channel
 
-{% include beta.html since="1.22.54" %}
+{% include beta.html since="1.22.55" %}
 
 On the beta channel you can also archive a procurement order, which hides its tracker link. While the order is archived, nothing can show the link: restore the order from the **Archived** tab first.
 
@@ -116,7 +116,7 @@ The payment step is ticked for you when the order is paid, as long as the step h
 
 ### The Payment card and Waiting steps
 
-{% include beta.html since="1.22.54" %}
+{% include beta.html since="1.22.55" %}
 
 On the beta channel the client's tracker shows a **Payment** card between the progress and the items. It reads "Payment due", "Partially paid — balance due" or "Paid", and holds the pay button, or the **View Invoice** link on a paid order. On the stable channel the button or link is shown on its own, without a card.
 
@@ -124,13 +124,13 @@ A step that is still open although a later step is done is shown as **Waiting**,
 
 ### Only https payment links
 
-{% include beta.html since="1.22.54" %}
+{% include beta.html since="1.22.55" %}
 
 On the beta channel a payment link that does not start with `https://` shows no button.
 
 ### Client activity
 
-{% include beta.html since="1.22.54" %}
+{% include beta.html since="1.22.55" %}
 
 The **Client activity** panel on the order shows whether the client has opened the tracker and whether they clicked the pay button. A click is not a payment. Your own previews are not counted. Use it to tell "the client never opened it" apart from "the client opened it and saw nothing".
 

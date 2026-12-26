@@ -31,7 +31,7 @@ You can see trouble coming. The totals bar shows **Below N% floor** when the mar
 
 1. Finish the quote and save it.
 2. Click **Finalize & Generate Link**.
-3. If the quote needs approval, a dialog opens: **This quote needs internal approval**. It lists the reasons, for example that the margin is below your margin floor, with the figures from your own settings. Users who cannot see cost get the reason without the margin figures.
+3. If the quote needs approval, a dialog opens: **This quote needs internal approval**. It lists the reasons, for example that the margin is below your margin floor, with the figures from your own settings. Users who cannot see cost are told only that the quote needs a pricing review.
 4. In **Reason for your approvers**, explain why the quote should go out as it is, for example "Competitive displacement — matching an incumbent's price for year one." A reason is required.
 5. Click **Submit for Approval**.
 

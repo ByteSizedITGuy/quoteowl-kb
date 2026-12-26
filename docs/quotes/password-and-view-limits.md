@@ -63,6 +63,12 @@ Opens are still counted, so the eye badge on an accepted quote can show more vie
 
 In earlier versions, including the stable release, the limit keeps counting after acceptance. A client who uses it up can no longer open the quote they accepted. Allow for that when you choose a number.
 
+## If a client is asked to reload the page
+
+On a quote with a password or a view limit, the client may see a message asking them to reload the page when they confirm, accept or sign. This happens when the page has been open for more than seven days, when you changed the password meanwhile, or when it was open while you updated QuoteOwl. They reload the page, enter the password if there is one, and carry on.
+
+If the quote has a view limit, the reload counts as one view.
+
 ## The default view limit
 
 An administrator can set a **Default View Limit** for new quotes under **Settings**. A quote starts with that limit and you can change it on the draft. See [Settings and administration]({{ "/docs/settings/" | relative_url }}).

@@ -5,11 +5,11 @@ nav_order: 21
 group: tracker
 description: Check whether a client opened their order tracker, clicked the pay button, and when tracker emails were sent.
 beta: true
-beta_since: "1.22.54"
+beta_since: "1.22.55"
 ---
 
 # See what your client did on the tracker
-{% include beta.html since="1.22.54" %}
+{% include beta.html since="1.22.55" %}
 
 QuoteOwl records when a client opens their order tracker, when they click the pay button, and each tracker email you send. Use it to answer "did they see the update?" before you pick up the phone.
 

@@ -96,7 +96,7 @@ These panels stay usable after the quote is finalized, because they do not chang
 
 ### Attachments panel
 
-{% include beta.html since="1.22.54" %}
+{% include beta.html since="1.22.55" %}
 
 An **Attachments** panel sits above **Follow-up Reminders**. See [Attachments]({{ "/docs/quotes/attachments/" | relative_url }}).
 

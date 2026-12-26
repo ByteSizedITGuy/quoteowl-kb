@@ -38,7 +38,7 @@ The PDF is not attached to the quote email. If you want the client to have it, d
 
 ### Beta additions
 
-{% include beta.html since="1.22.54" %}
+{% include beta.html since="1.22.55" %}
 
 - The names of the files the client can download are listed. The files themselves are not included.
 - An item that requires the client's acknowledgement is marked, with its statement. On an accepted quote, the PDF shows what was acknowledged.

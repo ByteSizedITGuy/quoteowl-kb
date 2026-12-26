@@ -96,7 +96,7 @@ A QuoteOwl Admin can change the limits under **Settings → Quotes → Pricing G
 
 ### Messages about acknowledgements and attachments
 
-{% include beta.html since="1.22.54" %}
+{% include beta.html since="1.22.55" %}
 
 Two more messages exist on the beta channel:
 

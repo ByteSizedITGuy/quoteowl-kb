@@ -52,7 +52,7 @@ The status **Sent** means the quote is finalized and has a client link. It does 
 
 ### Checks added in the beta
 
-{% include beta.html since="1.22.54" %}
+{% include beta.html since="1.22.55" %}
 
 | Message is about | What to do |
 |---|---|

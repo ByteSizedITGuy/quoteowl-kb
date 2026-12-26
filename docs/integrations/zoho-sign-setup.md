@@ -104,6 +104,12 @@ Four switches email the signed PDF to the signer, the quote's owner, your notifi
 
 Untick **Enable ZohoSign e-signatures on accepted proposals** and save. No new signature requests are created, including for quotes that were finalized with a signature required. The card then reads "ZohoSign is configured but disabled."
 
+## If WordPress says the ZohoSign connection has stopped working
+
+A notice in WordPress tells people who manage QuoteOwl's settings when Zoho no longer accepts the connection. Generate a new grant code and connect again as in the steps above. The notice can stay for up to about an hour after you reconnect.
+
+QuoteOwl marks a document as signed only after Zoho has confirmed it, so signatures made while the connection was down appear once it works again.
+
 ## If WordPress says the credentials cannot be read
 
 The notice "QuoteOwl can no longer read your stored credentials — please re-enter them" lists the Zoho Sign items affected. This usually follows a change to your WordPress security keys. Generate a new grant code, enter the Client ID, Client Secret and grant code again, and save. Re-enter the webhook secret too if it is listed.

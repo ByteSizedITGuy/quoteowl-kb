@@ -77,7 +77,7 @@ Click **Item options (optional, qty range, bundle)** on the line to open:
 
 ### Client acknowledgement
 
-{% include beta.html since="1.22.54" %}
+{% include beta.html since="1.22.55" %}
 
 Item options also holds **Client must acknowledge this item**. See [Item acknowledgement]({{ "/docs/quotes/item-acknowledgement/" | relative_url }}).
 

@@ -42,7 +42,7 @@ The email contains no prices, line items, costs or margins, so it is safe to sen
 When a team member recorded the acceptance, the email says who recorded it, how the customer accepted and on what date.
 
 ### Acknowledged items
-{% include beta.html since="1.22.54" %}
+{% include beta.html since="1.22.55" %}
 
 When the quote has items the client had to acknowledge, the email lists each item's name and the statement the client ticked.
 

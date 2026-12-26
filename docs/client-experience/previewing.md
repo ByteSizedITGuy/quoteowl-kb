@@ -61,11 +61,11 @@ The dialog also shows how often the review link has been opened, for example "Op
 Do not send the review link to your client. They could read the quote without you knowing, and they could not accept it. The client link is the one marked **Tracked**.
 
 ### Expired and replaced quotes
-{% include beta.html since="1.22.54" %}
+{% include beta.html since="1.22.55" %}
 
-From version 1.22.54 the review link also withholds a quote you marked **Expired** and a version that has been replaced by a later sent version. It shows the same notice the client link shows, with no prices.
+From version 1.22.55 the review link also withholds a quote you marked **Expired** and a version that has been replaced by a later sent version. It shows the same notice the client link shows, with no prices.
 
-Attached documents, also new in 1.22.54, can be downloaded from the review link. In **Preview** they are listed without download links.
+Attached documents, also new in 1.22.55, can be downloaded from the review link. In **Preview** they are listed without download links.
 
 ### Withdrawing a review link
 

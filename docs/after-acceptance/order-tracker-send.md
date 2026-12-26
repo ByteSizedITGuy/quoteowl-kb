@@ -69,7 +69,7 @@ The **Send Order Tracker Email** dialog has a **Magic Link** box with a **Copy**
 Anyone who has the link can open the tracker. Send it only to the people who should see the order.
 
 ## From the procurement list
-{% include beta.html since="1.22.54" %}
+{% include beta.html since="1.22.55" %}
 
 Each row of the procurement list has buttons for a live tracker: preview the client tracker, copy the client tracker link and send the tracker email. See [The procurement list]({{ "/docs/after-acceptance/procurement-list/" | relative_url }}).
 

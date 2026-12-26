@@ -51,7 +51,7 @@ Lines keep the prices that were saved in the template. If your catalog prices ha
 
 ### Standard attachments
 
-{% include beta.html since="1.22.54" %}
+{% include beta.html since="1.22.55" %}
 
 A template can hold standard files that are copied onto every new quote made from it. Open the template for editing, save it, and use its **Attachments** panel. See [Attachments]({{ "/docs/quotes/attachments/" | relative_url }}).
 

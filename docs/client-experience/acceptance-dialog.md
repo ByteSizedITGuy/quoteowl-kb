@@ -80,7 +80,7 @@ How the client reads your terms depends on your setting under **Settings** → *
 - **Terms shown on the page:** a **Terms & Conditions** fold-out sits near the foot of the quote, and the words in the agreement sentence open it.
 
 ## Per-item acknowledgements
-{% include beta.html since="1.22.54" %}
+{% include beta.html since="1.22.55" %}
 
 You can flag a line item as needing the client's acknowledgement, with a statement of your own, for example "I understand this hardware cannot be returned once ordered."
 

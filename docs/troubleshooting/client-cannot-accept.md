@@ -91,13 +91,13 @@ On the beta channel an Accept button that is not ready is a grey button with a p
 
 ### Items that need an acknowledgement
 
-{% include beta.html since="1.22.54" %}
+{% include beta.html since="1.22.55" %}
 
 If you ticked **Client must acknowledge this item** on a line, the acceptance form lists each such item the client has selected under "Please confirm each of these", with a counter. **I Accept** stays off until every one is ticked. If one is missed, the client sees "Please tick each item listed before accepting."
 
 ### Clearer messages for missing fields
 
-{% include beta.html since="1.22.54" %}
+{% include beta.html since="1.22.55" %}
 
 When a required field is missing, the beta channel shows the real reason, for example "The PO Number field is required". The stable channel shows the general "check your internet connection" message in that case. If a client on the stable channel sees that message repeatedly, ask them to check that every field marked with a star is filled in.
 

@@ -91,7 +91,7 @@ For an empty section, the dialog only asks you to confirm with **Delete section*
 
 ### Item acknowledgement
 
-{% include beta.html since="1.22.54" %}
+{% include beta.html since="1.22.55" %}
 
 An item can require the client's acknowledgement in a standard section, a single-select section or a section group option, but not in a term pricing section, a project or a phase. See [Item acknowledgement]({{ "/docs/quotes/item-acknowledgement/" | relative_url }}).
 

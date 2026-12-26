@@ -48,7 +48,7 @@ What happens to the earlier version:
 
 #### When a later version has been sent and then expired
 
-{% include beta.html since="1.22.54" %}
+{% include beta.html since="1.22.55" %}
 
 On the beta channel, once a later version has been sent, earlier versions stay closed for good. If you later mark the newer version **Expired**, the earlier link does not reopen at its old prices. It shows the client a notice with no prices that the proposal "has been replaced by a later version and is no longer available". On the stable channel, expiring the newer version reopens the earlier one; archive the earlier version if it must stay closed. To make an offer again, revise the quote and send the new version.
 
@@ -88,7 +88,7 @@ These do not change what the client was sent, so they stay open on a sent quote:
 
 #### Attachments on a sent quote
 
-{% include beta.html since="1.22.54" %}
+{% include beta.html since="1.22.55" %}
 
 Attachments are part of what the client was sent. On a sent quote the **Attachments** panel shows "This quote has been sent, so its attachments cannot be changed. Revise the quote to change them." You can still download the files.
 
@@ -106,7 +106,7 @@ You can open this quote but your role does not let you change a colleague's quot
 
 #### Attachments on a clone
 
-{% include beta.html since="1.22.54" %}
+{% include beta.html since="1.22.55" %}
 
 On the beta channel, a clone keeps the attached files but makes every one of them internal. Tick **Client can download** again on the files the new client should get.
 

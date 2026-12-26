@@ -25,7 +25,7 @@ Think before archiving an **accepted** quote. The client loses access to the pag
 
 ### An archived quote that was marked Expired
 
-{% include beta.html since="1.22.54" %}
+{% include beta.html since="1.22.55" %}
 
 An archived quote whose status is **Expired** also shows the "not found" page. Without this change, the client sees the expiry notice for such a quote.
 
@@ -62,7 +62,7 @@ For what restoring does to the client's order tracker link, see [After a quote i
 
 ## Archiving and follow-ups
 
-{% include beta.html since="1.22.54" %}
+{% include beta.html since="1.22.55" %}
 
 - No follow-up reminders are sent for an archived quote.
 - **Send Email to Client** is refused for an archived quote, with a message telling you to restore it first.

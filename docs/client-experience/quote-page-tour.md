@@ -93,9 +93,9 @@ A card can also carry these markers:
 The client can click an ordinary item card to open a small window with the item's **Quantity**, **Unit Price**, **Discount** and **Line Total**. It closes with the X, a click outside it or the Escape key.
 
 ### Parts in the beta release channel
-{% include beta.html since="1.22.54" %}
+{% include beta.html since="1.22.55" %}
 
-Two parts of the page described in this section's other articles arrive with version 1.22.54:
+Two parts of the page described in this section's other articles arrive with version 1.22.55:
 
 - the **Documents** section, for files you attach to a quote;
 - an **Acknowledgement required** marker on an item whose statement the client must tick when they accept. See [The acceptance dialog]({{ "/docs/client-experience/acceptance-dialog/" | relative_url }}).

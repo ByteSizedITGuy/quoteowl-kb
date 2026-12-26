@@ -38,9 +38,9 @@ What follows from a revision:
 Until you finalize and send the new version, the client's link still shows the old one. Do not tell the client "check the link again" before you have sent it.
 
 ### Earlier versions stay closed
-{% include beta.html since="1.22.54" %}
+{% include beta.html since="1.22.55" %}
 
-From version 1.22.54, once a later version has been sent, earlier versions stay closed even if you then mark the later version **Expired**. The earlier link shows a notice that the proposal was replaced, with no prices. On the stable release, the earlier link opens again when the later version is marked **Expired**. If the earlier version must stay closed there, archive it.
+From version 1.22.55, once a later version has been sent, earlier versions stay closed even if you then mark the later version **Expired**. The earlier link shows a notice that the proposal was replaced, with no prices. On the stable release, the earlier link opens again when the later version is marked **Expired**. If the earlier version must stay closed there, archive it.
 
 ## Clone: a new quote that starts from this one
 
@@ -55,9 +55,9 @@ What follows from a clone:
 Do not use a clone to send a changed offer to the same client for the same deal. Both links would stay open, and the client could accept either one.
 
 ### Attached files on a revision and on a clone
-{% include beta.html since="1.22.54" %}
+{% include beta.html since="1.22.55" %}
 
-Quote attachments arrive with version 1.22.54.
+Quote attachments arrive with version 1.22.55.
 
 - **A revision keeps each file and its client-visible setting.**
 - **On a clone, attached files become internal.** A clone may be going to a different client, so every file is set to internal. Tick the ones the new client should be able to download.

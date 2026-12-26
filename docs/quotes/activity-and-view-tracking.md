@@ -33,7 +33,7 @@ Open the quote and scroll to **Activity** at the bottom. It appears once the quo
 
 ### Attachment downloads
 
-{% include beta.html since="1.22.54" %}
+{% include beta.html since="1.22.55" %}
 
 When the client downloads a file attached to the quote, the list shows **Client downloaded (file name)**. Downloads through the review link and by your own team are listed separately and marked as such.
 

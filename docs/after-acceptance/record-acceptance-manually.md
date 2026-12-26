@@ -33,7 +33,7 @@ A recorded acceptance cannot be undone or edited.
 9. Read the summary, then click **Mark as accepted**.
 
 ### Items the customer must acknowledge
-{% include beta.html since="1.22.54" %}
+{% include beta.html since="1.22.55" %}
 
 When the quote has items that need the client's acknowledgement, the dialog lists them. Tick each one the customer confirmed to you. The record says they were confirmed by the customer and recorded by your team.
 

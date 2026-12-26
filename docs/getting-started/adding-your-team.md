@@ -41,7 +41,7 @@ A new Rep or Manager starts with all three permissions switched off. In the team
 - **View All Quotes**: see quotes created by other people, not only their own.
 - **Edit All Quotes**: change quotes created by other people. This needs **View All Quotes** first.
 
-Each tick is saved straight away. An Admin always has all three.
+Each tick is saved straight away. An Admin always has all three. A Manager can switch on only the permissions they have themselves.
 
 {: .tip }
 A typical setup: Reps with nothing ticked, Managers with **View Cost** and **View All Quotes**, and one or two Admins.

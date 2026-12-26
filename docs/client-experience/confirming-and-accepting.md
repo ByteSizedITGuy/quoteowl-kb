@@ -59,9 +59,9 @@ If the client changes any choice after confirming, including the term, the confi
 - A message that a newer version of the proposal has been sent. The page reloads after a few seconds and opens the newer version.
 
 ### A choice changed while saving
-{% include beta.html since="1.22.54" %}
+{% include beta.html since="1.22.55" %}
 
-From version 1.22.54 the page can also say "Your selection changed while it was being saved. Please confirm it again." The client changed a choice in the instant the save was in progress. They click the button again.
+From version 1.22.55 the page can also say "Your selection changed while it was being saved. Please confirm it again." The client changed a choice in the instant the save was in progress. They click the button again.
 
 ## The agreement checkbox
 
@@ -83,7 +83,7 @@ The Accept buttons work only when both of these are true:
 2. the agreement box is ticked.
 
 ### The reason shown beside the button
-{% include beta.html since="1.22.54" %}
+{% include beta.html since="1.22.55" %}
 
 When a client cannot accept yet, the page tells them why:
 
@@ -94,7 +94,7 @@ When a client cannot accept yet, the page tells them why:
 
 From version 1.22.56 the reason is shown beside the button all the time, with no click needed, and a button that is not ready is a neutral grey with a padlock. Once both conditions are met the reason disappears and the button takes your brand colour. After the client has scrolled through the whole quote, the ready button also pulses gently to draw the eye.
 
-In versions 1.22.54 and 1.22.55 the reason appears when the client clicks a button that is not ready.
+In beta versions 1.22.54 and 1.22.55 the reason appears when the client clicks a button that is not ready.
 
 On the stable release a button that is not ready is greyed out and cannot be clicked. If a client on such a site says the Accept button does nothing, ask them to click **Confirm Configuration** and tick the agreement box.
 

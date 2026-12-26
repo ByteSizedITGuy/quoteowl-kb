@@ -58,7 +58,7 @@ In each case below the client sees a short page instead of the quote. None of th
 |---|---|
 | The quote's expiry date has passed, or you marked it **Expired** | **Proposal Unavailable**. "This proposal has expired. Please contact your account manager at (your company) to request a revised quote." Your contact email is shown as a link. |
 | You sent a newer version | The link opens the newer version automatically. |
-| A newer version was sent and you then marked it **Expired** (from version 1.22.54, see below) | **Proposal Unavailable**. "This proposal has been replaced by a later version and is no longer available. Please contact your account manager at (your company) for a current quote." |
+| A newer version was sent and you then marked it **Expired** (from version 1.22.55, see below) | **Proposal Unavailable**. "This proposal has been replaced by a later version and is no longer available. Please contact your account manager at (your company) for a current quote." |
 | You archived the quote | **Proposal Unavailable**. "This proposal is no longer available. Please contact (your company) for assistance." |
 | The quote reached its view limit | **Proposal Unavailable**. "This proposal is no longer available for viewing. Please contact (your company) if you need access." |
 | The link was mistyped or cut short | The same page as an archived quote. |
@@ -76,9 +76,9 @@ To offer the same work again, revise the quote and send the new version.
 When you revise a quote and send the new version, the old link takes the client straight to the new version. They do not need the new link.
 
 ### An earlier version stays closed
-{% include beta.html since="1.22.54" %}
+{% include beta.html since="1.22.55" %}
 
-From version 1.22.54 an earlier version stays closed for good once a later version has been sent. If you then mark the later version **Expired**, the earlier link shows the "replaced by a later version" notice with no prices, and it cannot be accepted. On the stable release, the earlier link opens again when the later version is marked **Expired**. If the earlier version must stay closed there, archive it.
+From version 1.22.55 an earlier version stays closed for good once a later version has been sent. If you then mark the later version **Expired**, the earlier link shows the "replaced by a later version" notice with no prices, and it cannot be accepted. On the stable release, the earlier link opens again when the later version is marked **Expired**. If the earlier version must stay closed there, archive it.
 
 ### Archived quotes
 

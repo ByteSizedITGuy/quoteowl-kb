@@ -50,12 +50,12 @@ The accepted page is a record. Nothing the client does on it changes what was ac
 The accepted page shows what the client accepted, not everything you offered. This is also what is billed.
 
 ### Acknowledged items
-{% include beta.html since="1.22.54" %}
+{% include beta.html since="1.22.55" %}
 
 An item the client acknowledged at acceptance carries an **Acknowledged** badge and the statement they ticked, in the words they saw.
 
 ### Attached documents
-{% include beta.html since="1.22.54" %}
+{% include beta.html since="1.22.55" %}
 
 When the quote has files the client may download, the **Documents** section is also inside **View Proposal Details**, so the client can come back for the files. See [How clients download attachments]({{ "/docs/client-experience/attachments/" | relative_url }}).
 

@@ -53,7 +53,7 @@ Anyone who can edit an accepted quote can push it to Syncro by hand. From versio
 
 ## The three per-user permissions
 
-These are the tick boxes in the team table. They apply to Reps and Managers. An Admin always has all three, and they cannot be switched off.
+These are the tick boxes in the team table. They apply to Reps and Managers. An Admin always has all three, and they cannot be switched off. A Manager can switch on only the permissions they have themselves.
 
 ### View Cost
 

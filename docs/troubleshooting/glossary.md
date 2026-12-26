@@ -300,7 +300,7 @@ These features are not on the stable channel yet.
 
 ### Payment card and Waiting steps
 
-{% include beta.html since="1.22.54" %}
+{% include beta.html since="1.22.55" %}
 
 **Payment card**
 : The card on the order tracker that tells the client "Payment due", "Partially paid — balance due" or "Paid", with the pay button.
@@ -310,7 +310,7 @@ These features are not on the stable channel yet.
 
 ### Archived orders and client activity
 
-{% include beta.html since="1.22.54" %}
+{% include beta.html since="1.22.55" %}
 
 **Archived** (procurement order)
 : An order moved to the **Archived** tab of the Procurement list. Archiving an order also hides its client tracker link.
@@ -320,7 +320,7 @@ These features are not on the stable channel yet.
 
 ### Attachments and acknowledgements
 
-{% include beta.html since="1.22.54" %}
+{% include beta.html since="1.22.55" %}
 
 **Attachment**
 : A file attached to a quote or template. A file is **Internal only** unless you allow **Client can download**. Client-visible files appear in a **Documents** section on the client's page.

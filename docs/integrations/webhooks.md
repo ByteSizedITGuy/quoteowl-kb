@@ -159,7 +159,7 @@ From the same version `quote.uuid` is no longer sent. In earlier versions, inclu
 If the work after an acceptance stops part-way, QuoteOwl may start it again, and a message that was already sent can be sent a second time. Use `quote_id` to recognise an acceptance you have already handled.
 
 ### Acknowledged items
-{% include beta.html since="1.22.54" %}
+{% include beta.html since="1.22.55" %}
 
 When the client acknowledged items while accepting, the message also has an `acknowledgements` list. Each entry has `item_id`, `name` and `statement`. The field is absent when there is nothing to report.
 

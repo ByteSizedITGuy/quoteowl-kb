@@ -58,7 +58,7 @@ The signer is the person who filled in their name and email when accepting.
 A PDF of the quote showing the configuration they accepted: the options they chose, without the items they declined.
 
 ### Acknowledged items on the signed document
-{% include beta.html since="1.22.54" %}
+{% include beta.html since="1.22.55" %}
 
 When the quote has items the client had to acknowledge, the PDF sent for signature lists them.
 

@@ -77,7 +77,7 @@ A reminder is not sent when:
 
 ### Archived and replaced quotes
 
-{% include beta.html since="1.22.54" %}
+{% include beta.html since="1.22.55" %}
 
 No reminder is sent for an archived quote, or for a version that has been replaced by a later version you sent. The run counts these as skipped and gives the reason.
 

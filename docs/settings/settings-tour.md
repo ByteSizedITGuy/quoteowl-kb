@@ -75,7 +75,7 @@ Defaults and rules for quotes and for what the client sees.
 
 ### Quote Attachments
 
-{% include beta.html since="1.22.54" %}
+{% include beta.html since="1.22.55" %}
 
 On the beta channel the **Quotes** tab also has a **Quote Attachments** card, below **Item Cards on the Client Page**. It sets how large the files attached to a quote may be. See [Quote defaults]({{ "/docs/settings/quote-defaults/" | relative_url }}).
 

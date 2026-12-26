@@ -42,12 +42,12 @@ Hiding a tracker by hand unticks the quote's **Order Tracker** box, and showing 
 A quote does not become Expired by itself when its expiry date passes. The tracker is hidden only when someone sets that status.
 
 ## Archived orders
-{% include beta.html since="1.22.54" %}
+{% include beta.html since="1.22.55" %}
 
 Archiving a procurement order hides its tracker. While the order is archived, nothing can show the tracker, and **Show Tracker** is switched off. Restore the order first.
 
 ## When a tracker comes back by itself
-{% include beta.html since="1.22.54" %}
+{% include beta.html since="1.22.55" %}
 
 QuoteOwl records what hid a tracker. Undoing that event shows the tracker again only when that event is what hid it, and only when nothing else would hide it now.
 
@@ -68,7 +68,7 @@ When you tick the quote's **Order Tracker** box and the tracker stays hidden, th
 On the stable release, unarchiving a quote shows any hidden tracker of that quote while its **Order Tracker** box is ticked, and ticking the box shows a hidden tracker.
 
 ## Hide and show from the procurement list
-{% include beta.html since="1.22.54" %}
+{% include beta.html since="1.22.55" %}
 
 Each row of the procurement list has a button to hide the client link of a live tracker and a button to show a hidden one again. You can also tick several orders and click **Hide Client Links**. Links already hidden are left as they are. See [The procurement list]({{ "/docs/after-acceptance/procurement-list/" | relative_url }}).
 

@@ -59,7 +59,7 @@ In Preview you cannot confirm or accept. Everything else behaves as it will for 
 - **The order tracker** setting is as you intend, if you plan to share order progress after acceptance.
 
 ### Attachments and acknowledgements
-{% include beta.html since="1.22.54" %}
+{% include beta.html since="1.22.55" %}
 
 - **Each attached file is marked correctly**, internal or client-visible. Only client-visible files appear under **Documents** on the client page.
 - **Each item that needs an acknowledgement has the right statement.** The client must tick it to accept.

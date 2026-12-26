@@ -34,7 +34,7 @@ The list shows 25 quotes per page. Use **Previous** and **Next** under the table
 
 ### Search by reseller name
 
-{% include beta.html since="1.22.54" %}
+{% include beta.html since="1.22.55" %}
 
 Search also finds a quote by its reseller's name, and the search box reads **Search title, client or reseller…**.
 
@@ -59,7 +59,7 @@ When a quote has been revised, the list shows one row for the whole chain: the n
 
 ### After a newer version is accepted
 
-{% include beta.html since="1.22.54" %}
+{% include beta.html since="1.22.55" %}
 
 Once a newer version is accepted, the earlier versions leave the **Active** tab. Find them behind the accepted version's caret on the **Accepted** tab.
 

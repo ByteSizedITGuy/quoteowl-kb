@@ -92,7 +92,7 @@ An order corrected back to Unpaid or Partial can show its pay button to the clie
 
 ### The order is archived
 
-{% include beta.html since="1.22.54" %}
+{% include beta.html since="1.22.55" %}
 
 On the beta channel you can archive procurement orders. The nightly check skips an archived order. Opening the order still refreshes its status. Restore the order from the **Archived** tab if you want it checked every night again.
 

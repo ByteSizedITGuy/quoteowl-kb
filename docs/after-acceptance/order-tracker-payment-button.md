@@ -64,7 +64,7 @@ If you had set a side's payment status by hand and an invoice is then pushed for
 ## What the client sees
 
 ### The Payment card
-{% include beta.html since="1.22.54" %}
+{% include beta.html since="1.22.55" %}
 
 When the button shows, the tracker has a **Payment** card between **Order Progress** and **Items**:
 
@@ -81,7 +81,7 @@ The card never shows an amount.
 On the stable release the same buttons appear as a plain button at the bottom of the tracker, without the card or the status wording.
 
 ### Clicks on the button
-{% include beta.html since="1.22.54" %}
+{% include beta.html since="1.22.55" %}
 
 When the client clicks the pay button, QuoteOwl records the click and then sends them to the payment link saved for that order, and nowhere else. The click appears under **Client activity** on the order. A click is not a payment. See [See what your client did on the tracker]({{ "/docs/after-acceptance/order-tracker-activity/" | relative_url }}).
 

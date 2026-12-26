@@ -50,7 +50,7 @@ Whether the email reaches the inbox depends on how your WordPress site sends mai
 
 ### When sending is refused
 
-{% include beta.html since="1.22.54" %}
+{% include beta.html since="1.22.55" %}
 
 **Send Email to Client** is refused, with the reason, when the link would not open the quote for the client:
 
@@ -81,7 +81,7 @@ The review link is marked **Not tracked**:
 - Opens are recorded in the quote's activity as "Review link opened — not tracked".
 - The quote **cannot be accepted** from it. The page carries a banner saying it is a review copy.
 - If the quote has a password, the review link asks for it too.
-- If the quote is archived or its expiry date has passed, the review link is closed in the same way as the client link. From beta version 1.22.54 the same applies to a quote you marked **Expired** and to a version replaced by a later sent version.
+- If the quote is archived or its expiry date has passed, the review link is closed in the same way as the client link. From beta version 1.22.55 the same applies to a quote you marked **Expired** and to a version replaced by a later sent version.
 
 {: .important }
 Do not send the review link to the customer. They would not be able to accept, and you would not see that they read it.

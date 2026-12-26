@@ -67,7 +67,7 @@ On a phone, and on paper, every card is full width either way. Each quote, and e
 
 ## Quote Attachments
 
-{% include beta.html since="1.22.54" %}
+{% include beta.html since="1.22.55" %}
 
 How large the files attached to a quote may be. A quote can carry up to 5 files.
 

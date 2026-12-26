@@ -62,7 +62,7 @@ The dialog shows the reason in a yellow box.
 
 #### Links that would not open for the client
 
-{% include beta.html since="1.22.54" %}
+{% include beta.html since="1.22.55" %}
 
 On the beta channel QuoteOwl also refuses to email a link that would not open for the client:
 

@@ -84,7 +84,7 @@ When the end customer accepts, billing goes to the **reseller** at the reseller'
 
 ### Search by reseller
 
-{% include beta.html since="1.22.54" %}
+{% include beta.html since="1.22.55" %}
 
 You can find a reseller quote on the **Quotes** list by searching for the reseller's name.
 

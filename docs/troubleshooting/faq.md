@@ -238,19 +238,19 @@ Software versions, settings that hold no free text, counts of records, recent Qu
 
 ### Can I attach files to a quote?
 
-{% include beta.html since="1.22.54" %}
+{% include beta.html since="1.22.55" %}
 
 Yes, on the beta channel. In the quote's **Attachments** panel you can attach PDF, Word, Excel, PNG and JPEG files. A file is internal unless you allow **Client can download**; client-visible files appear in a **Documents** section on the client's page. Files are not attached to the quote email or to reminders; the client downloads them from the quote page. Size limits are under **Settings → Quotes → Quote Attachments**. A file is checked when you upload it, and a file QuoteOwl does not accept, for example an Office document that contains macros, is refused with a message that says why.
 
 ### Can I make the client confirm a specific item?
 
-{% include beta.html since="1.22.54" %}
+{% include beta.html since="1.22.55" %}
 
 Yes, on the beta channel. Tick **Client must acknowledge this item** on a line and write the statement. The client must tick it in the acceptance form before they can accept.
 
 ### Can I archive procurement orders?
 
-{% include beta.html since="1.22.54" %}
+{% include beta.html since="1.22.55" %}
 
 Yes, on the beta channel. The Procurement list has **Open**, **Complete** and **Archived** tabs. Archiving an order also hides its client tracker link until you restore the order.
 

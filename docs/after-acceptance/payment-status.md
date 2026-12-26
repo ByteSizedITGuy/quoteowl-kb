@@ -56,7 +56,7 @@ A side is not read when:
 - it is already **Paid**. A paid side is not checked again, so a refund in Syncro does not change it. Set the status by hand in that case.
 
 ### Archived orders
-{% include beta.html since="1.22.54" %}
+{% include beta.html since="1.22.55" %}
 
 Archived orders are skipped by the nightly check. Opening an archived order still refreshes it.
 

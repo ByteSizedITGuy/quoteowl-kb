@@ -48,7 +48,7 @@ The quote stays with whoever created the original, even if a manager does the re
 
 ### Attachments on a revision
 
-{% include beta.html since="1.22.54" %}
+{% include beta.html since="1.22.55" %}
 
 The new version also carries the same attachments, with the same internal or client-visible settings. See [Attachments]({{ "/docs/quotes/attachments/" | relative_url }}).
 
@@ -65,7 +65,7 @@ This applies when the new version is for the same client. If you change the clie
 
 ### Once a later version has been sent, earlier versions stay closed
 
-{% include beta.html since="1.22.54" %}
+{% include beta.html since="1.22.55" %}
 
 An earlier version does not come back if the later version itself stops being available, for example because you marked it **Expired**. The earlier link then shows a notice with no prices:
 

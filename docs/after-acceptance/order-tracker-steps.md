@@ -75,7 +75,7 @@ The editor shows a note under the payment step. Read it before you rename the st
 A step you did not mark **Client sees** is left out. With no visible steps the **Order Progress** card is not shown at all. With exactly one visible step the client sees a single badge in place of a timeline.
 
 ### Waiting steps
-{% include beta.html since="1.22.54" %}
+{% include beta.html since="1.22.55" %}
 
 The **Waiting** state appears when you finish steps out of order, for example you tick **Shipping** while **Payment Received** is still open. Under the timeline the client then reads "Still waiting on: Payment Received".
 
