@@ -68,8 +68,6 @@ In the builder, the preview button on an expired quote reads **Preview what the 
 
 ### Emailing an expired quote
 
-{% include beta.html since="1.22.55" %}
-
 **Send Email to Client** is refused for an expired quote, with the reason: its link would show the client an expiry notice and no prices. Revise the quote and send the new version.
 
 The review link for an expired quote shows the same notice as the client link. To read an expired quote, sign in and use the preview.

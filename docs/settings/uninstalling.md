@@ -85,7 +85,7 @@ Installing QuoteOwl again after deleting it starts you at the [setup wizard]({{ 
 There is no export and import of quotes between sites. To move, migrate the whole WordPress site (database and files) with a site migration tool or your host's help, rather than deleting and reinstalling.
 
 {: .important }
-When you move a site, keep its WordPress security keys the same: if they change, saved credentials must be entered again, and clients may be unable to accept quotes finalized before the change until you revise them.
+When you move a site, keep its WordPress security keys the same: if they change, saved credentials must be entered again, and quote and order tracker links already with clients stop working. See [The "credentials can no longer be read" notice]({{ "/docs/troubleshooting/credentials-can-no-longer-be-read/" | relative_url }}).
 
 ## Related
 

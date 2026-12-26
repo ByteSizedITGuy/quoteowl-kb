@@ -124,7 +124,7 @@ To end a pause early, for example after you have replaced an expired API key, cl
 ### Pushes that failed during a pause
 {% include beta.html since="1.22.58" %}
 
-From version 1.22.58 an automatic push that was stopped by the pause is retried by itself later, up to four times. In earlier versions, including the stable release, that happens only with the single invoice strategy. With split billing, check **Procurement** afterwards. See [Push status, failures and Retry]({{ "/docs/after-acceptance/syncro-push-status-and-retry/" | relative_url }}).
+From version 1.22.58 an automatic push that was stopped by the pause is retried by itself later, up to four times. In earlier versions, including the stable release, that happens only with the single invoice strategy. With split billing nothing is retried, so check **Procurement** afterwards. See [Push status, failures and Retry]({{ "/docs/after-acceptance/syncro-push-status-and-retry/" | relative_url }}).
 
 ## Notices in the WordPress admin
 

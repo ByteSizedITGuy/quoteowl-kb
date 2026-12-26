@@ -5,12 +5,12 @@ nav_order: 25
 group: content
 description: Attach documents to a quote, keep them internal or let the client download them, and know the file types and size limits.
 beta: true
-beta_since: "1.22.55"
+beta_since: "1.22.56"
 ---
 
 # Attachments
 
-{% include beta.html since="1.22.55" %}
+{% include beta.html since="1.22.56" %}
 
 Attach supporting documents to a quote: a vendor's own quote, a specification sheet, a floor plan, your master services agreement. Every file is **internal only** unless you allow the client to download it.
 

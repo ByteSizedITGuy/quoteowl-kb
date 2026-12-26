@@ -109,6 +109,10 @@ Only the person who created the quote, or someone who can approve quotes (Admin 
 
 Uploading a client logo and running a full sync with Syncro are Admin actions. A Rep who is missing a single customer or product can still import it from Syncro while building a quote. See [Products or customers are missing or out of date after a sync]({{ "/docs/troubleshooting/products-or-customers-missing-after-sync/" | relative_url }}).
 
+### Syncro refuses something
+
+This is a permission in Syncro, not in QuoteOwl. If a message says "The token is wrong or expired, or it does not have the permission for this", an Admin must check the token in Syncro under **Admin > API > API Tokens**. The permissions QuoteOwl needs are listed in [What QuoteOwl does with Syncro]({{ "/docs/integrations/syncro-overview/" | relative_url }}).
+
 ## For Admins: changing someone's access
 
 1. Go to **Settings → Team**.

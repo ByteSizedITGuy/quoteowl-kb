@@ -101,12 +101,16 @@ An invoice that is already linked is not replaced.
 In version 1.22.57 and earlier, including the stable release:
 
 - A second push is not refused. If the quote was already billed by the automatic push, an **Invoice** pushed by hand creates a second invoice and bills the client twice. Check the Syncro Push Log and the customer in Syncro first.
+- From stable version 1.22.55, two pushes of the same quote cannot run at the same time. You see "QuoteOwl is already sending this quote to Syncro, so nothing was sent now." Reload the page and look at the result first. If a push stopped part-way, it can take up to 30 minutes before QuoteOwl accepts another one.
 - If you push the same kind of record by hand twice, the dialog only warns "A {type} was already pushed on {date}. Pushing again will create a duplicate."
 - An invoice pushed by hand is not linked to the procurement order. To track its payment, link it on the order. See [Payment status]({{ "/docs/after-acceptance/payment-status/" | relative_url }}).
 
 ## Pushing twice automatically
 
 The automatic push does not repeat itself. A side or record that QuoteOwl already created successfully is skipped.
+
+{: .warning }
+Before stable version 1.22.55 and beta version 1.22.58 a client could be billed twice when an automatic push failed, you pushed the quote by hand, and the automatic retry then ran as well. If that may have happened on your site, look for a second invoice in Syncro.
 
 ## Related
 

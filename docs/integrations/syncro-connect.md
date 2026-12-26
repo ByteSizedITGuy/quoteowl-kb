@@ -13,7 +13,7 @@ Connecting Syncro lets QuoteOwl pull in your customers and products and bill acc
 ## Before you start
 
 - You need the QuoteOwl **Admin** role.
-- You need a Syncro API token. Create one in Syncro with the access listed in [What QuoteOwl does with Syncro]({{ "/docs/integrations/syncro-overview/" | relative_url }}).
+- You need a Syncro API token. Create one in Syncro under **Admin > API > API Tokens**, with the permissions listed in [What QuoteOwl does with Syncro]({{ "/docs/integrations/syncro-overview/" | relative_url }}).
 - You need your Syncro subdomain: the part before `.syncromsp.com` in the address you use to sign in to Syncro.
 
 ## Steps
@@ -22,25 +22,44 @@ Connecting Syncro lets QuoteOwl pull in your customers and products and bill acc
 2. In **Syncro Connection**, type your subdomain in **Syncro Subdomain**. For `your-company.syncromsp.com`, type `your-company`.
 3. Paste the token into **Syncro API Key**.
 4. Click **Validate**.
-5. Read the results under **Endpoint Validation**. QuoteOwl checks five areas: Customers, Contacts, Products, Estimates and Invoices.
-6. When every check passes, the button changes to **Save**. Click it.
+5. Read the results under **Endpoint Validation**. QuoteOwl checks three areas: **Customers**, **Contacts and customer details**, and **Products**.
+6. Read the box below them. It says whether the token can do more than QuoteOwl needs. See [The warning about too much access](#the-warning-about-too-much-access).
+7. When every check passes, the button changes to **Save**. Click it.
 
 The status line reads "Syncro connected. Your data is encrypted at rest." The token is never shown in full again.
 
 If you change either field after validating, validate again before you can save.
 
+{: .note }
+Before stable version 1.22.55 and beta version 1.22.63, QuoteOwl also tested Estimates and Invoices and would not save a token without them. Update QuoteOwl first, then narrow the token.
+
+## The warning about too much access
+
+When you validate, QuoteOwl also tries four areas of Syncro that it never uses: Assets, RMM alerts, Documentation and Payments.
+
+| You see | Meaning |
+|---|---|
+| **Access QuoteOwl does not need**, with "This token was refused… That is right." | Good. The token does not reach those areas. |
+| **This token can do more than QuoteOwl needs** | The token reaches an area QuoteOwl never uses. You can still save it, but a token with fewer permissions is safer. |
+| "Could not check…" | Syncro gave no clear answer. Look at the token in Syncro. |
+
+{: .warning }
+QuoteOwl cannot check whether a token can run scripts or change policies. Look in Syncro and make sure yourself that it cannot.
+
 ## If a check fails
 
 | Message | What to do |
 |---|---|
-| "Invalid API key. Please verify your Syncro API key is correct." | Copy the token again from Syncro. Check the subdomain too. |
-| "Missing permission: {area} (read)…" | Edit the token in Syncro and give it read access to that area, then click **Re-validate**. |
+| "Syncro refused this token for {area}. Either the token is wrong or expired, or it does not have the permission…" | Copy the token again from Syncro and check that it has not expired. If it is right, add the permission named in the message, then click **Re-validate**. |
+| "Missing permission:…" | Add the permission named in the message to the token in Syncro, then click **Re-validate**. |
+| "Syncro sent QuoteOwl to another address, and the token is not sent there…" | Check the subdomain. It must be the one in the address you use to sign in to Syncro. |
 | "Syncro API rate limit reached. Please wait a minute and try again." | Wait a minute and click **Re-validate**. |
 | "Unable to reach Syncro API…" | Check that your website can reach the internet, then try again. |
 | "Invalid Syncro subdomain format." | Enter only the subdomain: letters, numbers and hyphens, with no dots or slashes. |
+| "Not saved. This site uses the sample security key that comes with WordPress, or a very short one…" | See "The sample security key notice" in [The "credentials can no longer be read" notice]({{ "/docs/troubleshooting/credentials-can-no-longer-be-read/" | relative_url }}). |
 
 {: .important }
-Validation checks reading only. It cannot tell whether the token is allowed to create invoices, estimates, tickets or customers. If a push later fails with a permission error, add that access to the token in Syncro.
+Validation cannot tell whether the token is allowed to create invoices, estimates, tickets or customers, or to open an invoice. The form lists these permissions as not tested. If a push later fails with a permission error, add that permission to the token in Syncro.
 
 ## What happens next
 
@@ -53,8 +72,11 @@ The setup wizard has the same form as its **Syncro Connection** step. The button
 
 ## Replace or remove the token
 
-- **Replace:** enter the new token, click **Validate**, then **Save**.
-- **Remove:** click **Disconnect**.
+- **Replace:** enter the new token, click **Validate**, then **Save**. Then delete the old token in Syncro.
+- **Remove:** click **Disconnect**. Then delete the token in Syncro.
+
+{: .important }
+Disconnecting or replacing a token in QuoteOwl does not switch the old one off. It works until you delete it in Syncro, under **Admin > API > API Tokens**.
 
 {: .warning }
 **Disconnect** removes the stored token and subdomain at once, without asking you to confirm.

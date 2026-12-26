@@ -1,7 +1,7 @@
 ---
 title: "The Dashboard: widgets and health indicators"
 parent: Troubleshooting and FAQ
-nav_order: 20
+nav_order: 21
 group: reports
 description: Read every part of the QuoteOwl Dashboard and know what each health status means and what to do about it.
 ---
@@ -52,7 +52,7 @@ Under the box, **See the sync errors in the Syncro Push Log** opens the log. See
 
 ### Archived orders
 
-{% include beta.html since="1.22.55" %}
+{% include beta.html since="1.22.56" %}
 
 On the beta channel you can archive procurement orders. Items on an archived order are not counted in the first two lines.
 

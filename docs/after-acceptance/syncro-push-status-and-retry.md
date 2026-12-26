@@ -187,9 +187,9 @@ Each row is one push: the **Quote**, the **Push Type**, the **Trigger**, the **S
 |---|---|
 | **Success** | The record was created in Syncro. |
 | **Pending Retry** | The push failed and QuoteOwl will try again. Hover to see when. |
-| **Failed** | The push failed and will not be retried automatically. |
+| **Failed** | The push failed and will not be retried automatically, or its result is not known. Read the **Error** column. |
 | **Permanently Failed** | Every automatic retry failed. |
-| **Cancelled** | You stopped the retries for this quote. |
+| **Cancelled** | You stopped the retries for this quote. From stable version 1.22.55 also: QuoteOwl found the bill already in Syncro and closed the entry. |
 
 Split billing shows its two sides as separate rows. The **Push Type** of the one-time invoice ends in "onetime" and that of the recurring invoice ends in "recurring". With **Create an estimate first, then convert it** each side also has an estimate row. These rows show the trigger "Manual" even when the automatic push created them, and the type filter does not list them.
 
@@ -203,24 +203,39 @@ It depends on your push strategy.
 
 **Split billing.** When Syncro refuses or cannot be reached, the failed side is recorded as **Failed** with the reason. It is not retried automatically and no email is sent. The quote's activity shows a "Post Acceptance Step Failed" entry. Watch the **Sync** column in **Procurement**.
 
-When the push stops before anything is sent to Syncro, for example because Syncro requests are paused, no row is written to the Syncro Push Log. The **Sync** column then stays on the amber dot.
+When Syncro requests are paused, nothing is sent. From stable version 1.22.55 this leaves one **Failed** entry, marked as the one-time invoice, and the **Sync** column shows the red cross. That entry stands for the whole push, so check both sides. Before that version no entry was written and the **Sync** column stayed on the amber dot.
 
-**Single invoice.** The site's administration email address is sent "[QuoteOwl] Syncro auto-push failed". What happens next depends on why it failed:
+**Single invoice.** This is the only strategy whose failed pushes are repeated automatically. The site's administration email address is sent "[QuoteOwl] Syncro auto-push failed". What happens next depends on why it failed:
 
 - If Syncro definitely did not receive the request, for example it was too busy or could not be reached, QuoteOwl retries by itself: after 5 minutes, then 30 minutes, then 2 hours, then 12 hours. If all of those fail the row becomes **Permanently Failed** and a second email is sent.
 - If Syncro may have acted on the request, for example it answered with a refusal or the request timed out, QuoteOwl does **not** retry. The row stays **Failed**. Check the customer in Syncro, remove anything incomplete, then retry.
 
+From stable version 1.22.55 QuoteOwl looks before each automatic retry. It sends nothing when the invoice, estimate or ticket is already in Syncro, when an invoice is linked to the order, or when it cannot tell.
+
 To stop scheduled retries for a quote, click **Cancel** on its row and confirm with **Cancel auto-push**. This sets the quote to **Auto-push: Skip**.
+
+### When the result of a push is not known
+
+A push can stop part-way, for example because the server restarted. From stable version 1.22.55 the Syncro Push Log then says that the result is not known and that you should check in Syncro whether the bill exists.
+
+- QuoteOwl does not repeat such a push. When an automatic retry stopped this way, your site's administration email address gets one email.
+- QuoteOwl accepts the next push of that quote after up to 30 minutes. If the push was not a retry, the entry may appear only when somebody pushes the quote again.
+
+Open the customer in Syncro. If the invoice is there, link it to the order. If nothing is there, push again.
+
+### If an automatic push failed and somebody then pushed by hand
+
+Before stable version 1.22.55 the automatic retry could run after a push by hand and bill the client a second time. Look at those customers in Syncro for a second invoice. From version 1.22.55 this no longer happens.
 
 ### Retry a failed push in earlier versions
 
 #### Single invoice strategy
 
-In the **Syncro Push Log**, click **Retry** on the **Failed** or **Permanently Failed** row. That one push is run again now.
+In the **Syncro Push Log**, click **Retry** on the **Failed** or **Permanently Failed** row. That one push is run again now. From stable version 1.22.55 nothing is sent when the bill is already in Syncro, and the reason is shown at the top of the log.
 
 #### Split billing
 
-**Retry** in the Syncro Push Log does not work for split billing rows. It fails and creates nothing in Syncro.
+**Retry** in the Syncro Push Log does not work for split billing rows. It creates nothing in Syncro. From stable version 1.22.55 the message says what to do instead: look at the customer in Syncro, create the missing invoice there and link it to the order.
 
 The procurement order has a **Retry Now** button, but only inside its "Syncro sync error" banner. That banner appears when QuoteOwl could not read the payment status of an invoice that is already linked to the order, or while its Syncro requests are paused. A failed push alone does not show it.
 
@@ -241,13 +256,16 @@ When the order shows no banner, bill the missing side in Syncro yourself and lin
 |---|---|---|
 | "This order already has a Syncro invoice linked. Retrying the sync would create a second estimate and invoice for the same work." | A linked invoice means the work is already billed. | Nothing, if the linked invoice is right. If you truly need to push again, unlink the invoice first. |
 | "The failed attempt left a record in Syncro (#…). Check it in Syncro and delete it if it is wrong before retrying." | The failed push got far enough to create something. | Open the record in Syncro. Finish it and link it, or delete it and retry. |
+| "QuoteOwl is already sending this quote to Syncro, so nothing was sent now…" (from 1.22.55) | Another push of this quote is running, or stopped part-way. | Reload the page and look at the result. If a push stopped part-way, try again after up to 30 minutes. |
+| "Nothing was sent: this quote's invoice is already in Syncro…" or "Nothing was sent: Syncro invoice #… is linked to this quote's order." (from 1.22.55) | The work is already billed. | Nothing. |
+| "Nothing was sent: QuoteOwl has no failed push on record for this order…" (from 1.22.55) | There is nothing to retry. | If the invoice is missing in Syncro, create it there and link it to the order. |
 
 {: .tip }
 If you already invoiced the work in Syncro by hand, do not retry. Link that invoice to the order instead, so payment tracking picks it up without charging the client twice.
 
 ### A push by hand that fails in earlier versions
 
-When a push from the **Push to Syncro** dialog fails, the dialog may show only a general error. The reason is in the **Error** column of the Syncro Push Log.
+From stable version 1.22.55 the **Push to Syncro** dialog shows the reason when a push or a retry fails or is refused. Before that version it may show only a general error. The reason is then in the **Error** column of the Syncro Push Log.
 
 ## Related
 

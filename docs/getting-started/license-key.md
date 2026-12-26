@@ -57,7 +57,7 @@ With no license key saved, the site does not check for updates at all, so it wil
 
 If your site's WordPress security keys are changed, saved credentials must be entered again. Some managed hosts and security plugins change those keys automatically.
 
-When that happens the status reads **License Key Unreadable**. Nothing has been switched off and no quote data is affected. To fix it:
+When that happens the status reads **License Key Unreadable**. Your quotes are still in QuoteOwl, but links already sent to clients are affected: see [The "credentials can no longer be read" notice]({{ "/docs/troubleshooting/credentials-can-no-longer-be-read/" | relative_url }}). To fix the license:
 
 1. Paste your license key into **License Key** again and click **Save License Key**.
 2. Re-enter the credentials for your other connections too (Syncro, webhooks, ZohoSign). See [Integrations]({{ "/docs/integrations/" | relative_url }}).

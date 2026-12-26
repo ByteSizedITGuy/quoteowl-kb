@@ -27,7 +27,7 @@ Some things need the quote to be saved once before you can use them. Until then 
 
 ### Title length
 
-{% include beta.html since="1.22.55" %}
+{% include beta.html since="1.22.56" %}
 
 A title longer than 255 characters is refused with a message. Shorten it and save again.
 

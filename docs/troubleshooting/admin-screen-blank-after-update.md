@@ -70,7 +70,7 @@ If a red notice says "QuoteOwl could not finish a database update.", see [A data
 
 ### 7. Read the error
 
-If the screen shows "Something went wrong", copy the message under it. If a message says "The server hit an error while handling this request", your site's PHP error log holds the reason; your host can read it for you.
+If the screen shows "Something went wrong", copy the message under it. If a message says "The server hit an error while handling this request", your site's PHP error log holds the reason; your host can read it for you. If you turn on the WordPress debug log yourself, keep it outside the public folder, and turn it off and delete it afterwards. See "If you are asked for a debug log" in [How to contact support]({{ "/docs/troubleshooting/contact-support/" | relative_url }}).
 
 Then [send a bug report]({{ "/docs/troubleshooting/send-a-bug-report/" | relative_url }}) if the screens load far enough, or [contact support]({{ "/docs/troubleshooting/contact-support/" | relative_url }}) with the message and what you were doing.
 

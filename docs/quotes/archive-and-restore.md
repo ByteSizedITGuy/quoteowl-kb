@@ -17,7 +17,7 @@ Nothing is archived automatically. A quote stays where it is until you archive i
 - The quote moves to the **Archived** tab. Its status (Draft, Sent, Accepted and so on) is kept.
 - **The client's link shows a "not found" page.** This includes accepted quotes.
 - The review link stops working too.
-- The quote cannot be accepted.
+- The quote cannot be accepted, and it can no longer be opened for signing from its link. A client who already has the Zoho Sign form open can still finish it.
 - The client's order tracker link, if there is one, is hidden.
 
 {: .warning }
@@ -25,7 +25,7 @@ Think before archiving an **accepted** quote. The client loses access to the pag
 
 ### An archived quote that was marked Expired
 
-{% include beta.html since="1.22.55" %}
+{% include beta.html since="1.22.56" %}
 
 An archived quote whose status is **Expired** also shows the "not found" page. Without this change, the client sees the expiry notice for such a quote.
 
@@ -61,8 +61,6 @@ Restoring puts the quote back as it was. If nothing else is closing it (it has n
 For what restoring does to the client's order tracker link, see [After a quote is accepted]({{ "/docs/after-acceptance/" | relative_url }}).
 
 ## Archiving and follow-ups
-
-{% include beta.html since="1.22.55" %}
 
 - No follow-up reminders are sent for an archived quote.
 - **Send Email to Client** is refused for an archived quote, with a message telling you to restore it first.

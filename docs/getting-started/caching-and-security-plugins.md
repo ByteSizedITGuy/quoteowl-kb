@@ -64,6 +64,38 @@ A security plugin that restricts the WordPress REST API, or a web application fi
 
 QuoteOwl checks for common security plugins. If it finds one, a line appears under the **System Health** row on the **Dashboard** with the plugin's name and what to do. In general: allow QuoteOwl's own requests in the security plugin or firewall (the in-product FAQ lists the exact pattern).
 
+## Sites behind a proxy or load balancer
+
+QuoteOwl records the client's IP address when they open or accept a quote. If something stands between the internet and your website, such as a load balancer, QuoteOwl may record the address of that machine instead.
+
+| Your site is behind | What to do |
+|---|---|
+| Nothing, or Cloudflare | Nothing. |
+| One proxy or load balancer with a private (internal) address | Nothing. |
+| A proxy or load balancer with a public address, or more than one | List them in `wp-config.php`, as below. |
+
+If you do not know, ask your host, or do the check below. This applies from stable version 1.22.55 and beta version 1.22.63.
+
+### List your proxies
+
+Ask your host for the addresses. Then add one line to `wp-config.php`, above the line that says to stop editing. Separate addresses or ranges with commas. The addresses here are made up:
+
+```php
+define('QUOTEOWL_TRUSTED_PROXIES', '10.0.0.5, 192.168.10.0/24');
+```
+
+{: .warning }
+List only proxies that you or your host run.
+
+### Check that it works
+
+1. Make a small test quote for a test client. On the saved quote, set **Auto-push** to **Auto-push: Skip**, so nothing is billed in Syncro.
+2. Finalize it, open the client link in a private browser window and accept it.
+3. Open the quote in QuoteOwl. In the **Acceptance Details** panel, under **Acceptance Evidence**, read **IP address**.
+4. On the same device, search the web for "what is my IP address" and compare.
+
+If they are the same, you are done. If they differ, a proxy is probably missing from the list. Some connections have two addresses, a short one (IPv4) and a long one (IPv6); either is right.
+
 ## After an update
 
 - Go to **Settings → Permalinks** in WordPress and click **Save Changes**.

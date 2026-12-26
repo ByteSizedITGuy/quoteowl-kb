@@ -36,14 +36,14 @@ Everything a client can do with a mouse can be done with a keyboard:
 - **Escape** closes the acceptance dialog and the other pop-up windows on the page.
 
 ### Focus in the acceptance dialog
-{% include beta.html since="1.22.55" %}
+{% include beta.html since="1.22.56" %}
 
-From version 1.22.55 the acceptance dialog keeps the keyboard focus inside it while it is open.
+From version 1.22.56 the acceptance dialog keeps the keyboard focus inside it while it is open.
 
 ### Choose-one sets with arrow keys
-{% include beta.html since="1.22.55" %}
+{% include beta.html since="1.22.56" %}
 
-Option cards behave as one group of radio buttons: the arrow keys move between options and choose them. From version 1.22.56 the comparison table works the same way.
+Option cards behave as one group of radio buttons: the arrow keys move between options and choose them. The comparison table works the same way.
 
 ## Screen readers
 
@@ -66,7 +66,7 @@ If the client's browser does not run the page's script at all, nothing is hidden
 ### Contrast and high contrast mode
 {% include beta.html since="1.22.56" %}
 
-From version 1.22.56 what is selected or included is shown in one fixed green with a check mark and a word, so it never depends on colour alone or on your accent colour. An Accept button that is not ready is announced to screen readers together with the reason (this part arrived in version 1.22.55). Text contrast on money labels, savings, small badges, term cards and the **Accepted** marker meets the accessibility standard in both themes, your accent colour is darkened where it is used for text on white, and the switch and radio buttons stay visible in Windows High Contrast mode.
+From version 1.22.56 what is selected or included is shown in one fixed green with a check mark and a word, so it never depends on colour alone or on your accent colour. An Accept button that is not ready is announced to screen readers together with the reason. Text contrast on money labels, savings, small badges, term cards and the **Accepted** marker meets the accessibility standard in both themes, your accent colour is darkened where it is used for text on white, and the switch and radio buttons stay visible in Windows High Contrast mode.
 
 {: .tip }
 Pick an accent colour with good contrast against white in your branding settings. The Accept button carries white text on your accent colour.

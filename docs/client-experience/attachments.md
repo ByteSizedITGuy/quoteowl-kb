@@ -5,12 +5,12 @@ nav_order: 12
 group: figures
 description: Understand how a client finds and downloads the files you attached to a quote.
 beta: true
-beta_since: "1.22.55"
+beta_since: "1.22.56"
 ---
 
 # How clients download attachments
 
-{% include beta.html since="1.22.55" %}
+{% include beta.html since="1.22.56" %}
 
 You can attach files to a quote, for example a specification sheet or a service agreement, and choose which of them the client may download. This article describes what the client sees.
 

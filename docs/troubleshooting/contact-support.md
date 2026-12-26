@@ -1,7 +1,7 @@
 ---
 title: How to contact support
 parent: Troubleshooting and FAQ
-nav_order: 24
+nav_order: 25
 group: help
 description: Know what to try first, what to send, and how to reach QuoteOwl support so your problem is solved quickly.
 ---
@@ -47,6 +47,24 @@ Never email passwords, API keys, your WordPress login or your site's security ke
 
 - Do not paste a client link, review link or order tracker link into an email unless support asks for one and you agree. Anyone who has such a link can open the page.
 - Do not send customer lists or exports of your quotes unless you are asked and agree. An **Export JSON** file contains internal figures such as your costs.
+
+## If you are asked for a debug log
+
+WordPress can write errors to a log file. Turn it on only while you look into a problem, and keep the file **outside your website's public folder**, because the log can hold details about your site and your clients.
+
+1. Ask your host for a folder that visitors cannot reach.
+2. In `wp-config.php`, above the line that says to stop editing, change or add these lines, with your own path:
+
+```php
+define('WP_DEBUG', true);
+define('WP_DEBUG_LOG', '/path/outside/your/website/wp-debug.log');
+define('WP_DEBUG_DISPLAY', false);
+```
+
+Repeat what went wrong and copy the lines you need. Then set `WP_DEBUG` and `WP_DEBUG_LOG` back to `false` and delete the file. Read the lines before you send them, and take out client names and links.
+
+{: .warning }
+Do not set `WP_DEBUG_LOG` to `true`. WordPress then writes to `wp-content/debug.log`, which anyone can open in a browser on many hosts. If that file exists on your site from an earlier time, delete it.
 
 ## Problems that are not QuoteOwl's to fix
 

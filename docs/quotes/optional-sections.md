@@ -49,7 +49,7 @@ Items inside the section can still be optional or have adjustable quantities of 
 
 ### The section bar
 
-{% include beta.html since="1.22.55" %}
+{% include beta.html since="1.22.56" %}
 
 The switch is one wide bar under the section heading that shows whether the section is included and its amount. The whole bar can be clicked.
 

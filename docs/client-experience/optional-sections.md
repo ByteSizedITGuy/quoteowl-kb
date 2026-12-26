@@ -21,11 +21,11 @@ An optional section has an **Optional** label beside its title. The section also
 Whether the section starts included is your choice in the quote builder (**Starts on** or **Starts off**).
 
 ### The control bar
-{% include beta.html since="1.22.55" %}
+{% include beta.html since="1.22.56" %}
 
-From version 1.22.55 the switch, the state and the amount sit together in one bar under the section heading, and the client can click anywhere on the bar to switch the section.
+From version 1.22.56 the switch, the state and the amount sit together in one bar under the section heading, and the client can click anywhere on the bar to switch the section.
 
-From version 1.22.56 the bar also shows the state by its look:
+The bar also shows the state by its look:
 
 - **Included:** the bar is green with an **Included** chip, and a green line runs down the side of the section.
 - **Not included:** the bar has a dashed outline. The section's items are hidden, and the count of items stays visible in the heading. Version 1.22.57 changes this state; see the next part.
@@ -47,7 +47,7 @@ When the section has a section discount that the client is shown, each greyed it
 
 Switching the section on turns the bar and the line green and makes the items usable.
 
-In versions 1.22.55 and 1.22.56, and on the stable release, the items of a section that is not included are hidden until the client switches it on. The printed page and an accepted quote are the same in every version: see [In print](#in-print) and [After acceptance](#after-acceptance).
+In version 1.22.56, and on the stable release, the items of a section that is not included are hidden until the client switches it on. The printed page and an accepted quote are the same in every version: see [In print](#in-print) and [After acceptance](#after-acceptance).
 
 ## Including or leaving out a section
 

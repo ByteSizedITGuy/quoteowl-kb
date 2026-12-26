@@ -47,7 +47,7 @@ A quote accepted while the connection is paused is still accepted, and its procu
 
 From version 1.22.58 an automatic push stopped by the pause is recorded, emailed to your site's administration email address and tried again by itself: after 5 minutes, then 30 minutes, 2 hours and 12 hours. It shows as **Pending Retry**. A push by hand is not tried again; click **Retry** when the pause is over.
 
-In earlier versions, including the stable release, this works only with the single invoice strategy. With split billing a push stopped by the pause leaves no row in the log and is not retried.
+In earlier versions, including the stable release, this works only with the single invoice strategy. With split billing a push stopped by the pause is not retried. From stable version 1.22.55 it leaves a **Failed** entry in the Syncro Push Log, marked as the one-time invoice. Before that it left no entry.
 
 ## Check the state
 
@@ -75,11 +75,15 @@ To resume at once, for example after you fixed the token:
 
 If the cause is not fixed, the connection pauses again after the next failures.
 
+Validating and saving the Syncro connection again also ends a pause.
+
 ## Common causes
 
 - Syncro is having an outage.
-- The API token was revoked or replaced in Syncro. Enter the new one. See [Connect QuoteOwl to Syncro]({{ "/docs/integrations/syncro-connect/" | relative_url }}).
+- The API token expired, or was deleted or replaced in Syncro. Enter a new one. See [Connect QuoteOwl to Syncro]({{ "/docs/integrations/syncro-connect/" | relative_url }}).
 - Your web server cannot reach Syncro.
+
+If you see "Nothing was sent to Syncro, because the saved Syncro subdomain is not valid", Syncro is not down. Enter the subdomain again under **Settings → Integrations**, validate and save.
 
 ## Related
 

@@ -55,7 +55,7 @@ Every field is explained in [Branding]({{ "/docs/getting-started/branding/" | re
 
 1. Enter your **Syncro Subdomain**. This is the first part of your Syncro address: for `your-company.syncromsp.com`, enter `your-company`.
 2. Paste your **Syncro API Key**.
-3. Click **Validate**. QuoteOwl tests the key against Syncro and lists the result for each area it needs under **Endpoint Validation**: Customers, Contacts and Products.
+3. Click **Validate**. QuoteOwl tests the key against Syncro and lists the result for each area it needs under **Endpoint Validation**: Customers, Contacts and customer details, and Products. It also warns you when the key can do more than QuoteOwl needs. For the permissions to give the key, see [What QuoteOwl does with Syncro]({{ "/docs/integrations/syncro-overview/" | relative_url }}).
 4. When everything passes you see **All permissions verified. Ready to save.** Click **Save & Continue**.
 
 If a test fails you see **Some permissions are missing. See details below.** Correct the key's permissions in Syncro, then click **Re-validate**.

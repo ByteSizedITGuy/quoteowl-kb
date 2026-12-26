@@ -33,13 +33,13 @@ Open the quote and scroll to **Activity** at the bottom. It appears once the quo
 
 ### Attachment downloads
 
-{% include beta.html since="1.22.55" %}
+{% include beta.html since="1.22.56" %}
 
 When the client downloads a file attached to the quote, the list shows **Client downloaded (file name)**. Downloads through the review link and by your own team are listed separately and marked as such.
 
 ### Long histories
 
-{% include beta.html since="1.22.55" %}
+{% include beta.html since="1.22.56" %}
 
 When a quote has a long history, click **Show earlier activity** at the foot of the list to load more. If loading fails, the entries already shown stay and the button reads **Try again**.
 

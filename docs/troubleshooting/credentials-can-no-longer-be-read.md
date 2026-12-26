@@ -29,7 +29,7 @@ Your saved license key and integration keys depend on your WordPress site's secu
 
 Security keys change when someone replaces them on purpose, and some managed hosts and security plugins change them automatically. Moving a site to a new server with a fresh configuration can have the same effect.
 
-Your quotes, clients, products and settings are not affected, and no QuoteOwl feature is switched off. Only the connections that depend on those credentials stop working until you re-enter them.
+Your quotes, clients, products and settings are still in QuoteOwl. The connections that depend on those credentials stop working until you re-enter them. The links you already sent to clients are affected too: see step 3.
 
 ## What to do
 
@@ -48,9 +48,9 @@ You will need the original values. Copy your license key from where you keep it,
 
 The notice can be closed with its **×**, but it comes back on the next page until every listed credential is re-entered. After you save the last one it clears, though it can take a few minutes.
 
-### 3. Deal with quotes that are already with clients
+### 3. Deal with links that are already with clients
 
-If you also see "QuoteOwl can no longer verify the signatures on your sealed quotes.", the same change of security keys has affected quotes you finalized earlier. The notice explains: quotes already with clients are still readable, but a client cannot accept one until it is issued again.
+If you also see "QuoteOwl can no longer verify the signatures on your sealed quotes.", the same change of security keys has affected quotes you finalized earlier. A client can still read such a quote at first, but cannot accept it. As soon as you finalize any new quote or new version, the client links and review links of the quotes finalized before the change stop opening. So deal with all open quotes in one go.
 
 For every quote you are still waiting on:
 
@@ -58,7 +58,9 @@ For every quote you are still waiting on:
 2. Click **Finalize & Generate Link** on the new version.
 3. Send the client the new link.
 
-Accepted quotes need no action.
+**Accepted quotes.** The quote and its acceptance stay in QuoteOwl, but the client's page stops opening in the same way. If an accepted quote is not in Syncro yet, do not push it. QuoteOwl can no longer confirm which options the client chose, so the push may be refused, or may bill the quote as it was offered. Bill it in Syncro by hand, from your own record of what was accepted.
+
+**Order tracker links.** Tracker links sent before the change stop opening, and sending the tracker email again sends the same link. [Contact support]({{ "/docs/troubleshooting/contact-support/" | relative_url }}).
 
 ### 4. Stop it happening again
 
@@ -67,9 +69,24 @@ Ask your host, or whoever manages your site's security plugin, whether your Word
 {: .note }
 If a notice says the security key "is missing", your site's configuration has lost it altogether. No new quote can be finalized until your host or site administrator restores it.
 
+## The sample security key notice
+
+From stable version 1.22.55 and beta version 1.22.63 you may see a different red notice:
+
+> QuoteOwl cannot protect the credentials saved on this site.
+
+**What it means.** WordPress comes with a sample text where your site's own security key should be. Your site still uses that sample, or a very short key. Until this is corrected, saved credentials are not properly protected.
+
+**What still works.** Your saved connections, and viewing, sending and accepting quotes.
+
+**What does not.** You cannot save new Syncro, ZohoSign or webhook credentials. You see "Not saved. This site uses the sample security key that comes with WordPress, or a very short one…"
+
+**What to do.** [Contact support]({{ "/docs/troubleshooting/contact-support/" | relative_url }}) before you change the key. Changing it has all the effects described on this page: every saved credential must be entered again, and links already with clients stop working. Do not send the key itself.
+
 ## Related
 
 - [The Syncro push failed or shows an error]({{ "/docs/troubleshooting/syncro-push-failed/" | relative_url }})
 - [Zoho Sign connection problems]({{ "/docs/troubleshooting/zoho-sign-connection-problems/" | relative_url }})
 - [Update problems]({{ "/docs/troubleshooting/update-problems/" | relative_url }})
+- [If your WordPress site was hacked]({{ "/docs/troubleshooting/site-was-hacked/" | relative_url }})
 - [Settings and administration]({{ "/docs/settings/" | relative_url }})

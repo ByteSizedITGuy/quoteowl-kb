@@ -22,9 +22,8 @@ QuoteOwl can email a client automatically while a quote is open. Used well, a re
 Reminders are also governed by your site-wide setting, **Enable automatic follow-up nudges**, and by **Maximum nudges per quote**.
 
 ### Archived and replaced quotes
-{% include beta.html since="1.22.55" %}
 
-From version 1.22.55 no reminder is sent for an archived quote or for a version that has been replaced by a later sent version. On the stable release, switch reminders off on a quote before you archive it or send its revision.
+No reminder is sent for an archived quote or for a version that has been replaced by a later sent version. You do not have to switch them off yourself.
 
 ## Etiquette
 

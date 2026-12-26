@@ -31,27 +31,56 @@ QuoteOwl never changes or deletes an existing customer or product in Syncro, and
 
 ## What access the Syncro API token needs
 
-Create an API token in Syncro with access to:
+Tokens are made in Syncro under **Admin > API > API Tokens**. Make one for QuoteOwl alone and give it only the permissions below. The names are Syncro's own.
 
-**Read**
+**Always needed. QuoteOwl tests these when you validate:**
 
-- Customers
-- Contacts
-- Products
-- Estimates
-- Invoices
+| Permission in Syncro | Used for |
+|---|---|
+| **Customers - List/Search** | Bringing in your clients |
+| **Customers - View Detail** | Reading a client's details. It also covers contacts |
+| **Products - List/Search** | Bringing in your product catalog |
 
-QuoteOwl tests these five when you connect, and it will not save the token unless all five pass.
+**Needed for the rest of QuoteOwl's work, not tested:**
 
-**Create and edit**
+| Permission in Syncro | Used for |
+|---|---|
+| **Customers - Create** | Adding a new client with **New client** |
+| **Invoices - Create** | Billing an accepted quote |
+| **Invoices - View Details** | Seeing whether an invoice is paid |
 
-- Create customers, if your team will use **New client** in QuoteOwl.
-- Create invoices.
-- Create estimates, add and edit their line items, and convert estimates to invoices, if you use estimates.
-- Create tickets, if you want tickets.
+**Only if you use them, not tested:**
+
+| Permission in Syncro | Give it when |
+|---|---|
+| **Estimates - Create, Edit and View Details** | Your settings create estimates, or you push a quote as an estimate by hand |
+| **Tickets - Create** | Your settings create tickets, or you push a quote as a ticket by hand |
 
 {: .important }
-The connection test checks reading only. A token that can read but cannot create passes the test and then fails when a quote is pushed. Give the token the create access for everything you plan to use.
+QuoteOwl cannot test the last two groups without using a real record in your Syncro account. A token that lacks one of them passes the test and then fails when that work is done, for example when a quote is pushed. Check them in Syncro yourself.
+
+### What not to give the token
+
+Leave every other permission off. QuoteOwl never needs:
+
+- scripts, assets, policies, RMM alerts or remote access;
+- credentials, documentation or Microsoft;
+- payments, refunds or reports;
+- management of API tokens;
+- permission to delete anything.
+
+A token with less access can do less harm if somebody gets hold of it.
+
+### Give the token an expiry date
+
+Set an expiry date on the token in Syncro, and put a reminder in your calendar a week or two before it. When a token expires, syncing and billing in Syncro stop until you enter a new one.
+
+{: .note }
+Syncro can also restrict API access to certain IP addresses. That setting applies to every integration in your Syncro account, not only to QuoteOwl. Before you use it, list everything that connects to your Syncro account, or something else may stop working. Follow Syncro's own instructions.
+
+### If your QuoteOwl is older
+
+Before stable version 1.22.55 and beta version 1.22.63, QuoteOwl would not save a token unless it could read five areas: Customers, Contacts, Products, Estimates and Invoices. Update QuoteOwl first, then narrow the token.
 
 ## Where each piece is documented
 

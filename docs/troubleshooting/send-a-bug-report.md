@@ -1,7 +1,7 @@
 ---
 title: How to send a bug report
 parent: Troubleshooting and FAQ
-nav_order: 23
+nav_order: 24
 group: help
 description: Use the built-in report tool to create a diagnostic file for QuoteOwl support, and know what the file contains and what it leaves out.
 ---

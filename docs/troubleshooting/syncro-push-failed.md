@@ -23,7 +23,7 @@ description: Find the reason an accepted quote did not reach Syncro, fix it, and
 2. Find the quote. Use the filters for status, type (**Invoice**, **Estimate**, **Ticket**) and trigger (**Manual**, **Auto**).
 3. Read the **Error** column. It holds the reason, including Syncro's own message when Syncro answered.
 
-If the **Push to Syncro** dialog showed only a general error with no details, the push log still has the full reason.
+If the **Push to Syncro** dialog showed only a general error with no details, the push log still has the full reason. From stable version 1.22.55 the dialog shows it too.
 
 ### Statuses from version 1.22.58
 {% include beta.html since="1.22.58" %}
@@ -47,9 +47,9 @@ Choose **Needs attention** in the status filter to see only what waits for you.
 |---|---|
 | **Success** | The record was created. **Syncro ID** shows which one. |
 | **Pending Retry** | QuoteOwl will try again by itself. Hover to see when. |
-| **Failed** | It did not work and no retry is scheduled. It waits for you. |
+| **Failed** | It did not work and no retry is scheduled, or its result is not known. Read the **Error** column. It waits for you. |
 | **Permanently Failed** | Every automatic retry was used up. |
-| **Cancelled** | Someone stopped the retries for this quote. |
+| **Cancelled** | Someone stopped the retries for this quote, or (from stable version 1.22.55) the bill was already in Syncro. |
 
 ## Why it happens, and what to do
 
@@ -64,12 +64,13 @@ To push by hand, open the accepted quote, click **Push to Syncro**, choose **Inv
 | You see | What to do |
 |---|---|
 | A message beginning "Syncro is not connected" | Go to **Settings → Integrations → Syncro Connection**. Enter your **Syncro Subdomain** and **Syncro API Key**, click **Validate**, then **Save**. |
-| "Invalid API key. Please verify your Syncro API key is correct." | The key was revoked, replaced or mistyped. Create or copy a key in Syncro, enter it, **Validate** and **Save**. |
+| "Syncro refused this token…" during **Validate**, or "The token is wrong or expired, or it does not have the permission for this" | The key has expired, was deleted or mistyped, or lacks a permission. Check it in Syncro under **Admin > API > API Tokens**. If you make a new one, enter it, **Validate** and **Save**. |
+| "Nothing was sent to Syncro, because the saved Syncro subdomain is not valid…" | Enter the **Syncro Subdomain** again under **Settings → Integrations → Syncro Connection**, **Validate** and **Save**. |
 | "Syncro credentials could not be decrypted" | The saved key can no longer be read. Enter it again. See [The "credentials can no longer be read" notice]({{ "/docs/troubleshooting/credentials-can-no-longer-be-read/" | relative_url }}). |
-| "Missing permission: …" during **Validate** | The key lacks read access to something QuoteOwl needs. Edit the key in Syncro and enable it. |
+| "Missing permission: …" during **Validate** | The key lacks the permission named in the message. Add it to the key in Syncro. |
 
 {: .important }
-**Validate** checks that the key can **read** customers, contacts and products. A push also needs the key to be allowed to **create** invoices, estimates and tickets, and to create customers if you add clients from QuoteOwl. If the push log shows a "Syncro API error" in which Syncro says the request is not authorised, edit the key in Syncro and allow those actions.
+**Validate** checks only that the key can **read** customers, contacts and products. A push also needs **Invoices - Create**, and the **Estimates** or **Tickets** permissions if you use those. If the push log shows that Syncro refused the request, compare the key with the list in [What QuoteOwl does with Syncro]({{ "/docs/integrations/syncro-overview/" | relative_url }}).
 
 ### The connection is paused
 
@@ -127,7 +128,10 @@ This section is for version 1.22.57 and earlier.
 {: .warning }
 A retry does not repair the earlier attempt. It pushes again. If the failed attempt already created something in Syncro, a retry creates a second one, and your client could be billed twice. Always look at the customer in Syncro before you retry.
 
-QuoteOwl retries by itself only when it knows Syncro did not act, for example when the connection failed before anything was sent. Those show as **Pending Retry**. When Syncro answered with an error, QuoteOwl does not retry by itself, because Syncro may have created part of the record. That entry stays **Failed** until you decide.
+{: .important }
+If an automatic push failed on your site before stable version 1.22.55 and somebody then pushed the quote by hand, look for a second invoice in Syncro. The automatic retry could bill the client again. From 1.22.55 QuoteOwl looks before each retry and sends nothing when the bill is already in Syncro.
+
+Only the **Single invoice** strategy is repeated automatically, never split billing. QuoteOwl retries by itself only when it knows Syncro did not act, for example when the connection failed before anything was sent. Those show as **Pending Retry**. When Syncro answered with an error, QuoteOwl does not retry by itself, because Syncro may have created part of the record. That entry stays **Failed** until you decide.
 
 1. Open the customer in Syncro. Look for an incomplete or empty invoice or estimate from the failed attempt and delete it.
 2. Fix the cause shown in the **Error** column.
@@ -137,6 +141,8 @@ QuoteOwl retries by itself only when it knows Syncro did not act, for example wh
    - The quote: **Push to Syncro**. If a push of that type already succeeded, the dialog warns "Pushing again will create a duplicate."
 
 QuoteOwl refuses a retry from the procurement order when an invoice is already linked to it: "This order already has a Syncro invoice linked." If you invoiced the work in Syncro by hand, do not retry. Link that invoice to the order instead. See [Payment status is not updating]({{ "/docs/troubleshooting/payment-status-not-updating/" | relative_url }}).
+
+If a push stopped part-way, the entry says that its result is not known. QuoteOwl does not repeat it. Check in Syncro whether the bill exists. If it does not, push again. QuoteOwl may refuse a new push of that quote for up to 30 minutes.
 
 To stop automatic retries for one quote, click **Cancel** on its row in the push log. That also sets the quote to **Auto-push: Skip**.
 

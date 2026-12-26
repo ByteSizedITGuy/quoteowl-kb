@@ -16,14 +16,18 @@ You do this once during the [setup wizard]({{ "/docs/getting-started/setup-wizar
 
 - You have the QuoteOwl **Admin** role.
 - You know your Syncro subdomain. For `your-company.syncromsp.com` it is `your-company`.
-- You have a Syncro API key. QuoteOwl needs read access to:
-  - **Customers**, to bring in the companies you quote for;
-  - **Contacts**, for contact details;
-  - **Products**, to import your catalog.
+- You have a Syncro API key (Syncro calls it a token). Make one in Syncro under **Admin > API > API Tokens** with these permissions:
 
-  These three are what QuoteOwl asks for and tests when you click **Validate**.
+| Permission in Syncro | Needed |
+|---|---|
+| **Customers - List/Search** and **Customers - View Detail** | Always. Tested when you click **Validate** |
+| **Products - List/Search** | Always. Tested when you click **Validate** |
+| **Customers - Create** | To add clients with **New client**. Not tested |
+| **Invoices - Create** and **Invoices - View Details** | To bill accepted quotes and follow payment. Not tested |
+| **Estimates - Create, Edit and View Details** | Only if you use estimates. Not tested |
+| **Tickets - Create** | Only if you use tickets. Not tested |
 
-  QuoteOwl also creates estimates, invoices and tickets in Syncro when an accepted quote is pushed, creates a customer when you use **New client**, and reads invoices to follow their payment status. The test does not check these. Give the key permission to create estimates, invoices, tickets and customers, and to read invoices, if you want those features.
+Leave everything else off, above all scripts, assets, policies and payments. The full list, and what to do on an older QuoteOwl version, is in [What QuoteOwl does with Syncro]({{ "/docs/integrations/syncro-overview/" | relative_url }}).
 
 ## Connect
 
@@ -31,7 +35,8 @@ You do this once during the [setup wizard]({{ "/docs/getting-started/setup-wizar
 2. In the **Syncro Connection** card, enter the **Syncro Subdomain**.
 3. Paste the **Syncro API Key**. Use the eye button to show what you pasted.
 4. Click **Validate**. Under **Endpoint Validation** QuoteOwl lists each area it tested, with a tick or a cross and a short message.
-5. When you see **All permissions verified. Ready to save.**, click **Save** (in the wizard, **Save & Continue**).
+5. If you see **This token can do more than QuoteOwl needs**, you can still save it, but a token with fewer permissions is safer. QuoteOwl cannot check whether a token can run scripts or change policies, so check that in Syncro yourself.
+6. When you see **All permissions verified. Ready to save.**, click **Save** (in the wizard, **Save & Continue**).
 
 You see **Syncro connected. Your data is encrypted at rest.** From then on the card shows **Syncro API key is configured** with a masked version of the key. The full key is never shown again.
 
@@ -95,7 +100,7 @@ When a synced product or customer no longer exists in Syncro, the **Dashboard** 
 ## Changing or removing the connection
 
 - **New key:** enter the subdomain and the new key in **Syncro Connection**, click **Validate**, then **Save**.
-- **Disconnect:** click **Disconnect**. QuoteOwl removes the saved key. Syncing and the push to Syncro stop until you connect again. Your existing quotes, clients and products stay.
+- **Disconnect:** click **Disconnect**. QuoteOwl removes the saved key. Syncing and the push to Syncro stop until you connect again. Your existing quotes, clients and products stay. The key itself keeps working until you delete it in Syncro, under **Admin > API > API Tokens**.
 
 {: .note }
 If you see **Syncro credentials could not be decrypted**, your WordPress security keys were changed and the saved key can no longer be read. Enter the API key again. See [Entering your license key]({{ "/docs/getting-started/license-key/" | relative_url }}) for the same situation with the license.

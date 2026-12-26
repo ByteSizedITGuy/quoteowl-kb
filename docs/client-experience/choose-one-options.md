@@ -57,16 +57,13 @@ To choose a different option, the client clicks its card. The details change to 
 An item inside the selected option can itself be optional or have an adjustable quantity. The option's price on its card updates as the client ticks items within it.
 
 ### How the selected option is marked
-{% include beta.html since="1.22.55" %}
-
-From version 1.22.55:
-
-- the selected card has a heavier frame, a filled check and the word **Selected**, and the details are marked **Your selection**;
-- the client can move between the options with the arrow keys;
-- the cards follow the group's card layout setting, one per row or two per row.
+{% include beta.html since="1.22.56" %}
 
 From version 1.22.56:
 
+- the selected card has a heavier frame, a filled check and the word **Selected**, and the details are marked **Your selection**;
+- the client can move between the options with the arrow keys;
+- the cards follow the group's card layout setting, one per row or two per row;
 - the group's header reads **Choose 1 of 3** (with the real number of options) in place of **Choose one option**;
 - the frame and check on the selected card are green;
 - the selected option's details open directly under its card, joined to it by one outline, and move to sit under the new card when the client chooses another;

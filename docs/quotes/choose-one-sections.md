@@ -81,7 +81,7 @@ Example: your "1-Year" option totals $1,000.00 a month and none of its items is 
 
 ### Selected marker and card layout
 
-{% include beta.html since="1.22.55" %}
+{% include beta.html since="1.22.56" %}
 
 - The selected option is marked with a check and the word **Selected**.
 - Option cards follow the card layout setting: two per row, or one per row.

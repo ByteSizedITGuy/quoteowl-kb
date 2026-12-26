@@ -62,9 +62,7 @@ The dialog shows the reason in a yellow box.
 
 #### Links that would not open for the client
 
-{% include beta.html since="1.22.55" %}
-
-On the beta channel QuoteOwl also refuses to email a link that would not open for the client:
+QuoteOwl also refuses to email a link that would not open for the client:
 
 | Message | What to do |
 |---|---|
@@ -72,7 +70,7 @@ On the beta channel QuoteOwl also refuses to email a link that would not open fo
 | "A later version of this quote … has been sent to the client, so this version's link no longer shows it. Send the later version instead." | Open the later version and send that one. |
 | "This quote has expired, so its link shows the client an expiry notice and no prices. Revise the quote and send the new version." | Click **Revise Quote**, finalize the new version and send it. |
 
-On the stable channel these quotes can still be emailed, but the client's link will show a notice instead of the quote. See [The client says the link does not work]({{ "/docs/troubleshooting/client-link-does-not-work/" | relative_url }}).
+See [The client says the link does not work]({{ "/docs/troubleshooting/client-link-does-not-work/" | relative_url }}).
 
 ### 4. The email was sent but landed in spam, or was dropped on the way
 
