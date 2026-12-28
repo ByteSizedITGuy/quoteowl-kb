@@ -1,7 +1,7 @@
 ---
 title: Branding
 parent: Getting started
-nav_order: 7
+nav_order: 8
 group: setup
 description: Set the company name, logos, accent colour and contact details that appear on your quotes, emails and order tracker.
 ---

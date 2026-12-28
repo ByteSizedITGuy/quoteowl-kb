@@ -1,7 +1,7 @@
 ---
 title: Caching, CDN and security plugins
 parent: Getting started
-nav_order: 9
+nav_order: 10
 group: setup
 description: Exclude QuoteOwl's client pages from caching and keep security plugins from blocking them.
 ---

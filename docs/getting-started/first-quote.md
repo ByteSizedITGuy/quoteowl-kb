@@ -1,7 +1,7 @@
 ---
 title: Your first quote, from start to accepted
 parent: Getting started
-nav_order: 12
+nav_order: 13
 group: live
 description: Build a quote, send it to a client, see it accepted and follow what QuoteOwl does next.
 ---

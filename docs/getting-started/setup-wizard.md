@@ -10,6 +10,8 @@ description: Complete the five steps of the QuoteOwl setup wizard and know which
 
 The first time you open QuoteOwl you see the setup wizard, headed **Welcome to QuoteOwl** and **Let's get you set up.** It has five steps, listed down the side with a progress line (**Step 1 of 5**).
 
+From beta version 1.22.65 a new site shows the Early Access Agreement before step 1. See [The Early Access Agreement]({{ "/docs/getting-started/early-access-agreement/" | relative_url }}).
+
 QuoteOwl keeps opening the wizard until steps 1, 2 and 3 are complete. Steps 4 and 5 are strongly recommended but do not hold you in the wizard.
 
 {: .important }
