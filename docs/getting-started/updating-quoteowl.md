@@ -75,9 +75,12 @@ The **Updates** card shows your **Current Channel**.
 1. Go to **QuoteOwl → Settings → System**.
 2. Under **Select Channel**, choose **Stable** or **Beta**.
 3. Click **Save Channel**. You see **Update channel saved successfully.**
-4. Click **Check Now** to see what the new channel offers.
+4. Click **Check Now** to see what the new channel offers. From version 1.22.64 QuoteOwl looks by itself when you save.
+5. If a new version is offered, install it from **Dashboard → Updates**.
 
 A channel marked **(not available on your license)** cannot be selected. If you want that channel, contact QuoteOwl support.
+
+When support has just enabled a channel for you, it can take up to an hour to reach your site. Then click **Check Now** and reload the page. Before version 1.22.64 it can take up to a day if you do not click **Check Now**.
 
 {: .warning }
 Moving from beta back to stable does not downgrade the plugin. Your site stays on the version it has until the stable channel has a release with a higher version number. When the site takes that release, features that were only in beta can disappear until they reach stable; your data stays. Do not install an older version by hand over a newer one.
