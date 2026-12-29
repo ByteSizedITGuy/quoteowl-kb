@@ -33,6 +33,15 @@ The row is for Admins. A Manager or Rep sees **Health check failed** in its plac
 | **Error** | The last sync failed, or the saved API key can no longer be read. Hover to see which. A count such as **(2 fails)** shows how many syncs failed in a row. | For a failed sync, check that Syncro is up and that your API key is still valid, then sync again. For a key that cannot be read, enter the Syncro connection again under **Settings → Integrations**. |
 | **Disconnected** | A key is saved, but QuoteOwl has no successful sync on record, for example because no sync has run yet. | Run a sync from the **Customer & Product Sync** panel and read the result. |
 
+#### New states on the beta channel
+
+{% include beta.html since="1.22.66" %}
+
+| It says | Meaning | What to do |
+|---|---|---|
+| **Sync overdue** | The last good sync is more than a day old. New customers and prices from Syncro may be missing. | Click **Sync customers & products now**. If it comes back, ask your web host whether WordPress scheduled tasks run on your site. |
+| **Not synced yet** | Syncro is connected, but no sync has finished yet. | Click **Sync customers & products now**. |
+
 ### Env
 
 **Compatible** means your server still meets QuoteOwl's [requirements]({{ "/docs/getting-started/requirements/" | relative_url }}). **Incompatible** means something changed on the server, for example the PHP version. Hover for the reason and contact your host.
@@ -77,7 +86,7 @@ A notice such as **2 products and 1 client removed from Syncro. Review and take 
 2. For each one, click **Archive** to keep it out of new quotes while keeping its history, or **Delete** to remove it.
 
 {: .tip }
-Prefer **Archive**. Old quotes still refer to these records.
+Prefer **Archive**. Old quotes still refer to these records. Look in Syncro first: before beta version 1.22.66 the notice could also list records that are still there. See [Records removed from Syncro]({{ "/docs/integrations/syncro-sync/" | relative_url }}#records-removed-from-syncro).
 
 ## Procurement Actions Needed
 
@@ -111,7 +120,9 @@ At the bottom of the Dashboard, this panel shows the state of the sync from Sync
 | **Failed** | The last sync failed. The panel shows the reason and the number of **Consecutive failures**. |
 | **Not connected** | Syncro is not connected. |
 
-It also shows **Last sync**, **Next scheduled**, and the number of **Products** and **Clients**. The panel's figures and its sync button work for Admins only.
+From beta version 1.22.66 the panel shows **Overdue** when the last good sync is more than a day old, with what to do.
+
+It also shows **Last sync** (from 1.22.66 **Last good sync**), **Next scheduled**, and the number of **Products** and **Clients**. The panel's figures and its sync button work for Admins only.
 
 ## When calls to Syncro are paused
 

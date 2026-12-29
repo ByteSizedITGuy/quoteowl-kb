@@ -53,7 +53,12 @@ Check the **Customer & Product Sync** box:
 | **Not connected** | Connect Syncro under **Settings → Integrations**. |
 | **Failed**, with **Consecutive failures** | Hover over the **Syncro** badge in **System Health** on the Dashboard to read the reason, then see [The Syncro push failed or shows an error]({{ "/docs/troubleshooting/syncro-push-failed/" | relative_url }}). |
 | **Never synced** | Click **Sync customers & products now**. |
+| **Overdue** (from beta version 1.22.66) | The last good sync is more than a day old. Click **Sync customers & products now**. If it comes back, ask your host to make sure WordPress's scheduled tasks run. |
 | **Last sync** is long ago and **Next scheduled** is in the past | Your site's scheduled tasks are not running. Ask your host to make sure WordPress's scheduled tasks run, and sync by hand meanwhile. |
+
+#### The sync says Running and never ends
+
+Before version 1.22.66, a sync that your server interrupted could stay on **Running** for good, and no new one started. Install version 1.22.66 or later, which is on the beta channel now. The sync then starts again by itself within four hours, or at once with **Sync customers & products now**.
 
 If Syncro could not be reached while you searched in a picker, a small grey note says so, for example "Syncro is temporarily unavailable after repeated failures. Try again in a few minutes." You can keep working with the records already in QuoteOwl.
 
@@ -63,7 +68,7 @@ If Syncro could not be reached while you searched in a picker, a small grey note
 
 To go back to Syncro's figures: click **Edit** on the product, then **Revert to Syncro prices**. From then on the product follows Syncro again.
 
-**The product is archived.** A sync does not update an archived product or client at all. Tick **Show archived** on the Products list and unarchive it.
+**The product is archived.** A sync does not update an archived product. Tick **Show archived** on the Products list and unarchive it.
 
 **The sync has not run since the change.** Run one, or wait for the next scheduled run.
 
@@ -84,10 +89,15 @@ There is no undo. To confirm you must type the phrase the dialog asks for. Use *
 
 QuoteOwl never deletes your records on its own. When it notices that a product or client no longer exists in Syncro, the Dashboard shows a box such as "2 products removed from Syncro. Review and take action."
 
+{: .important }
+Look in Syncro first. Before beta version 1.22.66 the box could also list records that are still in Syncro.
+
 1. Click **Review**.
 2. Click **Archive** to hide the record from new quotes while existing quotes keep it, or **Delete** to remove it.
 
-**Delete** is refused when quotes still use the record; the message tells you to archive it instead. Removals are checked less often than changes, so the box can take a day or so to appear after you delete something in Syncro.
+**Delete** is refused when quotes still use the record; the message tells you to archive it instead. Removals are checked less often than changes, so the box can take a day or so to appear after you delete something in Syncro. From version 1.22.66 it can take up to about two and a half days, because QuoteOwl checks twice.
+
+To remove a client that is not in the box, see [Archive, restore or delete a client]({{ "/docs/settings/clients/" | relative_url }}#archive-restore-or-delete-a-client).
 
 ### A quote still shows the old price or name
 

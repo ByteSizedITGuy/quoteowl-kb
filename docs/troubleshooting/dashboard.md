@@ -28,6 +28,8 @@ This yellow box appears only when products or clients that QuoteOwl synced earli
 1. Click **Review** to see the list under **Orphaned Products** and **Orphaned Clients**.
 2. For each record, click **Archive** to keep it in QuoteOwl but out of your pickers, or **Delete** to remove it.
 
+Look in Syncro before you archive or delete: before beta version 1.22.66 the box could also list records that are still there.
+
 Only QuoteOwl Admins see this box. See [Products or customers are missing or out of date after a sync]({{ "/docs/troubleshooting/products-or-customers-missing-after-sync/" | relative_url }}).
 
 ## Procurement
@@ -135,7 +137,9 @@ This box shows the state of the sync with Syncro. Only QuoteOwl Admins can use i
 | **Failed** | The last sync failed. |
 | **Not connected** | Syncro is not connected. The box links to **Settings → Integrations**. |
 
-Below the badge you see **Last sync**, **Next scheduled**, the number of **Products** and **Clients**, and **Consecutive failures** when there are any. Click **Sync customers & products now** to run a sync straight away.
+From beta version 1.22.66 the badge reads **Overdue** when the last good sync is more than a day old, and the box says what to do.
+
+Below the badge you see **Last sync** (from 1.22.66 **Last good sync**), **Next scheduled**, the number of **Products** and **Clients**, and **Consecutive failures** when there are any. Click **Sync customers & products now** to run a sync straight away.
 
 ## The Getting Started banner
 

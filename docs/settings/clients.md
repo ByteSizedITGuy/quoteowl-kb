@@ -3,7 +3,7 @@ title: Clients
 parent: Settings and administration
 nav_order: 13
 group: data
-description: Find a client, add a new one, upload their logo, see their quote history and mark a client as a reseller.
+description: Find a client, add a new one, upload their logo, see their quote history, archive a client and mark a client as a reseller.
 ---
 
 # Clients
@@ -91,6 +91,46 @@ Use this if another company sells your services to its own customers and you bil
 A client marked as a reseller can then be chosen as the reseller on a reseller quote (**Create Reseller Quote** on the **Quotes** page). The reseller's buy price is never shown to the end customer. See [Building and sending quotes]({{ "/docs/quotes/" | relative_url }}).
 
 The reseller settings are kept in QuoteOwl only. A sync from Syncro does not change them.
+
+## Archive, restore or delete a client
+
+{% include beta.html since="1.22.66" %}
+
+Use this for clients you no longer quote for. It needs the **Admin** role. Nothing you do here changes the customer in Syncro.
+
+The **Clients** page has two tabs, **Active** and **Archived**.
+
+### Archive a client
+
+1. On the **Active** tab, click the **Archive** button at the end of the client's row. You can also open the row and click **Archive client**.
+2. Read the question. It tells you if the client still has open quotes.
+3. Click **Archive client**.
+
+The client moves to the **Archived** tab, and nobody can choose it for a new quote or order. A quote cannot be cloned for it or moved to it either. Existing quotes, client links, orders and billing keep working. An open quote can still be accepted, and you can still revise it.
+
+A sync keeps the name, email, phone and address of an archived client up to date. The client stays archived.
+
+**What your client sees:** nothing changes for them.
+
+### Restore a client
+
+On the **Archived** tab, click **Restore** at the end of the row. The client is back on the **Active** tab and can be chosen for new quotes and orders.
+
+### Delete a client
+
+You can delete an archived client only when it has no quotes, orders or order trackers, archived ones included. If it has some, QuoteOwl says what is still there, and the client can stay archived.
+
+1. On the **Archived** tab, click **Delete** at the end of the row.
+2. Read the question, then click **Delete client**.
+
+This removes the client and its logo from QuoteOwl, and cannot be undone. A reseller also loses its reseller setting and discount.
+
+{: .important }
+If the customer is still in Syncro, a later sync brings the client back to the **Active** tab. To keep it away, delete the customer in Syncro first, or leave the client archived.
+
+### The Not in Syncro label
+
+A client marked **Not in Syncro** was missing from Syncro when QuoteOwl last read the full customer list. It is not offered for new quotes until a sync finds it in Syncro again. Its existing quotes stay.
 
 ## When a client is removed in Syncro
 

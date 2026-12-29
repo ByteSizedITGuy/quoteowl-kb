@@ -25,6 +25,8 @@ The customer is brought in and selected on the quote.
 
 Some rows show **Use** in place of **Import**. That customer is already in QuoteOwl and your search words simply did not find it. **Use** selects it.
 
+From beta version 1.22.66, a customer whose client is archived in QuoteOwl is marked as such. An administrator can click **Restore** there to bring the client back and use it; other people see that an administrator can restore it.
+
 If the customer is not in Syncro either, you see "No match in Syncro either." Click **New client** to create them. See [Create a customer in Syncro from QuoteOwl]({{ "/docs/integrations/syncro-create-customer/" | relative_url }}).
 
 ## Import a product

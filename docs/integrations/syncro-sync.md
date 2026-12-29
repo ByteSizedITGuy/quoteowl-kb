@@ -34,10 +34,21 @@ You can also start a sync from:
 - The **Customer & Product Sync** box on the dashboard.
 - The **Sync customers from Syncro** button on the **Clients** page. Despite its name it syncs products too.
 
-The **Customer & Product Sync** card in Settings and the box on the dashboard show **Last sync** and **Next scheduled**.
+The **Customer & Product Sync** card in Settings and the box on the dashboard show **Last sync** and **Next scheduled**. From beta version 1.22.66 the first one reads **Last good sync**: the last sync that worked, not the last attempt.
 
 {: .note }
 The customer and product counts shown are the number of records the last run handled, not the size of your catalog. After a run that only fetched changes they can be small, even zero.
+
+## When a sync is interrupted or overdue
+
+{% include beta.html since="1.22.66" %}
+
+- **Interrupted.** If your server stops a sync part way, QuoteOwl continues it by itself within about ten minutes, from where it stopped.
+- **Overdue.** When the last good sync is more than a day old, the card says **Overdue**. What changed in Syncro since then may be missing in QuoteOwl. Click **Sync customers & products now**. If the message comes back, ask your web host whether WordPress scheduled tasks run on your site.
+- **Stopping at the same place.** If a sync keeps stopping at the same point, QuoteOwl says where, and starts over once a day. Your server most likely ran out of memory or time: ask your web host to raise the limit, then sync again.
+- **One list refused.** If Syncro refuses either the customers or the products, the other list is still updated, and the message says which one was not.
+
+The first sync after you install version 1.22.66 reads everything from Syncro once. On a large catalog that takes a few minutes. You can go on working.
 
 ## What a sync brings in
 
@@ -83,7 +94,7 @@ On every product and customer that is not archived, a sync replaces the fields l
 - The reseller setting and reseller discount
 
 {: .note }
-An archived product or client is not updated by a sync at all.
+An archived product or client is not updated by a sync at all. From beta version 1.22.66 an archived client is: its name, email, phone and address follow Syncro, and it stays archived.
 
 ## Your own cost and price
 
@@ -123,6 +134,23 @@ This replaces every product's cost and price with the last figures Syncro sent. 
 When a product or customer no longer exists in Syncro, the dashboard shows "N products and N clients removed from Syncro. Review and take action." Click **Review**, then choose **Archive** or **Delete** for each record.
 
 Nothing is removed for you. Because removals are only detected on a run that fetches everything, a deletion in Syncro can take a day or more to appear here.
+
+{: .important }
+Before beta version 1.22.66 this notice could also list records that are still in Syncro, for example after an interrupted sync. Look in Syncro before you archive or delete anything from it.
+
+### How removals are recognised from version 1.22.66
+
+{% include beta.html since="1.22.66" %}
+
+- A record counts as removed only when two full lists in a row from Syncro lack it. That takes up to about two and a half days.
+- When an unusual number of records is missing at once, QuoteOwl changes nothing and asks you to look in Syncro first. If they are still there, check your token under **Settings → Integrations**. If they are really gone, click **Mark … as removed**, then **Mark as removed**. A record that Syncro sends again comes back by itself.
+- QuoteOwl asks before it archives or deletes a client from the notice. See [Clients]({{ "/docs/settings/clients/" | relative_url }}).
+
+**If you archived or deleted records from the notice in an earlier version:**
+
+- A client you archived stays archived. Restore it on the **Archived** tab of the **Clients** page.
+- A product you archived that is still in Syncro comes back by itself with the next sync.
+- A product or client you deleted that is still in Syncro comes back as a new record. Enter its own settings again: a product's billing type, your own prices and vendor details, or a client's logo and reseller settings.
 
 ## If Syncro is not connected
 

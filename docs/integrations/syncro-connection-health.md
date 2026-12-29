@@ -20,6 +20,8 @@ The **System Health** row on the dashboard has a **Syncro** pill. Hover over it 
 | **Not configured** | No Syncro token has been entered. |
 | **Error** | The last sync failed, or the stored token can no longer be read. The hover text says which. |
 | **Disconnected** | A token is saved but no sync has completed yet. Run a sync. |
+| **Not synced yet** | The same, from beta version 1.22.66. |
+| **Sync overdue** | From beta version 1.22.66: the last good sync is more than a day old. Run a sync. |
 
 ![Dashboard with Syncro: Connected outlined in the System Health row]({{ "/assets/images/screenshots/integrations/syncro-connection-health/01-syncro-pill.png" | relative_url }}){: width="2720" height="1635" loading="lazy" }
 *The Syncro indicator in the System Health row shows the state of the connection.*

@@ -57,7 +57,7 @@ If you connected from Settings instead:
 2. Click **Sync customers & products now**.
 3. Wait for the message, for example **Synced 42 customers and 310 products.**
 
-The card shows **Last sync**, **Next scheduled**, and how many **Customers** and **Products** QuoteOwl holds.
+The card shows **Last sync** (from beta version 1.22.66 **Last good sync**), **Next scheduled**, and how many **Customers** and **Products** QuoteOwl holds.
 
 ## How syncing works after that
 
@@ -99,7 +99,7 @@ If a product shows a price of $0.00 after a sync, open it in Syncro and check th
 
 ## When something is removed in Syncro
 
-When a synced product or customer no longer exists in Syncro, the **Dashboard** shows a notice such as **2 products and 1 client removed from Syncro. Review and take action.** Click **Review** to see them.
+When a synced product or customer no longer exists in Syncro, the **Dashboard** shows a notice such as **2 products and 1 client removed from Syncro. Review and take action.** Click **Review** to see them. Look in Syncro before you archive or delete one. See [Records removed from Syncro]({{ "/docs/integrations/syncro-sync/" | relative_url }}#records-removed-from-syncro).
 
 ## The connection status
 

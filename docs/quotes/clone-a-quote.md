@@ -21,6 +21,8 @@ Cloning copies a quote into a brand-new draft. The copy is a separate quote with
 
 A revision takes over the original's client link. A clone never does.
 
+From beta version 1.22.66 a quote cannot be cloned for an archived client or reseller. Restore the client first, or revise the quote. See [Clients]({{ "/docs/settings/clients/" | relative_url }}).
+
 ## Clone a quote
 
 1. Open the quote. It can be in any status, including accepted.
