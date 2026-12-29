@@ -12,6 +12,10 @@ The client quote page is a single web page that holds the whole quote: who it is
 
 What appears depends on what you put in the quote. A part that has nothing to show is left out, so a simple quote gives a short page.
 
+![Client quote page with header, progress rail, item cards, totals and the price panel]({{ "/assets/images/screenshots/client-experience/quote-page-tour/01-client-page.png" | relative_url }})
+*The page your client opens.*
+{: .qo-shot }
+
 ## The header
 
 The band across the top shows:
@@ -66,6 +70,10 @@ From top to bottom the client reads:
 11. **Terms & Conditions**, as a fold-out, when your terms are set to be shown on the page.
 12. **The footer**: your company name, email address, phone number and address.
 
+![Next Steps section with totals, the agreement box and Accept This Proposal]({{ "/assets/images/screenshots/client-experience/quote-page-tour/04-next-steps.png" | relative_url }})
+*Next Steps is where the client accepts.*
+{: .qo-shot }
+
 {: .note }
 A quote with no sections is grouped for the client into **One-Time** and **Monthly Recurring** items.
 
@@ -91,6 +99,10 @@ A card can also carry these markers:
 | **Credit** | The item is a credit and reduces the total. |
 
 The client can click an ordinary item card to open a small window with the item's **Quantity**, **Unit Price**, **Discount** and **Line Total**. It closes with the X, a click outside it or the Escape key.
+
+![Managed IT window with quantity 12, $155.00 a month each and a line total of $1,860.00]({{ "/assets/images/screenshots/client-experience/quote-page-tour/02-item-details-window.png" | relative_url }})
+*Clicking an item shows how its price adds up.*
+{: .qo-shot }
 
 ### Parts in the beta release channel
 {% include beta.html since="1.22.56" %}
@@ -120,6 +132,10 @@ On a computer a panel on the right stays in view while the client scrolls. It ho
 
 Every figure in the panel changes at once when the client changes a choice.
 
+![Financials breakdown window with one-time, monthly and first month totals]({{ "/assets/images/screenshots/client-experience/quote-page-tour/03-financials-breakdown.png" | relative_url }})
+*Financials breakdown splits one-time and monthly costs.*
+{: .qo-shot }
+
 ## On a phone
 
 On a phone or a narrow window the rail and the side panel are not shown. Instead:
@@ -129,6 +145,14 @@ On a phone or a narrow window the rail and the side panel are not shown. Instead
 - a bar stays at the bottom of the screen with the headline figure, a **View Summary** button and an **Accept Proposal** button.
 
 **View Summary** slides up a panel titled **Investment Summary** with the totals rows of the side panel: **One-Time**, **Monthly Recurring**, **Discount Savings**, the headline figure, **Estimated vendor cost** and the item count. It has no **Project Total** row and no **Financials breakdown** button. The client closes it with the X.
+
+![Quote page at phone width with section buttons and a bottom bar]({{ "/assets/images/screenshots/client-experience/quote-page-tour/05-on-a-phone.png" | relative_url }})
+*On a phone the totals move to a bar at the bottom.*
+{: .qo-shot }
+
+![Investment Summary panel open over the quote page on a phone]({{ "/assets/images/screenshots/client-experience/quote-page-tour/06-phone-investment-summary.png" | relative_url }})
+*View Summary opens the totals.*
+{: .qo-shot }
 
 ## Related
 

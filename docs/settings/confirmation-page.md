@@ -24,6 +24,10 @@ You have the QuoteOwl **Admin** role.
 6. Check the preview at the bottom of the card. It fills the variables with sample values.
 7. Click **Save Settings**. You see **Confirmation settings saved successfully.**
 
+![Confirmation Page card filled in with a heading, message and button]({{ "/assets/images/screenshots/settings/confirmation-page/01-confirmation-page-card.png" | relative_url }})
+*Set the heading, message and button your client sees after accepting.*
+{: .qo-shot }
+
 ## Variables you can use
 
 Type these exactly, with single curly brackets, in the heading or the message. QuoteOwl replaces them for each client.
@@ -36,6 +40,10 @@ Type these exactly, with single curly brackets, in the heading or the message. Q
 
 {: .note }
 `{companyName}` is your own company, not the client's. "Thank you, `{companyName}`!" would thank yourself.
+
+![Template variables, a preview reading Thank you, John Smith! and the Save Settings button]({{ "/assets/images/screenshots/settings/confirmation-page/02-variables-and-preview.png" | relative_url }})
+*Check the preview, then save.*
+{: .qo-shot }
 
 ## What your client sees
 

@@ -26,6 +26,10 @@ When a client accepts a quote, QuoteOwl emails your team. This article covers wh
 2. In **Also notify**, type one email address per line. You can list up to 20.
 3. Click **Save**. You see **Saved.**
 
+![Acceptance Notifications card with one example address in the Also notify box and a Save button]({{ "/assets/images/screenshots/settings/notifications/01-acceptance-notifications.png" | relative_url }})
+*Add anyone else who should hear about an accepted quote.*
+{: .qo-shot }
+
 Typical entries: a shared sales mailbox, your service desk or onboarding team, and the person who raises invoices.
 
 {: .tip }

@@ -64,6 +64,10 @@ You need the QuoteOwl **Admin** role.
 
 **Recent State Changes** lists the last changes and what caused each one.
 
+![Circuit Breaker Status card showing Normal and 0 consecutive failures]({{ "/assets/images/screenshots/integrations/syncro-connection-health/01-circuit-breaker-status.png" | relative_url }})
+*Normal means Syncro is answering.*
+{: .qo-shot }
+
 ## Reset it
 
 Wait if you can. The connection recovers by itself once Syncro answers again.

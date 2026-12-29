@@ -25,6 +25,10 @@ Automatic push is off until you switch it on.
 3. Choose a **Push Strategy** (see below).
 4. Click **Save Settings**.
 
+![Syncro Automation card with automatic push on, Create Invoice ticked and Split billing chosen]({{ "/assets/images/screenshots/after-acceptance/push-to-syncro/01-syncro-automation-card.png" | relative_url }})
+*Choose what QuoteOwl creates in Syncro, and how.*
+{: .qo-shot }
+
 From then on every accepted quote is billed in Syncro in the background, shortly after acceptance.
 
 ## Choose a push strategy

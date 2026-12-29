@@ -1003,6 +1003,22 @@ html.qo-js .qo-nav-group:not(.is-open) > .qo-nav-items {
     border-radius: 8px;
   }
 
+  // A picture of the screen, with its caption on the next line.
+  .qo-shot {
+    margin: 1.25rem 0 1.75rem;
+
+    img {
+      display: block;
+      max-width: 100%;
+      height: auto;
+      margin-bottom: 0.5rem;
+    }
+
+    em {
+      font-size: 0.875rem;
+    }
+  }
+
   kbd {
     display: inline-block;
     padding: 0.05em 0.4em;

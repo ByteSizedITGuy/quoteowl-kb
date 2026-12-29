@@ -62,6 +62,10 @@ The **Cost Summary defaults for new quotes** card sets what a new quote shows ne
    - **Show the share (%)**
 2. Click **Save**. You see **Saved. New quotes start with these; existing quotes keep their own.**
 
+![Cost Summary defaults card with Show the dollar amount and Show the share ticked]({{ "/assets/images/screenshots/settings/cost-summary-settings/01-defaults-for-new-quotes.png" | relative_url }})
+*Choose what new quotes show next to each category.*
+{: .qo-shot }
+
 Both start ticked. With both off, the client sees only the category names. The headline figure and the unit prices always show.
 
 Each quote can change this in the builder. Changing the default does not affect quotes that already exist.

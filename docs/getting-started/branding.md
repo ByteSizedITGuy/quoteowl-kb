@@ -19,6 +19,10 @@ Branding is what makes a quote look like it came from your company: your name, y
 
 Go to **QuoteOwl → Settings**. On the **General** tab, find the **MSP Branding** card. A **Live Preview** on the right changes as you type.
 
+![MSP Branding card with company name, logo uploads and a Live Preview of a quote]({{ "/assets/images/screenshots/getting-started/branding/01-msp-branding-card.png" | relative_url }})
+*Your name, logo and contact details, with a live preview.*
+{: .qo-shot }
+
 ## The fields
 
 ### Company Name
@@ -57,6 +61,10 @@ Optional. These are shown to the client so they know how to reach you. The email
 ## Save
 
 Click **Save Branding** (in the wizard, **Save & Continue**). You see **Branding settings saved.**
+
+![Contact phone and address with the Save Branding button]({{ "/assets/images/screenshots/getting-started/branding/02-contact-details-and-save.png" | relative_url }})
+*Add your contact details, then save.*
+{: .qo-shot }
 
 ## What your client sees
 

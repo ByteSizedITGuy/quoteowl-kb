@@ -28,6 +28,10 @@ Go to **QuoteOwl → Products**. The heading shows how many products have been s
 
 The list shows 25 products per page.
 
+![Products page searched for firewall, showing cost, price, margin and billing for three products]({{ "/assets/images/screenshots/settings/products-and-catalog/01-search-products.png" | relative_url }})
+*Search the catalog, or filter it by category and billing.*
+{: .qo-shot }
+
 ### What the columns mean
 
 | Column | Meaning |
@@ -50,6 +54,10 @@ When a product's cost or price has been changed in QuoteOwl, the figure from Syn
 1. Click the edit button on the product's row. The **Edit Product** window opens.
 2. Change what you need (each field is described below).
 3. Click **Save**.
+
+![Edit Product window for a small business firewall costing $650 and priced at $899]({{ "/assets/images/screenshots/settings/products-and-catalog/02-edit-product-window.png" | relative_url }})
+*Change the cost, price and billing type.*
+{: .qo-shot }
 
 ### Cost and Price
 
@@ -88,6 +96,10 @@ What the product's price is made of, as shares of the price across your [Cost Su
 - **Unit label** is the wording shown, such as "Per person". Leave it blank to use the product name.
 
 A breakdown you add to a product later does not change lines already on quotes.
+
+![Cost Summary breakdown with Labor & Support at 60%, Security 25%, Backup & Recovery 10% and training 5%]({{ "/assets/images/screenshots/settings/products-and-catalog/03-cost-summary-breakdown.png" | relative_url }})
+*Split the price into the categories a Cost Summary shows.*
+{: .qo-shot }
 
 ### Procurement vendor
 

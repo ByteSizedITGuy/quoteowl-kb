@@ -24,6 +24,10 @@ A webhook is a message QuoteOwl sends to a web address of yours when a quote is 
 5. Click the eye icon to reveal the secret and copy it into your receiver now.
 6. Click **Save Settings**.
 
+![Webhooks card switched on with an example URL and the Generate button]({{ "/assets/images/screenshots/integrations/webhooks/01-enable-webhooks.png" | relative_url }})
+*Tick Enable webhooks, add your URL and a signing secret, then save.*
+{: .qo-shot }
+
 {: .warning }
 Copy the secret before you save. After saving it is never shown again. If you lose it, enter a new one, save, and update your receiver.
 

@@ -37,6 +37,10 @@ So turning the feature on does not, by itself, email anybody. You choose quote b
 4. Optionally write your own **Email Subject** (up to 200 characters) and **Email Body** (up to 2,000 characters). Leave them empty to use QuoteOwl's standard wording.
 5. Click **Save Settings**. You see **Nudge settings saved successfully.**
 
+![Follow-Up Nudges card, enabled, with 3 and 7 day gaps and a limit of 3]({{ "/assets/images/screenshots/settings/follow-up-reminders/01-turn-on-and-set-timing.png" | relative_url }})
+*Turn reminders on and set the timing.*
+{: .qo-shot }
+
 ### How the timing works
 
 The number of days is a gap between one contact and the next. The first reminder waits that many days after the quote was sent (or opened). Every later reminder waits the same number of days after the previous reminder.
@@ -56,6 +60,10 @@ Type these exactly, with single curly brackets, in the subject or the body.
 
 {: .note }
 The reminder email always has a button that opens the quote, whether or not your text includes `{magicLink}`.
+
+![Reminder email subject and body, the template variables and Save Settings]({{ "/assets/images/screenshots/settings/follow-up-reminders/02-reminder-email.png" | relative_url }})
+*Write the email or keep the standard wording.*
+{: .qo-shot }
 
 ## Turn reminders on for a quote
 
@@ -88,6 +96,10 @@ A reminder that has gone out is never sent twice. A reminder that failed to send
 1. On **Settings → Quotes**, find the **Follow-Up History** card.
 2. Click **Run follow-ups now**.
 3. Read the confirmation and click **Send due follow-ups**.
+
+![Follow-Up History card with the Run follow-ups now button and no reminders sent yet]({{ "/assets/images/screenshots/settings/follow-up-reminders/03-follow-up-history.png" | relative_url }})
+*Run the daily check early, and see what has been sent.*
+{: .qo-shot }
 
 This runs the same check as the daily schedule, immediately, and emails every client whose quote has a reminder due right now. It cannot be undone.
 

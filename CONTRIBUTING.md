@@ -75,7 +75,21 @@ Do not document features that are switched off, unreleased or only planned.
 - Plain words, short sentences, second person ("you"). No marketing language.
 - Callouts (Just the Docs syntax): a line `{: .note }`, `{: .tip }`, `{: .warning }` or `{: .important }` directly above the paragraph.
 - Link to other articles with `[text]({{ "/docs/quotes/optional-items/" | relative_url }})`.
-- No screenshots yet. Do not reference images that do not exist.
+- Screenshots: see the next section.
+
+## Screenshots
+
+- File: `assets/images/screenshots/<section>/<article>/<NN-what-it-shows>.png`, lowercase, at most 1360 px wide and 300 KB, cropped to the part the step describes. No metadata in the file.
+- In the article, after the steps it belongs to, with empty lines around it:
+
+  ```
+  ![What the picture shows, for people who cannot see it]({{ "/assets/images/screenshots/settings/clients/01-find-a-client.png" | relative_url }})
+  *One sentence that says what to do or notice.*
+  {: .qo-shot }
+  ```
+
+- Take pictures on a demo site with invented clients. Look at every picture at full size before it goes in: no real names, email or IP addresses, domains, Syncro subdomains, keys, quote links, file paths, server settings, or notices of other plugins. The rules under "What never goes in" count for pictures too.
+- The steps must make sense without the picture. When a screen changes, retake the picture or take it out.
 
 ## What never goes in
 

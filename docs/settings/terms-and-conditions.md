@@ -31,6 +31,14 @@ You can require clients to agree to your terms and conditions when they accept a
    - **Custom Text:** write or paste the terms in **Terms & Conditions Content**. The editor supports bold, italics, headings, links, lists and quotes. The limit is 100 KB of text.
 4. Click **Save Settings**. You see **Terms & Conditions settings saved successfully.**
 
+![Terms & Conditions card set to External URL with an example link]({{ "/assets/images/screenshots/settings/terms-and-conditions/01-external-url.png" | relative_url }})
+*Link to terms you already host.*
+{: .qo-shot }
+
+![Terms & Conditions card set to Custom Text with three sample sentences in the editor]({{ "/assets/images/screenshots/settings/terms-and-conditions/02-custom-text.png" | relative_url }})
+*Or write your terms here, and clients read them on the quote.*
+{: .qo-shot }
+
 ## What your client sees
 
 - **None:** the agreement box reads "I have reviewed and agree to accept this proposal."

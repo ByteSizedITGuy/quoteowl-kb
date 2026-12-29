@@ -45,6 +45,10 @@ How a quote presents what the client pays.
 
 This changes the display only. Invoicing is the same either way. Each quote can choose differently in the builder. Changing the default does not affect quotes already sent.
 
+![Quote Validity card set to 30 days above the Totals Shown to the Client card]({{ "/assets/images/screenshots/settings/quote-defaults/01-quote-validity-and-totals-shown.png" | relative_url }})
+*Choose how long quotes stay valid and how totals are shown.*
+{: .qo-shot }
+
 ## Discount Savings Shown to the Client
 
 How a new quote shows what the client saves through discounts. Choose under **Default for new quotes**:
@@ -65,6 +69,10 @@ How a new quote lays out its item cards on a wide screen. Choose under **Default
 
 On a phone, and on paper, every card is full width either way. Each quote, and each section within a quote, can change this in the builder until the quote is sent. New quotes start with the default; existing quotes keep their own setting.
 
+![Discount Savings card and Item Cards card, each with a default for new quotes]({{ "/assets/images/screenshots/settings/quote-defaults/02-discount-savings-and-item-cards.png" | relative_url }})
+*Choose how savings and item cards look on new quotes.*
+{: .qo-shot }
+
 ## Quote Attachments
 
 {% include beta.html since="1.22.56" %}
@@ -79,6 +87,10 @@ How large the files attached to a quote may be. A quote can carry up to 5 files.
 1. Enter whole numbers of megabytes. The per-quote total cannot be smaller than the per-file limit.
 2. Click **Save**.
 
+![Quote Attachments card with a 10 MB file limit and 25 MB per quote]({{ "/assets/images/screenshots/settings/quote-defaults/03-quote-attachments.png" | relative_url }})
+*Set how large attached files can be.*
+{: .qo-shot }
+
 - A changed limit applies to the next upload. Files already attached stay.
 - If your server accepts smaller uploads than the per-file limit you set, the card says so. Larger files are then refused by the server before QuoteOwl sees them; ask your host to raise the upload limit.
 - The card also explains how attached files are kept private on your server. If it shows a step for your web server, follow it.
@@ -92,6 +104,10 @@ A short note shown under the totals when a quote has both one-time and monthly c
 1. In the **Note Under Totals** card, type the note in **Default note** (up to 500 characters).
 2. Click **Save**.
 
+![Note Under Totals card with a default note about recurring charges]({{ "/assets/images/screenshots/settings/quote-defaults/04-note-under-totals.png" | relative_url }})
+*The note clients see under the totals.*
+{: .qo-shot }
+
 Leave it blank to show no note. Each quote can use its own wording instead. Changing the default does not affect quotes already sent.
 
 ## Security Defaults: the view limit
@@ -100,6 +116,10 @@ A view limit is the number of times a quote's client link can be opened. Once th
 
 1. In the **Security Defaults** card, enter a number in **Default View Limit**, or click a preset: **Unlimited**, **10**, **25** or **50**.
 2. Click **Save Settings**.
+
+![Security Defaults card with the Default View Limit set to Unlimited]({{ "/assets/images/screenshots/settings/quote-defaults/05-security-defaults.png" | relative_url }})
+*Limit how many times a new quote can be opened, or leave it unlimited.*
+{: .qo-shot }
 
 Set **0** or **Unlimited** for no limit. New quotes start with this limit. The limit of a single quote can be changed in the builder, where you can also set a viewer password for that quote.
 

@@ -78,11 +78,19 @@ When a quote is revised, the new version still belongs to the person who created
 
 ## Add a team member
 
+![Team Management card with the Add User button and the columns of the team table]({{ "/assets/images/screenshots/settings/team-and-roles/01-team-tab-add-user.png" | relative_url }})
+*Open Settings, Team and click Add User.*
+{: .qo-shot }
+
 1. Go to **QuoteOwl → Settings → Team**.
 2. Click **Add User**.
 3. In **Add Team Member**, choose the **Role**.
 4. Type at least three characters of the person's name or email in **Search WordPress Users** and click **Search**. Users who already have a QuoteOwl role are not listed.
 5. Click the person in the results. You see **User added to team**.
+
+![Add Team Member window with the role set to Rep and a user search box]({{ "/assets/images/screenshots/settings/team-and-roles/02-add-team-member-window.png" | relative_url }})
+*Choose a role, then search for the WordPress user.*
+{: .qo-shot }
 
 A new Rep or Manager starts with all three permissions off.
 

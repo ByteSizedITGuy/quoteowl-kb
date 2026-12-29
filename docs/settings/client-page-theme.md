@@ -27,6 +27,10 @@ You have the QuoteOwl **Admin** role.
 
 3. Click **Save**. You see **Saved.**
 
+![Client page theme card with Light, Dark and Match the client’s device]({{ "/assets/images/screenshots/settings/client-page-theme/01-client-page-theme-card.png" | relative_url }})
+*Pick light, dark or match the device.*
+{: .qo-shot }
+
 The setting takes effect immediately on every client page, including quotes already sent.
 
 ## What your client sees

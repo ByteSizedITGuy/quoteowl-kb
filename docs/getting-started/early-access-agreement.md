@@ -25,6 +25,10 @@ The agreement asks you to confirm two things. Do them first:
 
 You need the QuoteOwl **Admin** role.
 
+![Yellow notice saying new quotes are paused until you accept the early access agreement, with a Read and accept button]({{ "/assets/images/screenshots/getting-started/early-access-agreement/01-read-and-accept-notice.png" | relative_url }})
+*Click Read and accept in the notice at the top of QuoteOwl.*
+{: .qo-shot }
+
 1. On a new site, the agreement opens before the first step of setup. On a site that already uses QuoteOwl, click **Read and accept** in the notice at the top of any QuoteOwl page.
 2. Read the text. It is longer than the box it is shown in: scroll in the box, or open it in a new tab. You can print it.
 3. Type **Your full name**. **Your title** is optional.

@@ -23,6 +23,10 @@ QuoteOwl does not take payments. It can show a button on the client's order trac
 4. Optional: type the button's wording in **Button text**. Left blank, the button reads **Pay Now**.
 5. Click **Save**.
 
+![Default client payment link card with an example link containing {invoice_number}]({{ "/assets/images/screenshots/integrations/payment-link/01-default-client-payment-link.png" | relative_url }})
+*Add your payment page once and QuoteOwl fills in the invoice number.*
+{: .qo-shot }
+
 To stop using a default, clear **Payment link** and save.
 
 ## Put the invoice number in the link

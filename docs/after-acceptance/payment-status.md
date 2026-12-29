@@ -123,6 +123,10 @@ The tick is never removed automatically, even if a status later goes back to unp
 2. In **Nightly Invoice Poll**, set **Check orders created in the last (days)**. The default is 180. You can enter 30 to 3650.
 3. Click **Save**.
 
+![Nightly Invoice Poll card set to 180 days]({{ "/assets/images/screenshots/after-acceptance/payment-status/01-nightly-invoice-poll.png" | relative_url }})
+*Set how far back the nightly check looks.*
+{: .qo-shot }
+
 Orders older than this are not checked overnight. Each still refreshes when you open its order page.
 
 ## Re-check invoices marked Paid
@@ -132,6 +136,10 @@ Orders older than this are not checked overnight. Each still refreshes when you 
 1. Go to **Settings** and open the **Integrations** tab.
 2. In **Re-check paid invoices**, click **Re-check paid invoices**.
 3. Wait for the result. It lists every order that was corrected, with a link to each.
+
+![Re-check paid invoices card and its button]({{ "/assets/images/screenshots/after-acceptance/payment-status/02-recheck-paid-invoices.png" | relative_url }})
+*Re-check every invoice marked Paid.*
+{: .qo-shot }
 
 What to know:
 

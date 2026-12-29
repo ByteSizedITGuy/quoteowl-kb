@@ -17,11 +17,19 @@ QuoteOwl updates arrive through the normal WordPress update screen, like any oth
 
 ## Install an update
 
+![QuoteOwl row on the WordPress Plugins screen offering version 1.22.65 with an update now link]({{ "/assets/images/screenshots/getting-started/updating-quoteowl/01-plugins-update-now.png" | relative_url }})
+*When a new version is out, update QuoteOwl from Plugins.*
+{: .qo-shot }
+
 1. In WordPress, go to **Dashboard → Updates** (or **Plugins**).
 2. When a QuoteOwl update is listed, update it as you would any plugin.
 3. Afterwards, go to **Settings → Permalinks** in WordPress and click **Save Changes**.
 4. Clear any page cache or CDN cache.
 5. Reload QuoteOwl in your browser.
+
+![Bottom of the WordPress Permalinks screen with the Save Changes button]({{ "/assets/images/screenshots/getting-started/updating-quoteowl/03-permalinks-save-changes.png" | relative_url }})
+*Open Settings, Permalinks and click Save Changes. You don’t need to change anything.*
+{: .qo-shot }
 
 QuoteOwl looks for a new version twice a day, so an update can take up to twelve hours to show by itself.
 
@@ -63,6 +71,10 @@ A channel decides which releases your site is offered.
 
 The **Updates** card shows your **Current Channel**.
 
+![Updates card reading Current Channel: Beta with a caution about beta versions]({{ "/assets/images/screenshots/getting-started/updating-quoteowl/04-updates-card.png" | relative_url }})
+*Settings, System shows which release channel you’re on.*
+{: .qo-shot }
+
 ### What the channels mean in practice
 
 - Stable and beta are separate lines of releases. A feature normally appears on beta first and reaches stable later.
@@ -77,6 +89,10 @@ The **Updates** card shows your **Current Channel**.
 3. Click **Save Channel**. You see **Update channel saved successfully.**
 4. Click **Check Now** to see what the new channel offers. From version 1.22.64 QuoteOwl looks by itself when you save.
 5. If a new version is offered, install it from **Dashboard → Updates**.
+
+![Stable, Beta and Alpha choices with Beta selected, Save Channel and the Check Now button]({{ "/assets/images/screenshots/getting-started/updating-quoteowl/05-check-for-updates.png" | relative_url }})
+*Pick a channel and save it, or click Check Now to look for a new version.*
+{: .qo-shot }
 
 A channel marked **(not available on your license)** cannot be selected. If you want that channel, contact QuoteOwl support.
 

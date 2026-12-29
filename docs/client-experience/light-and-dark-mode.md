@@ -29,6 +29,10 @@ Your own browser remembers the toggle too. If you have ever used the button on a
 
 The quote page and the order tracker have a button that reads **Dark mode** in the light theme and **Light mode** in the dark theme.
 
+![Quote page in light mode with a Dark mode button]({{ "/assets/images/screenshots/client-experience/light-and-dark-mode/01-light.png" | relative_url }})
+*The quote page in light mode, with the Dark mode button under the menu.*
+{: .qo-shot }
+
 - On a computer the button is at the foot of the progress rail, on the left.
 - On a phone or a narrow window it is in the footer, at the bottom of the page.
 
@@ -41,6 +45,10 @@ The password page and the notice pages follow the theme but have no button of th
 Everything on the page is restyled for a dark background: text, cards, tables, the side panel, the acceptance dialog and the charts.
 
 **Your logo.** If you uploaded a logo for dark backgrounds, it is used in dark mode. If you did not, your normal logo is shown on a light panel so it stays readable.
+
+![The same quote page in dark mode with a Light mode button]({{ "/assets/images/screenshots/client-experience/light-and-dark-mode/02-dark.png" | relative_url }})
+*The same page in dark mode.*
+{: .qo-shot }
 
 ## What never changes
 

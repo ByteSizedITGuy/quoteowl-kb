@@ -16,6 +16,10 @@ Near the top of the **Dashboard** is a row headed **System Health** with four in
 
 The row is for Admins. A Manager or Rep sees **Health check failed** in its place, because only an Admin may read this information.
 
+![System Health row with Syncro connected, environment compatible, email not yet used and a mail transport warning]({{ "/assets/images/screenshots/settings/dashboard-health/01-system-health-row.png" | relative_url }})
+*The System Health row shows at a glance what needs attention.*
+{: .qo-shot }
+
 ### Syncro
 
 | It says | Meaning | What to do |
@@ -88,9 +92,17 @@ The figures are available to Admins and Managers. A Manager without the **View A
 
 **Quotes Sent** shows this month's count, with the all-time count beneath it.
 
+![Tiles for quotes sent, viewed and accepted, win rate, average time to accept and hot leads]({{ "/assets/images/screenshots/settings/dashboard-health/02-sales-figures.png" | relative_url }})
+*Six tiles sum up your quoting.*
+{: .qo-shot }
+
 ## Recent Quotes and Recently Accepted
 
 Two lists of your latest quotes, each with a link to the full **Quotes** list.
+
+![Recent Quotes card with one sent quote above an empty Recently Accepted card]({{ "/assets/images/screenshots/settings/dashboard-health/03-recent-quotes.png" | relative_url }})
+*Your latest quotes, one click away.*
+{: .qo-shot }
 
 ## Customer & Product Sync
 

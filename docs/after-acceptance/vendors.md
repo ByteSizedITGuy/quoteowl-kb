@@ -18,11 +18,19 @@ You need the QuoteOwl **Admin** role.
 
 ## Add a vendor
 
+![Empty Vendors page with a search box and the + Add Vendor button]({{ "/assets/images/screenshots/after-acceptance/vendors/01-vendors-page.png" | relative_url }})
+*Open Vendors and click + Add Vendor.*
+{: .qo-shot }
+
 1. Go to **Vendors**, under **Fulfilment** in the QuoteOwl menu.
 2. Click **+ Add Vendor**.
 3. Fill in **Name**. It is required, must be unique and can be up to 100 characters.
 4. Optional: fill in **Website**, **Contact Email**, **Contact Phone** and **Notes**.
 5. Click **Create Vendor**.
+
+![Add Vendor form filled in for a sample company called Northgate Distribution]({{ "/assets/images/screenshots/after-acceptance/vendors/02-add-vendor-form.png" | relative_url }})
+*Only the name is required.*
+{: .qo-shot }
 
 To change a vendor, click its name or **Edit**, make the change and click **Save Changes**.
 
@@ -36,6 +44,10 @@ The list shows each vendor's contact details and how many products use it. The s
 4. Pick the **Vendor**.
 5. Optional: fill in **Vendor SKU** and **Lead Time (days)**. These are kept on the product for your reference.
 6. Click **Save Vendor Info**.
+
+![Procurement vendor part of the Edit Product window with External vendor item ticked and boxes for vendor, SKU and lead time]({{ "/assets/images/screenshots/after-acceptance/vendors/03-procurement-vendor-on-a-product.png" | relative_url }})
+*Tick External vendor item, choose the vendor, then click Save Vendor Info.*
+{: .qo-shot }
 
 {: .important }
 This section has its own button. **Save Vendor Info** saves the vendor details. The dialog's main save button does not.

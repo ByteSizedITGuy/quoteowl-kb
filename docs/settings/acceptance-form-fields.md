@@ -18,6 +18,10 @@ You have the QuoteOwl **Admin** role.
 
 ## Add a field
 
+![Acceptance Form Fields card with no fields yet and the + Add Field button]({{ "/assets/images/screenshots/settings/acceptance-form-fields/01-acceptance-form-fields-card.png" | relative_url }})
+*Start with + Add Field.*
+{: .qo-shot }
+
 1. Go to **QuoteOwl → Settings → Quotes** and find the **Acceptance Form Fields** card.
 2. Click **+ Add Field**.
 3. Enter the **Label** the client will see, for example "PO Number" (up to 200 characters).
@@ -37,6 +41,10 @@ You have the QuoteOwl **Admin** role.
 6. For Select, add the choices under **Options (max 20)** with **+ Add Option**. Use the arrows to reorder them and **×** to remove one. Each option can be up to 100 characters.
 7. Tick **Required** if the client must complete the field before they can accept. A required checkbox must be ticked.
 8. Click **Save**. You see **Field saved successfully.**
+
+![Add Field window for a required text field called PO Number]({{ "/assets/images/screenshots/settings/acceptance-form-fields/02-add-field-window.png" | relative_url }})
+*Name the field, pick its type and decide if it is required.*
+{: .qo-shot }
 
 You can have up to 20 fields.
 

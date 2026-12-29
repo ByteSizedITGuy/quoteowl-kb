@@ -20,6 +20,10 @@ A content block is a piece of written content you reuse across quotes: an execut
 
 QuoteOwl creates five starter blocks when it is installed: **Executive Summary**, **Our Approach**, **SLA Commitment**, **Why Choose Us** and **Next Steps**. They are ordinary blocks. Rewrite them in your own words, or delete the ones you do not want.
 
+![Content Blocks page listing Executive Summary, Our Approach, SLA Commitment, Why Choose Us and Next Steps]({{ "/assets/images/screenshots/settings/content-block-library/01-content-blocks-page.png" | relative_url }})
+*QuoteOwl starts you off with five blocks.*
+{: .qo-shot }
+
 ## Find a block
 
 Go to **QuoteOwl → Content Blocks**. Use **Search content blocks...** and the **All / Locked / Unlocked** filter.
@@ -34,6 +38,10 @@ The table shows each block's **Name**, whether it is locked (**Lock**), how many
 4. Leave **Show this heading to the client** ticked to publish the heading, or clear it to publish the block as body text only.
 5. Write the **Body** (required). The toolbar gives you bold, italic, two heading sizes, links, bullet lists, numbered lists and block quotes. A link must start with `https://`.
 6. Click **Create Block**.
+
+![New Content Block window filled in for a block called Onboarding timeline]({{ "/assets/images/screenshots/settings/content-block-library/02-new-content-block-window.png" | relative_url }})
+*Name the block, write the heading and body your client reads, then create it.*
+{: .qo-shot }
 
 ### Personalise with placeholders
 
@@ -61,6 +69,10 @@ Click **Edit** on the block's row, make your changes and click **Save Changes**.
 
 {: .important }
 Editing a library block does not rewrite quotes that have already been sent. A finalized quote keeps the wording, and the heading, it was finalized with. Draft quotes that use the block without their own edits pick up your change.
+
+![Edit Content Block window showing the Executive Summary text]({{ "/assets/images/screenshots/settings/content-block-library/03-edit-content-block-window.png" | relative_url }})
+*Edit the wording of any block. Placeholders fill themselves in on each quote.*
+{: .qo-shot }
 
 ## Lock a block
 

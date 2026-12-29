@@ -33,6 +33,10 @@ Credentials are deliberately left out of snapshots. Restoring a snapshot does no
 1. Go to **QuoteOwl → Settings → System**.
 2. In the **Settings Snapshots** card, click **Take Snapshot**.
 
+![Settings Snapshots card with one snapshot, Restore and Delete buttons, and Take Snapshot]({{ "/assets/images/screenshots/settings/settings-snapshots/01-settings-snapshots-card.png" | relative_url }})
+*Take a snapshot before you change settings, and restore it if you need to.*
+{: .qo-shot }
+
 You see **Settings snapshot taken at** followed by the date and time. The snapshot is added to the list.
 
 ## Restore a snapshot
