@@ -43,6 +43,10 @@ A **Per-Category Overrides** table lists your product categories with the number
 - A category's **Max Discount** replaces the global one for items in that category when a quote is checked.
 - A category's **Margin Floor** is what the quote builder compares each line of that category against when it warns about a thin margin.
 
+![Per-Category Overrides table with product counts and the margin floor and discount boxes numbered]({{ "/assets/images/screenshots/settings/pricing-governance/02-per-category-overrides.png" | relative_url }}){: width="2720" height="1952" loading="lazy" }
+*Each category shows its product count, 1. Give it its own margin floor, 2, or discount limit, 3, or leave a box empty to use the global one.*
+{: .qo-shot }
+
 ## What happens when a quote is finalized
 
 When someone clicks **Finalize & Generate Link**, QuoteOwl checks the quote against the rules.
@@ -75,6 +79,10 @@ These are warnings. The check that matters happens at finalize.
 
 {: .note }
 A salesperson who cannot see cost can still trip the margin rule. QuoteOwl knows the cost of catalog items even when it does not show it. The approval window shows margin figures only to people who are allowed to see cost.
+
+![The quote builder with a warning triangle on a line and a below floor warning in the totals bar]({{ "/assets/images/screenshots/settings/pricing-governance/05-line-warning.png" | relative_url }}){: width="2720" height="2066" loading="lazy" }
+*The builder warns you while you work: 1 marks a line under its floor, and 2 shows when the whole quote is under it.*
+{: .qo-shot }
 
 ## Choosing sensible values
 

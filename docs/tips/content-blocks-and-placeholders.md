@@ -24,6 +24,10 @@ QuoteOwl comes with starter blocks you can edit: an executive summary, your appr
 
 A placeholder is a code in double curly braces. When the quote is finalized, each one is replaced with the real value. When you edit a placed block's text on a quote, type two opening braces to pick from a list.
 
+![Content block editor with two opening braces typed and the list of placeholders open below and outlined]({{ "/assets/images/screenshots/tips/content-blocks-and-placeholders/03-placeholder-list.png" | relative_url }}){: width="2720" height="2617" loading="lazy" }
+*Type {% raw %}`{{`{% endraw %} in a block to pick a placeholder from this list.*
+{: .qo-shot }
+
 | Placeholder | Becomes |
 |---|---|
 | {% raw %}`{{client_name}}`{% endraw %} | The client's company name |
@@ -65,6 +69,14 @@ On a quote with choices, avoid sentences like "Your investment is {% raw %}`{{gr
 | Before the items | How to read the options that follow |
 | After the items | Service commitments, what is included |
 | Before the next steps | What happens after they accept |
+
+![A placed content block open for editing in a draft quote, with its handle, location, buttons and Customized badge numbered]({{ "/assets/images/screenshots/tips/content-blocks-and-placeholders/02-place-a-block.png" | relative_url }}){: width="2720" height="2617" loading="lazy" }
+*1 is the drag handle, 2 removes the block, 3 sets its location, 4 shows it was customized, 5 is Preview, 6 is Reset to template.*
+{: .qo-shot }
+
+![Client quote page with an Executive Summary block and a Why Choose Us block numbered]({{ "/assets/images/screenshots/tips/content-blocks-and-placeholders/04-placeholders-filled-in.png" | relative_url }}){: width="2720" height="2003" loading="lazy" }
+*1 is a block placed in Overview, 2 one placed in Before Items. The client's own name appears where you typed a placeholder.*
+{: .qo-shot }
 
 ### Customize on the quote, not in the library
 

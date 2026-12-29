@@ -33,6 +33,10 @@ Work through it with the quote open in the builder and **Preview** open in anoth
 - **Discounts are entered as discounts**, not as lowered prices, so the client sees the saving. See [Making discounts visible so savings sell]({{ "/docs/tips/make-discounts-visible/" | relative_url }}).
 - **No section is empty.** An empty section is not shown to the client.
 
+![The Line Items area with a Catalog changed badge, the toolbar sync button with a count and the line's sync icon numbered]({{ "/assets/images/screenshots/tips/pre-send-checklist/02-check-the-lines.png" | relative_url }}){: width="2720" height="2208" loading="lazy" }
+*1 marks a line whose catalog product changed. Click 2 to update all changed lines, or 3 to update just one.*
+{: .qo-shot }
+
 ## 3. The choices
 
 - **Each optional item and optional section starts the way you intend**, on or off. See [Using options that start off without confusing totals]({{ "/docs/tips/default-off-options/" | relative_url }}).
@@ -55,6 +59,10 @@ Save, then click **Preview**.
 {: .note }
 In Preview you cannot confirm or accept. Everything else behaves as it will for the client.
 
+![Preview of the client page at Next Steps with the Admin Preview Mode banner and the faded Accept This Proposal button numbered]({{ "/assets/images/screenshots/tips/pre-send-checklist/03-preview.png" | relative_url }}){: width="2720" height="1700" loading="lazy" }
+*Read the whole page in Preview the way your client will. 1 says it is a preview, and the accept button, 2, is switched off.*
+{: .qo-shot }
+
 ## 5. Access and follow-up
 
 - **Password**, if you set one: you have a way to give it to the client separately. QuoteOwl does not send it.
@@ -71,8 +79,18 @@ In Preview you cannot confirm or accept. Everything else behaves as it will for 
 ## 6. Finalize and send
 
 1. Click **Finalize & Generate Link**. If the quote breaks one of your pricing rules, QuoteOwl asks for an internal approval first.
+
+   ![Quote builder header with Preview, Save and Finalize & Generate Link numbered]({{ "/assets/images/screenshots/tips/pre-send-checklist/04-finalize.png" | relative_url }}){: width="2720" height="2068" loading="lazy" }
+   *Preview, 1, one last time, then click Finalize & Generate Link, 2, which seals the quote.*
+   {: .qo-shot }
+
 2. Click **Preview** once more. This now shows the document exactly as the client will get it.
 3. Click **Send Email to Client**, or copy the client link, the one marked **Tracked**, into your own message.
+
+   ![Quote Finalized window over the quote, with the client link, Copy and Send Email to Client]({{ "/assets/images/screenshots/tips/pre-send-checklist/05-send-to-client.png" | relative_url }}){: width="2720" height="2079" loading="lazy" }
+   *Copy the tracked link with 1, or email the client from here with 2.*
+   {: .qo-shot }
+
 4. Tell the client what to do. For a quote with choices: "Make your selections, click **Confirm Configuration**, tick the box and click **Accept This Proposal**."
 
 {: .tip }

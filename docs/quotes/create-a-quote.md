@@ -13,6 +13,11 @@ A quote needs two things before it can be saved for the first time: a client and
 ## Start the quote
 
 1. Go to **Quotes** and click **Create Quote**.
+
+   ![The Quotes screen with New Quote, the Quotes menu item and the Create Quote button marked]({{ "/assets/images/screenshots/quotes/create-a-quote/01-create-quote-button.png" | relative_url }}){: width="2720" height="2249" loading="lazy" }
+   *Click New Quote, 1, or open Quotes, 2, and click Create Quote, 3.*
+   {: .qo-shot }
+
 2. On the **New Quote** screen choose **Start Blank** ("Empty quote, add items manually") or click one of your templates. A template starts the quote with that template's line items and notes. See [Templates]({{ "/docs/quotes/templates/" | relative_url }}).
 
    ![The New Quote screen with a Start Blank card beside a template card]({{ "/assets/images/screenshots/quotes/create-a-quote/02-start-blank-or-template.png" | relative_url }}){: width="2720" height="1500" loading="lazy" }
@@ -80,6 +85,10 @@ If Syncro is not connected, or cannot be reached at that moment, the Syncro look
    - If it finds none, you see that it is safe to create a new one.
 4. Click **Create in Syncro**. QuoteOwl creates the customer in Syncro, links it in QuoteOwl and selects it for your quote.
 
+![The New client window over the quote builder with its search and create buttons numbered]({{ "/assets/images/screenshots/quotes/create-a-quote/07-new-client-window.png" | relative_url }}){: width="2720" height="2079" loading="lazy" }
+*Type the company name, 1, and click Search Syncro, 2. When 3 says it is safe, click Create in Syncro, 4.*
+{: .qo-shot }
+
 {: .important }
 **Create in Syncro** stays unavailable until you have searched Syncro for the exact company name in the box. If you change the name, search again. This is what stops duplicate customers.
 
@@ -92,6 +101,10 @@ When a client is selected, a logo upload appears in the builder. Upload a PNG, J
 ## Changing the client later
 
 You can change the client while the quote is a draft. After the quote is finalized, the client's copy is fixed, including the email address it goes to. Changing the client record afterwards does not redirect the quote. Revise the quote instead.
+
+![A draft quote in the builder with the client box and the address the quote will be sent to marked]({{ "/assets/images/screenshots/quotes/create-a-quote/08-change-client.png" | relative_url }}){: width="2720" height="2068" loading="lazy" }
+*Pick a different client in 1 while the quote is a draft. 2 shows where the quote will be sent.*
+{: .qo-shot }
 
 ## Related
 

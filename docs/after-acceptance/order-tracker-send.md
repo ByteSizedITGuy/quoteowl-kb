@@ -21,6 +21,14 @@ QuoteOwl never sends a tracker link by itself. You preview the page, then send t
 1. Go to **Procurement** and open the order.
 2. In the **Client Order Tracker** section, click **Preview as Client**.
 
+![Client Order Tracker section of an order with the Preview as Client and Send Order Tracker buttons numbered]({{ "/assets/images/screenshots/after-acceptance/order-tracker-send/01-preview-and-send-buttons.png" | relative_url }}){: width="2720" height="1546" loading="lazy" }
+*Preview the page first, 1, then send it, 2.*
+{: .qo-shot }
+
+![Order tracker with a preview banner across the top and a Close Preview button]({{ "/assets/images/screenshots/after-acceptance/order-tracker-send/02-preview-mode.png" | relative_url }}){: width="2720" height="1967" loading="lazy" }
+*The banner shows that this is a preview. It does not count as a client visit.*
+{: .qo-shot }
+
 The tracker opens in a new tab with a banner "PREVIEW MODE — Viewing as client." and a **Close Preview** button. It shows what the client sees. A preview is never counted as a client visit.
 
 {: .note }
@@ -32,6 +40,10 @@ Preview a tracker while it is live. A hidden tracker shows the "Order Status Una
 2. In the **Send Order Tracker Email** dialog, check the **To:** address, the **Subject:** and the **Email Preview**.
 3. Read any warning at the top of the dialog.
 4. Click **Send Email**.
+
+![Send Order Tracker Email window over the order, with the address, the link box, the email preview and the Send Email button numbered]({{ "/assets/images/screenshots/after-acceptance/order-tracker-send/03-send-tracker-email-window.png" | relative_url }}){: width="2720" height="2075" loading="lazy" }
+*Check the address, 1, and the preview, 3, then click Send Email, 4. You can copy the link, 2, instead.*
+{: .qo-shot }
 
 After a send the button reads **Resend Order Tracker**, with "Last sent {date and time}" under it. You can send again whenever there is news.
 

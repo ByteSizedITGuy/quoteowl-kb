@@ -70,6 +70,10 @@ A small line shows when QuoteOwl was activated. Before your first quote it reads
 
 The **System Health** row has four badges. Hover over a badge to read the detail behind it. Click the round arrow at the end of the row to check again. Only QuoteOwl Admins can load this row; other roles see **Health check failed**.
 
+![Dashboard with the four System Health indicators and the refresh button numbered]({{ "/assets/images/screenshots/troubleshooting/dashboard/04-system-health-badges.png" | relative_url }}){: width="2720" height="1635" loading="lazy" }
+*1 is Syncro, 2 your site, 3 email and 4 how mail is sent. Point at one for more detail, or click 5 to refresh.*
+{: .qo-shot }
+
 ### Syncro
 
 | Badge | What it means | What to do |

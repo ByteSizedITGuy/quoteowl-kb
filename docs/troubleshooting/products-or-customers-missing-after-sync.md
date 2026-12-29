@@ -36,6 +36,10 @@ Nothing is imported until you click. If the picker says "No match in Syncro eith
 
 **To create a customer that is in neither system**, click **New client**. QuoteOwl makes you search Syncro for the company name first, to prevent duplicates, then creates the customer in Syncro and links it. If Syncro already has a similar name, the match is marked **Likely duplicate**; click **Use this** instead of creating another.
 
+![New client window with a similar company marked Likely duplicate and a Use this button]({{ "/assets/images/screenshots/troubleshooting/products-or-customers-missing-after-sync/03-new-client-duplicate.png" | relative_url }}){: width="2720" height="1656" loading="lazy" }
+*Type the company name, 1, and click Search Syncro, 2, first. Likely duplicate, 3, warns you that the customer already exists.*
+{: .qo-shot }
+
 **To bring everything up to date**, a QuoteOwl Admin can run a sync at once from any of these:
 
 - **Dashboard → Customer & Product Sync → Sync customers & products now**
@@ -68,6 +72,10 @@ If Syncro could not be reached while you searched in a picker, a small grey note
 
 To go back to Syncro's figures: click **Edit** on the product, then **Revert to Syncro prices**. From then on the product follows Syncro again.
 
+![Edit Product window over the Products page with the Syncro prices box and the revert link numbered]({{ "/assets/images/screenshots/troubleshooting/products-or-customers-missing-after-sync/06-revert-to-syncro-prices.png" | relative_url }}){: width="2720" height="2116" loading="lazy" }
+*Compare your price with Syncro's in 1, then click Revert to Syncro prices, 2, to put it back.*
+{: .qo-shot }
+
 **The product is archived.** A sync does not update an archived product. Tick **Show archived** on the Products list and unarchive it.
 
 **The sync has not run since the change.** Run one, or wait for the next scheduled run.
@@ -84,6 +92,10 @@ Under **Settings → Integrations**, the **Danger zone** box **Revert catalog pr
 
 {: .warning }
 There is no undo. To confirm you must type the phrase the dialog asks for. Use **Review & repair** instead if only the missing-cost products are wrong.
+
+![Danger zone card on the Integrations tab with the Revert pricing button marked]({{ "/assets/images/screenshots/troubleshooting/products-or-customers-missing-after-sync/07-danger-zone.png" | relative_url }}){: width="2720" height="2371" loading="lazy" }
+*On the Integrations tab, 1, read the Danger zone card before you click 2. It replaces every price you've set.*
+{: .qo-shot }
 
 ### A record deleted in Syncro is still in QuoteOwl
 
@@ -105,8 +117,17 @@ A sync, or an edit to a product, never changes lines that are already on a quote
 
 On a draft, a line whose product has changed shows a yellow **Catalog changed** badge.
 
+![The Line Items area with a Catalog changed badge, the toolbar sync button with a count and the line's sync icon numbered]({{ "/assets/images/screenshots/troubleshooting/products-or-customers-missing-after-sync/09-catalog-changed.png" | relative_url }}){: width="2720" height="2208" loading="lazy" }
+*1 is the badge on a line whose catalog product changed, 2 counts the changed lines and 3 opens the sync window for one line.*
+{: .qo-shot }
+
 1. Click **Sync from catalog** on the line, or **Sync all from catalog** above the lines.
 2. Tick the values to take from the catalog: for example **Name**, **Description**, **Unit price**, **Unit cost**. Unticked values keep the quote's own.
+
+   ![The sync window for one line with the quote's value, the catalog's value, the tick boxes and the apply button numbered]({{ "/assets/images/screenshots/troubleshooting/products-or-customers-missing-after-sync/10-choose-values-to-sync.png" | relative_url }}){: width="2720" height="2208" loading="lazy" }
+   *1 is the value on this quote and 2 the value in the catalog. Tick only what you want to bring in (3), then click Apply (4).*
+   {: .qo-shot }
+
 3. Click **Apply**.
 
 Quantities, discounts, optional settings and sections are never changed by this. It is not offered on a quote your client already holds; revise the quote first.

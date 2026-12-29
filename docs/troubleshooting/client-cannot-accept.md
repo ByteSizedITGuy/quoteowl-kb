@@ -72,6 +72,10 @@ If you use ZohoSign e-signatures, the button reads **Accept & Sign** instead of 
 - **The quote is already accepted.** The page shows "Proposal Accepted" and the date.
 - **You are looking at Preview or the review link.** Both show the client's page with acceptance switched off, and a banner at the top says so. Only the client link can accept.
 
+![Accepted client page with the Accepted marker outlined in the price card]({{ "/assets/images/screenshots/troubleshooting/client-cannot-accept/05-proposal-accepted.png" | relative_url }}){: width="2720" height="1967" loading="lazy" }
+*An accepted quote shows Accepted where the button was.*
+{: .qo-shot }
+
 ### Record the acceptance yourself
 
 If the client has told you by phone, by email or in person that they accept, you can record it:

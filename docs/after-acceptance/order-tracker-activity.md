@@ -22,6 +22,10 @@ You need the QuoteOwl **Admin** role.
 1. Go to **Procurement** and open the order.
 2. At the bottom of the **Client Order Tracker** section, click **Client activity**.
 
+![Client activity panel on an order with the open, pay button and email lines and the log numbered]({{ "/assets/images/screenshots/after-acceptance/order-tracker-activity/01-client-activity.png" | relative_url }}){: width="2720" height="1455" loading="lazy" }
+*Client activity says whether the client opened the page, clicked Pay Now and was sent the email, 1, with a log below, 2.*
+{: .qo-shot }
+
 The panel shows three summary lines and a log:
 
 - "Opened 3 times: first {date and time}, last {date and time}." or "The client has not opened the tracker yet."
@@ -36,6 +40,10 @@ Right after you create a tracker the panel is not shown. Reload the order page.
 ## See activity in the procurement list
 
 The **Tracker** column shows, under the tracker's status, "Opened 3 times · last {date}" or "Not opened yet", and the number of pay button clicks when there were any.
+
+![Procurement list with the Tracker column outlined, reading Not opened yet on one order and No tracker on another]({{ "/assets/images/screenshots/after-acceptance/order-tracker-activity/02-tracker-column.png" | relative_url }}){: width="2720" height="1408" loading="lazy" }
+*The Tracker column shows whether the client has opened the page, without opening the order.*
+{: .qo-shot }
 
 ## What is counted and what is not
 

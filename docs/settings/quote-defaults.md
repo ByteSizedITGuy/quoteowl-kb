@@ -49,6 +49,10 @@ This changes the display only. Invoicing is the same either way. Each quote can 
 *On the Quotes tab, 1, set how many days quotes stay open, 2, and whether clients see one total or a split, 3.*
 {: .qo-shot }
 
+![Client quote page with the amount due at signing and the monthly amount shown separately]({{ "/assets/images/screenshots/settings/quote-defaults/02-split-totals-on-client-page.png" | relative_url }}){: width="2720" height="1958" loading="lazy" }
+*With split totals, the client sees what is due at signing, 1, at go-live, 2, and each month from go-live, 3.*
+{: .qo-shot }
+
 ## Discount Savings Shown to the Client
 
 How a new quote shows what the client saves through discounts. Choose under **Default for new quotes**:
@@ -71,6 +75,14 @@ On a phone, and on paper, every card is full width either way. Each quote, and e
 
 ![Settings on the Quotes tab with the discount savings and item card choices numbered]({{ "/assets/images/screenshots/settings/quote-defaults/03-savings-and-item-cards.png" | relative_url }}){: width="2720" height="2100" loading="lazy" }
 *1 sets how a new quote shows the client's savings. 2 sets one or two item cards per row.*
+{: .qo-shot }
+
+![Client quote page with item cards laid out two to a row]({{ "/assets/images/screenshots/settings/quote-defaults/04-two-cards-per-row.png" | relative_url }}){: width="2720" height="1958" loading="lazy" }
+*Two cards per row, 1. The other numbers are the two savings lines, 2, the split totals, 3, and the note under the totals, 4.*
+{: .qo-shot }
+
+![The same client quote page with each item card across the full width]({{ "/assets/images/screenshots/settings/quote-defaults/05-one-card-per-row.png" | relative_url }}){: width="2720" height="1861" loading="lazy" }
+*The same quote with one full-width card per row, 1. 2 is one savings line and 3 is one combined total.*
 {: .qo-shot }
 
 ## Quote Attachments
@@ -104,11 +116,11 @@ A short note shown under the totals when a quote has both one-time and monthly c
 1. In the **Note Under Totals** card, type the note in **Default note** (up to 500 characters).
 2. Click **Save**.
 
-![Note Under Totals card with a default note about recurring charges]({{ "/assets/images/screenshots/settings/quote-defaults/04-note-under-totals.png" | relative_url }}){: width="860" height="287" loading="lazy" }
-*The note clients see under the totals.*
-{: .qo-shot }
-
 Leave it blank to show no note. Each quote can use its own wording instead. Changing the default does not affect quotes already sent.
+
+![Settings on the Quotes tab with the default note box and Save button numbered]({{ "/assets/images/screenshots/settings/quote-defaults/07-note-under-totals.png" | relative_url }}){: width="2720" height="1290" loading="lazy" }
+*On the Quotes tab, 1, write the note clients see under the totals, 2, then Save, 3.*
+{: .qo-shot }
 
 ## Security Defaults: the view limit
 
@@ -117,14 +129,14 @@ A view limit is the number of times a quote's client link can be opened. Once th
 1. In the **Security Defaults** card, enter a number in **Default View Limit**, or click a preset: **Unlimited**, **10**, **25** or **50**.
 2. Click **Save Settings**.
 
-![Security Defaults card with the Default View Limit set to Unlimited]({{ "/assets/images/screenshots/settings/quote-defaults/05-security-defaults.png" | relative_url }}){: width="860" height="329" loading="lazy" }
-*Limit how many times a new quote can be opened, or leave it unlimited.*
-{: .qo-shot }
-
 Set **0** or **Unlimited** for no limit. New quotes start with this limit. The limit of a single quote can be changed in the builder, where you can also set a viewer password for that quote.
 
 {: .warning }
 Every opening of the client link counts, including the client reopening it from their email and forwarding it to colleagues. A low limit can lock a genuine client out. If you use one, tell your team how to raise it on a quote. Use the **Review link** or **Preview**, not the client link, when you want to look at a quote yourself: those do not count.
+
+![Settings on the Quotes tab with the view limit box, its presets and Save Settings numbered]({{ "/assets/images/screenshots/settings/quote-defaults/08-view-limit.png" | relative_url }}){: width="2720" height="1354" loading="lazy" }
+*Limit how many times a new quote can be opened, 1, or pick a preset, 2. Click Save Settings, 3.*
+{: .qo-shot }
 
 ### Accepted quotes
 {% include beta.html since="1.22.58" %}

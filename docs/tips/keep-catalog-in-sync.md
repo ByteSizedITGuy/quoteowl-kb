@@ -32,6 +32,10 @@ To update one line, use **Sync from catalog** on the line. To review the whole q
 2. Tick the values you want replaced with the catalog's. Leave unticked the ones you changed on purpose.
 3. Click **Apply** with the number of changes.
 
+![The sync window for one line with the quote's value, the catalog's value, the tick boxes and the apply button numbered]({{ "/assets/images/screenshots/tips/keep-catalog-in-sync/02-choose-values.png" | relative_url }}){: width="2720" height="2208" loading="lazy" }
+*1 is the value on this quote and 2 the value in the catalog. Tick only what you want to bring in (3), then click Apply (4).*
+{: .qo-shot }
+
 The dialog explains the rule: "Ticked values are replaced with the catalog's. Unticked values keep this quote's own. Quantity, discounts, optional settings and sections are never changed."
 
 If you want to keep everything as it is on the quote, choose **Keep this quote's values**. The lines are marked as reviewed, so the marker goes away until the product changes again.

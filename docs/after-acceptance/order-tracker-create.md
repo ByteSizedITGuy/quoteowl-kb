@@ -43,6 +43,11 @@ Use this for an order whose quote was accepted with the tracker off.
 
 1. Go to **Procurement** and open the order.
 2. In the **Client Order Tracker** section, click **Create tracker**.
+
+   ![Procurement order with the Create tracker button in the Client Order Tracker section outlined]({{ "/assets/images/screenshots/after-acceptance/order-tracker-create/02-create-tracker-button.png" | relative_url }}){: width="2720" height="1500" loading="lazy" }
+   *Click Create tracker on an order that has none.*
+   {: .qo-shot }
+
 3. Read the confirmation and click **Create tracker**.
 
 No email is sent. If the order already has a tracker, that tracker is returned unchanged. Creating a tracker here also ticks the quote's **Order Tracker** box.
@@ -59,6 +64,10 @@ Items are hidden from the client until you show them.
 1. Open the order.
 2. In the **Order Items** table, tick the box in the **Visible** column for each item the client should see. Each tick saves at once.
 
+![Order Items table with the Visible column outlined and four of five items ticked]({{ "/assets/images/screenshots/after-acceptance/order-tracker-create/03-visible-items.png" | relative_url }}){: width="2720" height="2366" loading="lazy" }
+*Tick Visible for each item the client may see.*
+{: .qo-shot }
+
 For a visible item the client sees its name, status, tracking number and estimated arrival. They never see its price, quantity, vendor or your notes. See [Item statuses]({{ "/docs/after-acceptance/item-statuses/" | relative_url }}) for the wording the client reads for each status.
 
 {: .warning }
@@ -72,6 +81,10 @@ While no item is visible the order page warns "No items on this order are visibl
 | "This tracker is live. Anyone with the link can view it." | The client link works. You can preview, hide or send it. |
 | "Order tracker is hidden from clients." | The link shows the client "Order Status Unavailable". Click **Show Tracker** to open it again. |
 | "This tracker was superseded by a newer revision of the quote." | The old link now redirects to the current tracker. A superseded tracker cannot be shown, hidden, edited or re-sent. |
+
+![Client Order Tracker section saying the tracker is live, with its Preview, Hide and Send buttons numbered]({{ "/assets/images/screenshots/after-acceptance/order-tracker-create/04-live-tracker-section.png" | relative_url }}){: width="2720" height="1546" loading="lazy" }
+*Once the tracker is live, 1, you can preview, hide or send it, 2.*
+{: .qo-shot }
 
 For a live or hidden tracker the section also holds the client note, the tracker steps and the payment link.
 

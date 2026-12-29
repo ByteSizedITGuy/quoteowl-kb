@@ -17,6 +17,10 @@ Use a reseller quote only for that arrangement. For a client you bill directly, 
 - Both the reseller and the end customer must be clients in QuoteOwl.
 - The reseller must be marked as a reseller on the **Clients** page, with their discount percentage (their tier) if they have one. An administrator does this. If no client is marked, the builder says "No resellers yet. Mark a client as a reseller on the Clients page first."
 
+![A client's page with the reseller tick box, discount and save button marked]({{ "/assets/images/screenshots/quotes/reseller-quotes/01-mark-a-reseller.png" | relative_url }}){: width="2720" height="2139" loading="lazy" }
+*On the Clients page, 1, tick This client is a reseller, 2, enter the discount, 3, and save, 4.*
+{: .qo-shot }
+
 ## Create a reseller quote
 
 1. On the **Quotes** list, click **Create Reseller Quote**.

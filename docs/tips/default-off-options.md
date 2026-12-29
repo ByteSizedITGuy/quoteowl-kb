@@ -56,6 +56,10 @@ The page itself helps too. Any quote with choices shows a strip under the header
 
 If you use the Cost Summary with the itemized quote folded away, switch on the option to keep optional items visible. The client then sees the optional items, under the heading **Optional items**, without having to open the full details. Otherwise an extra that starts off is hidden behind **View itemized details**.
 
+![Client quote page with the Cost Summary, the View itemized details button and an Optional items section marked]({{ "/assets/images/screenshots/tips/default-off-options/02-optional-items-in-cost-summary.png" | relative_url }}){: width="2720" height="1885" loading="lazy" }
+*The itemized quote stays folded until the client clicks 1. Optional items, 2, stay in view.*
+{: .qo-shot }
+
 ## Tip 5: Do not use "starts off" to hide a required cost
 
 Anything the client must buy for the solution to work should be a normal, required item. If a required setup fee starts off, the client can accept without it, and you will have an accepted quote that leaves it out.

@@ -30,6 +30,10 @@ Everything below is done from the procurement order: open **Procurement**, open 
 1. On the order, the section reads "This order has no client order tracker."
 2. Click **Create tracker** and confirm.
 
+![Procurement order whose Client Order Tracker section says it has no tracker, with the Create tracker button numbered]({{ "/assets/images/screenshots/troubleshooting/order-tracker-empty-or-no-pay-button/02-create-tracker.png" | relative_url }}){: width="2720" height="1500" loading="lazy" }
+*If the section says the order has no tracker, 1, click Create tracker, 2.*
+{: .qo-shot }
+
 Creating a tracker sends nothing to the client. An order you entered by hand, without a quote, cannot have a tracker.
 
 ## The client has not received the link
@@ -37,6 +41,10 @@ Creating a tracker sends nothing to the client. An order you entered by hand, wi
 **Why:** the tracker link is never emailed automatically.
 
 **What to do:** click **Send Order Tracker**. The dialog shows who it goes to, the subject and a preview. Click **Send Email**, or click **Copy** next to the link and send it yourself. If the dialog says "Client has no email address on file.", copy the link instead.
+
+![Send Order Tracker Email window over the order, with the link box and the Send Email button numbered]({{ "/assets/images/screenshots/troubleshooting/order-tracker-empty-or-no-pay-button/03-send-order-tracker.png" | relative_url }}){: width="2720" height="2075" loading="lazy" }
+*Copy the link, 1, or send the email, 2.*
+{: .qo-shot }
 
 ## The tracker page lists no items
 
@@ -47,6 +55,10 @@ Creating a tracker sends nothing to the client. An order you entered by hand, wi
 1. In the **Order Items** table, tick **Visible** on each item the client should see.
 2. Click **Preview as Client** to check the page.
 
+![Order Items table with the Visible column outlined and four of five items ticked]({{ "/assets/images/screenshots/troubleshooting/order-tracker-empty-or-no-pay-button/05-visible-items.png" | relative_url }}){: width="2720" height="2366" loading="lazy" }
+*Only items with Visible ticked show on the client's page.*
+{: .qo-shot }
+
 The client sees the item, its status, tracking and expected date. They never see your vendor, your cost, prices or internal notes.
 
 ## The progress steps are missing or wrong
@@ -56,6 +68,10 @@ Use **Tracker steps** on the order.
 - A step appears on the client's page only when **Client sees** is ticked.
 - Tick **Done** when a step is finished. Set a **Target** date to show the client when to expect it.
 - Add a step with **Add step**. If there are no steps, the client sees no timeline.
+
+![Tracker steps on an order with the Done box, the target date and the Client sees box numbered]({{ "/assets/images/screenshots/troubleshooting/order-tracker-empty-or-no-pay-button/06-tracker-steps.png" | relative_url }}){: width="2720" height="1667" loading="lazy" }
+*Check Done, 1, the target date, 2, and Client sees, 3, on each step.*
+{: .qo-shot }
 
 To tell the client something in words, write it under **Note shown to the customer** and click **Save note**. Anything written there is published on the tracker page. Use **Internal Notes** for anything the client must not read.
 
@@ -71,6 +87,10 @@ On the order, a hidden tracker reads "Order tracker is hidden from clients." A t
 - the order was cancelled.
 
 **What to do:** undo the cause, then click **Show Tracker** on the order. Check with **Preview as Client**.
+
+![Client Order Tracker section saying the tracker is hidden from clients, with the Show Tracker button numbered]({{ "/assets/images/screenshots/troubleshooting/order-tracker-empty-or-no-pay-button/07-show-tracker.png" | relative_url }}){: width="2720" height="1495" loading="lazy" }
+*When the tracker is hidden, 1, click Show Tracker, 2.*
+{: .qo-shot }
 
 If the section says the tracker "was superseded by a newer revision of the quote", the old link already takes the client to the current tracker. Nothing needs doing.
 
@@ -101,6 +121,10 @@ The status sentence under **Payment link** on the order tells you which case you
 3. Click **Save payment link**.
 4. Click **Preview as Client** to confirm.
 
+![Payment link section of an order with the link box and the Save payment link button numbered]({{ "/assets/images/screenshots/troubleshooting/order-tracker-empty-or-no-pay-button/09-payment-link-on-order.png" | relative_url }}){: width="2720" height="1368" loading="lazy" }
+*Paste the payment link, 1, and save it, 2. The line below says what the client sees.*
+{: .qo-shot }
+
 Changing the site-wide default link does not change trackers that already exist. Save the link on the order instead.
 
 {: .note }
@@ -125,6 +149,10 @@ The payment step is ticked for you when the order is paid, as long as the step h
 On the beta channel the client's tracker shows a **Payment** card between the progress and the items. It reads "Payment due", "Partially paid — balance due" or "Paid", and holds the pay button, or the **View Invoice** link on a paid order. On the stable channel the button or link is shown on its own, without a card.
 
 A step that is still open although a later step is done is shown as **Waiting**, and the page lists such steps after "Still waiting on:". The payment step is never shown as waiting when the client has no pay button.
+
+![Client order tracker with the Waiting badge, the Payment card and the Pay Now button numbered]({{ "/assets/images/screenshots/troubleshooting/order-tracker-empty-or-no-pay-button/10-payment-card-on-tracker.png" | relative_url }}){: width="2720" height="1967" loading="lazy" }
+*A payment that is still due shows as a Waiting step, 1, and in the Payment card, 2, with its button, 3.*
+{: .qo-shot }
 
 ### Only https payment links
 

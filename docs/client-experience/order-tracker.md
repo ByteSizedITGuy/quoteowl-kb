@@ -31,6 +31,10 @@ From top to bottom:
 5. **Notes.** Your note to the client, when you wrote one.
 6. **A footer** with your company name and contact details.
 
+![Order tracker page with the header, progress timeline, payment card and items table numbered 1 to 4]({{ "/assets/images/screenshots/client-experience/order-tracker/02-order-tracker-page.png" | relative_url }}){: width="2720" height="1967" loading="lazy" }
+*One page shows progress, 2, payment, 3, and the status of each item, 4, with no prices or costs.*
+{: .qo-shot }
+
 Until you make items visible, the **Items** card reads: "Your order is being processed. We'll update this page as your items are prepared."
 
 The page never shows prices, costs, vendor names or your internal notes.
@@ -42,9 +46,17 @@ When the tracker asks for payment, a **Payment** card sits between **Order Progr
 
 A step that is still open although a later step is done is shown as **Waiting**, and the page lists these under the timeline, for example "Still waiting on: Payment Received". A timeline of more than six steps is shown as a vertical list.
 
+![Client order tracker with a Waiting badge on Payment Received and the Still waiting on message numbered]({{ "/assets/images/screenshots/client-experience/order-tracker/03-waiting-step.png" | relative_url }}){: width="2720" height="1566" loading="lazy" }
+*A step that holds things up is marked Waiting, 1, and named below, 2.*
+{: .qo-shot }
+
 ## When the tracker link does not open
 
 A tracker you have hidden, or one whose order or quote is archived, shows the client an "Order Status Unavailable" page.
+
+![Client page with the heading Order Status Unavailable]({{ "/assets/images/screenshots/client-experience/order-tracker/04-order-status-unavailable.png" | relative_url }}){: width="2720" height="1463" loading="lazy" }
+*If the link is wrong or closed, the client sees this page instead.*
+{: .qo-shot }
 
 ## Related
 

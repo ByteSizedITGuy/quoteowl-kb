@@ -39,6 +39,10 @@ Finalizing a quote does **not** email your client. **Finalize & Generate Link** 
 
 **Fix:** click **View Link / Send Email**, then **Send Email to Client**. One click sends it; there is no confirmation step. A green message "Quote sent to" followed by the address confirms it. The button then reads **Resend Email**.
 
+![Quote Finalized window with the Quote sent to message and the Resend Email button numbered]({{ "/assets/images/screenshots/troubleshooting/client-did-not-receive-quote-email/03-quote-sent-message.png" | relative_url }}){: width="2720" height="2079" loading="lazy" }
+*Quote sent to, 1, shows the address the email went to. Resend Email, 2, sends it again.*
+{: .qo-shot }
+
 ### 2. It went to a different address than you expected
 
 Under the client picker in the quote builder, QuoteOwl tells you where the email goes:

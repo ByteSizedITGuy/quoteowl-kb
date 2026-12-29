@@ -87,6 +87,10 @@ A QuoteOwl Admin can change the limits under **Settings → Quotes → Pricing G
 2. Under **Per-Category Overrides**, set a different maximum discount for a product category. Leave a field empty to use the global setting. A category's own **Margin Floor (%)** changes the low-margin warning shown on that category's lines in the quote builder; the approval check at Finalize compares the whole quote's margin with the global floor.
 3. Click **Save Settings**.
 
+![Quotes tab in Settings with the Pricing Governance limits and the table of category overrides]({{ "/assets/images/screenshots/troubleshooting/finalize-asks-for-approval/04-pricing-governance.png" | relative_url }}){: width="2720" height="1955" loading="lazy" }
+*1 to 3 are the limits for every quote. Per-Category Overrides, 4, sets them for one kind of product. Click Save Settings, 5.*
+{: .qo-shot }
+
 ## Finalize is refused with a message
 
 | Message | Why | What to do |

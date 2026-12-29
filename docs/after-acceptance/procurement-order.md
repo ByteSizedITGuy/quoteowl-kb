@@ -43,6 +43,10 @@ You can also enter an order by hand. See [Create a procurement order without a q
 - The dates the order was created and last updated.
 - The order **status**. Pick a new status and it saves at once. See [The procurement list]({{ "/docs/after-acceptance/procurement-list/" | relative_url }}) for what each status means.
 
+![Procurement order page with its title, status menu, Client Order Tracker and Syncro Invoices sections numbered]({{ "/assets/images/screenshots/after-acceptance/procurement-order/01-order-page.png" | relative_url }}){: width="2720" height="1868" loading="lazy" }
+*One page holds everything for one accepted quote: its number, 1, status, 2, client tracker, 3, and Syncro invoices, 4. Notes and items follow below.*
+{: .qo-shot }
+
 ## Client Order Tracker
 
 This section creates and manages the page your client follows their order on. See [The order tracker]({{ "/docs/after-acceptance/order-tracker/" | relative_url }}).

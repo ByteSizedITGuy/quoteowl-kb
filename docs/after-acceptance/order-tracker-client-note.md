@@ -25,6 +25,10 @@ Anything you write in this note is published to the client. It is not the intern
 3. Type the note.
 4. Click **Save note**.
 
+![Client Order Tracker section with the note heading, the note editor and the Save note button numbered]({{ "/assets/images/screenshots/after-acceptance/order-tracker-client-note/01-write-the-note.png" | relative_url }}){: width="2720" height="1776" loading="lazy" }
+*Under Note shown to the customer, 1, type the note, 2, then click Save note, 3. It does not save by itself.*
+{: .qo-shot }
+
 The note does not save by itself. Until you click **Save note** the page reads "Unsaved changes — the customer still sees the saved version."
 
 You can use headings, bold, italic, bulleted and numbered lists, block quotes and links. Links must start with `https://`. Images and other formatting are removed.
@@ -48,6 +52,10 @@ The line under the editor tells you the current state:
 - **In the tracker email:** a short plain-text excerpt under "A note from us", followed by a **Read the full update** link to the tracker. A note of 200 characters or fewer appears whole. A longer note is cut at a word and ends with "…". The tracker page always holds the current version, so an old email never contradicts it for long.
 
 With no note there is no **Notes** card and no section in the email.
+
+![Client order tracker with the Notes card below the items table outlined]({{ "/assets/images/screenshots/after-acceptance/order-tracker-client-note/02-note-on-the-tracker.png" | relative_url }}){: width="2720" height="1872" loading="lazy" }
+*The client reads the full note below the items.*
+{: .qo-shot }
 
 ## Related
 

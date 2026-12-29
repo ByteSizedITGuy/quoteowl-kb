@@ -12,6 +12,10 @@ The quote builder is the screen where you put a quote together. This article wal
 
 Open it by clicking a quote's title on the **Quotes** screen, or by creating a new quote.
 
+![The whole quote builder with its header, quote details, line items and totals bar numbered]({{ "/assets/images/screenshots/quotes/quote-builder-tour/01-whole-builder.png" | relative_url }}){: width="2720" height="2309" loading="lazy" }
+*From top to bottom: the header and its buttons, 1, the quote details, 2, the line items, 3, and the totals bar, 4, which stays in view.*
+{: .qo-shot }
+
 ## The header
 
 - **← Back to Quotes.** If you have unsaved changes, QuoteOwl asks **Leave without saving?** first.
@@ -84,6 +88,10 @@ See [Add line items]({{ "/docs/quotes/add-line-items/" | relative_url }}), [Line
 
 A panel for the optional summary at the top of the client's quote. See [The Cost Summary]({{ "/docs/quotes/cost-summary/" | relative_url }}).
 
+![The Cost Summary panel in the builder with its settings beside a preview chart]({{ "/assets/images/screenshots/quotes/quote-builder-tour/06-cost-summary.png" | relative_url }}){: width="2720" height="1656" loading="lazy" }
+*Switch the Cost Summary on with 1. Settings 2 to 7 shape it, and the preview, 8, changes as you go.*
+{: .qo-shot }
+
 ## Quote Settings & Enhancements
 
 - **Notes.** Free text for this quote. Notes are printed on the client's quote page and on the PDF, so write them for the client.
@@ -116,6 +124,10 @@ These panels stay usable after the quote is finalized, because they do not chang
 
 An **Attachments** panel sits above **Follow-up Reminders**. See [Attachments]({{ "/docs/quotes/attachments/" | relative_url }}).
 
+![The bottom of the quote builder with the Attachments, Follow-up Reminders and Order Tracker panels numbered]({{ "/assets/images/screenshots/quotes/quote-builder-tour/08-below-the-form.png" | relative_url }}){: width="2720" height="2521" loading="lazy" }
+*Below the form you find attachments, 1, follow-up reminders, 2, and the order tracker setting, 3.*
+{: .qo-shot }
+
 ## The totals bar
 
 A bar fixed to the bottom of the screen shows the quote's figures as you work.
@@ -130,6 +142,10 @@ A bar fixed to the bottom of the screen shows the quote's figures as you work.
 - **Saved**, **Unsaved changes** or **Saving...**, and the quote's status.
 
 MRR is the monthly recurring total. NRR is the one-time total. Margin, cost and profit are shown only to users who are allowed to see cost. See [Margin, cost and who can see them]({{ "/docs/quotes/margin-and-cost/" | relative_url }}).
+
+![The quote builder with the totals bar fixed at the bottom, its figures, save status and Finalize button numbered]({{ "/assets/images/screenshots/quotes/quote-builder-tour/09-totals-and-actions.png" | relative_url }}){: width="2720" height="2068" loading="lazy" }
+*1 is the total, 2 your margins, 3 the monthly and one-time parts, 4 your cost and profit. 5 shows the quote is saved, and 6 finalizes it.*
+{: .qo-shot }
 
 ## The action bar
 

@@ -18,6 +18,10 @@ Go to **QuoteOwl → FAQ & Setup**. The checklist is at the top of the page, wit
 
 You can also click **View Getting Started** in the banner that appears on QuoteOwl screens.
 
+![FAQ and Setup Guide page with the Getting Started checklist, its progress count and ticked items]({{ "/assets/images/screenshots/getting-started/getting-started-checklist/01-checklist.png" | relative_url }}){: width="2720" height="2063" loading="lazy" }
+*Open FAQ & Setup, 1. The bar, 2, shows how far you are, 3 is a finished item, and Learn more, 4, opens its help.*
+{: .qo-shot }
+
 ## The items
 
 ![Getting Started checklist with the three External Configuration items numbered]({{ "/assets/images/screenshots/getting-started/getting-started-checklist/02-items-you-tick.png" | relative_url }}){: width="2720" height="2426" loading="lazy" }

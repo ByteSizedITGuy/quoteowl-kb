@@ -46,6 +46,10 @@ Give the discount a label that says why the client is getting it: "Bundle discou
 
 Section discounts are not available on term pricing sections, projects or project phases.
 
+![A section being edited, with the discount type, value, label, show to client box and Save numbered]({{ "/assets/images/screenshots/tips/make-discounts-visible/02-section-discount.png" | relative_url }}){: width="2720" height="2208" loading="lazy" }
+*For a section discount, choose the type (1), the value (2) and a label (3). 4 decides if the client sees it, and 5 is Save.*
+{: .qo-shot }
+
 ### Check the discount is shown to the client
 
 {% include beta.html since="1.22.57" %}
@@ -70,9 +74,17 @@ Use two lines when a quote has a large one-time saving and a monthly saving. A s
 {: .note }
 This setting is fixed when the quote is finalized. To change it afterwards, revise the quote.
 
+![Settings on the Quotes tab with the discount savings and item card choices numbered]({{ "/assets/images/screenshots/tips/make-discounts-visible/04-how-savings-are-shown.png" | relative_url }}){: width="2720" height="2100" loading="lazy" }
+*Choose in 1 whether new quotes show savings as one line or as two. 2 sets one or two item cards per row.*
+{: .qo-shot }
+
 ## Point the client at the breakdown
 
 On a computer the side panel has a **Financials breakdown** button. It lists, section by section, what the client pays, the price before discounts and the saving with a percentage. Mention it when a client asks "where does the saving come from?"
+
+![Client quote page with Due at signing, Balance due at go-live and Monthly from go-live marked]({{ "/assets/images/screenshots/tips/make-discounts-visible/03-client-sees-savings.png" | relative_url }}){: width="2720" height="1958" loading="lazy" }
+*The side panel shows the client what they save above the totals. Here the totals are split: at signing, 1, at go-live, 2, and each month, 3.*
+{: .qo-shot }
 
 ## Things that hide a saving
 

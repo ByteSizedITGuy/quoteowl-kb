@@ -37,6 +37,10 @@ The client's own details are not saved in the template.
 
 When you create a quote, the **New Quote** screen offers "Start from scratch or choose a template." Pick the template, or **Start Blank**.
 
+![New Quote page with a saved template beside the Start Blank card]({{ "/assets/images/screenshots/tips/templates-and-bundles/02-start-from-template.png" | relative_url }}){: width="2720" height="1500" loading="lazy" }
+*Pick a template, 2, instead of Start Blank, 1.*
+{: .qo-shot }
+
 ### Tips for templates
 
 - **Name them for the situation, not the client.** "Small office, under 10 users" is easier to choose from than "Acme quote copy".
@@ -56,6 +60,10 @@ You can attach files to a template, for example your standard service agreement.
 1. In the quote builder, click **+ Add Product**.
 2. Open the **Bundles** tab.
 3. Expand the bundle and click **Add Bundle**.
+
+![Add Products window on the Bundles tab with one bundle and the Add Bundle button marked]({{ "/assets/images/screenshots/tips/templates-and-bundles/03-add-a-bundle.png" | relative_url }}){: width="2720" height="2208" loading="lazy" }
+*Open the Bundles tab, 1, check what is inside, 2, then click Add Bundle, 3.*
+{: .qo-shot }
 
 Every product in the bundle is added as its own line, priced from your catalog. Products you have made inactive are skipped, and the builder tells you which.
 

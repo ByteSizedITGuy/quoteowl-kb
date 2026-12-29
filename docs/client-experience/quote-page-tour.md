@@ -98,10 +98,14 @@ A card can also carry these markers:
 | **Billed by** and a vendor name | The vendor bills the client directly for this item. It is shown with a price but is not in your totals. |
 | **Credit** | The item is a credit and reduces the total. |
 
+![Client quote page with a quantity control, a ticked item, an item marked Optional and not included, the totals and the item count numbered 1 to 5]({{ "/assets/images/screenshots/client-experience/quote-page-tour/03-item-card-markers.png" | relative_url }}){: width="2720" height="1690" loading="lazy" }
+*1 changes a quantity, 2 is an optional item that is ticked, 3 is one that is not. The totals, 4, and the item count, 5, follow every change.*
+{: .qo-shot }
+
 The client can click an ordinary item card to open a small window with the item's **Quantity**, **Unit Price**, **Discount** and **Line Total**. It closes with the X, a click outside it or the Escape key.
 
-![Managed IT window with quantity 12, $155.00 a month each and a line total of $1,860.00]({{ "/assets/images/screenshots/client-experience/quote-page-tour/02-item-details-window.png" | relative_url }}){: width="492" height="263" loading="lazy" }
-*Clicking an item shows how its price adds up.*
+![Item details window open over the client quote page, with quantity, unit price and line total marked]({{ "/assets/images/screenshots/client-experience/quote-page-tour/04-item-details-window.png" | relative_url }}){: width="2720" height="1949" loading="lazy" }
+*Click a card to see its quantity, 1, unit price, 2, and line total, 3. The X, 4, closes the window.*
 {: .qo-shot }
 
 ### Parts in the beta release channel
@@ -132,8 +136,8 @@ On a computer a panel on the right stays in view while the client scrolls. It ho
 
 Every figure in the panel changes at once when the client changes a choice.
 
-![Financials breakdown window with one-time, monthly and first month totals]({{ "/assets/images/screenshots/client-experience/quote-page-tour/03-financials-breakdown.png" | relative_url }}){: width="492" height="460" loading="lazy" }
-*Financials breakdown splits one-time and monthly costs.*
+![Financials breakdown window open over the client quote page, with the monthly, one-time and first month totals marked]({{ "/assets/images/screenshots/client-experience/quote-page-tour/05-financials-breakdown.png" | relative_url }}){: width="2720" height="1949" loading="lazy" }
+*Financials breakdown, 1, opens this window: the monthly total, 2, the one-time total, 3, and what is due in the first month, 4.*
 {: .qo-shot }
 
 ## On a phone
@@ -144,11 +148,11 @@ On a phone or a narrow window the rail and the side panel are not shown. Instead
 - item cards are full width;
 - a bar stays at the bottom of the screen with the headline figure, a **View Summary** button and an **Accept Proposal** button.
 
-**View Summary** slides up a panel titled **Investment Summary** with the totals rows of the side panel: **One-Time**, **Monthly Recurring**, **Discount Savings**, the headline figure, **Estimated vendor cost** and the item count. It has no **Project Total** row and no **Financials breakdown** button. The client closes it with the X.
-
-![Quote page at phone width with section buttons and a bottom bar]({{ "/assets/images/screenshots/client-experience/quote-page-tour/05-on-a-phone.png" | relative_url }}){: width="485" height="992" loading="lazy" }
-*On a phone the totals move to a bar at the bottom.*
+![Client quote page at phone width with section buttons at the top and a bottom bar]({{ "/assets/images/screenshots/client-experience/quote-page-tour/06-on-a-phone.png" | relative_url }}){: width="2720" height="2250" loading="lazy" }
+*On a phone, the section buttons, 1, sit at the top, and the total and Accept Proposal, 2, at the bottom.*
 {: .qo-shot }
+
+**View Summary** slides up a panel titled **Investment Summary** with the totals rows of the side panel: **One-Time**, **Monthly Recurring**, **Discount Savings**, the headline figure, **Estimated vendor cost** and the item count. It has no **Project Total** row and no **Financials breakdown** button. The client closes it with the X.
 
 ![Investment Summary panel open over the quote page on a phone]({{ "/assets/images/screenshots/client-experience/quote-page-tour/06-phone-investment-summary.png" | relative_url }}){: width="485" height="992" loading="lazy" }
 *View Summary opens the totals.*

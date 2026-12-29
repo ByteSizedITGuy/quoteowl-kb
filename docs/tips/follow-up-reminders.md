@@ -51,9 +51,17 @@ If you switch reminders on for a quote that has been open for longer than your g
 
 A client needs time to read a proposal and talk to colleagues. A gap of a few days between contacts is the least that reads as patient. For larger deals, use a longer gap and fewer reminders.
 
+![Follow-Up Nudges card on the Quotes tab with the enable box and three timing fields numbered]({{ "/assets/images/screenshots/tips/follow-up-reminders/02-site-wide-timing.png" | relative_url }}){: width="2720" height="1943" loading="lazy" }
+*Tick 1, then set the days between reminders for viewed quotes, 2, and unopened quotes, 3. 4 limits how many each quote gets.*
+{: .qo-shot }
+
 ### Write the message like a person
 
 You set the reminder's subject and message in **Settings** → **Quotes**. Write one that offers help ("Happy to walk you through the options") instead of one that chases ("You have not responded").
+
+![Email subject and body boxes in the Follow-Up Nudges card with the template variables and Save Settings numbered]({{ "/assets/images/screenshots/tips/follow-up-reminders/03-reminder-wording.png" | relative_url }}){: width="2720" height="2207" loading="lazy" }
+*Write the subject, 1, and body, 2, using the variables in 3, then click Save Settings, 4. Empty boxes use the standard wording.*
+{: .qo-shot }
 
 ### Match the reminders to the validity period
 

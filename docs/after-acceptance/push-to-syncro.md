@@ -81,6 +81,11 @@ Use this when automatic push is off, or to create an extra record such as a tick
 
 1. Open the accepted quote in the quote builder.
 2. In the action bar, click **Push to Syncro**.
+
+   ![Accepted quote with the Push to Syncro button outlined at the top and in the bottom bar]({{ "/assets/images/screenshots/after-acceptance/push-to-syncro/03-push-to-syncro-button.png" | relative_url }}){: width="2720" height="2059" loading="lazy" }
+   *Push to Syncro appears once a quote is accepted, at the top, 1, and in the bottom bar, 2.*
+   {: .qo-shot }
+
 3. Choose **Invoice**, **Estimate** or **Ticket**.
 4. Click **Push to Syncro**.
 

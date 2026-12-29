@@ -10,6 +10,10 @@ description: Close a client's order tracker link, open it again, and know which 
 
 Hiding a tracker closes its link. Anyone who opens it, including a client you already sent it to, sees the "Order Status Unavailable" page. Nothing is deleted. The steps, the note and the payment link stay, and you can still edit them.
 
+![Client page with the heading Order Status Unavailable]({{ "/assets/images/screenshots/after-acceptance/order-tracker-hide-show/03-client-sees-unavailable.png" | relative_url }}){: width="2720" height="1463" loading="lazy" }
+*This is what the client sees while the tracker is hidden.*
+{: .qo-shot }
+
 Hiding a tracker does not cancel or change the order.
 
 ## Before you start
@@ -20,6 +24,11 @@ You need the QuoteOwl **Admin** role to hide or show a tracker on the **Procurem
 
 1. Go to **Procurement** and open the order.
 2. In the **Client Order Tracker** section, click **Hide Tracker**.
+
+   ![Client Order Tracker section of an order with the Hide Tracker button outlined]({{ "/assets/images/screenshots/after-acceptance/order-tracker-hide-show/01-hide-tracker.png" | relative_url }}){: width="2720" height="1546" loading="lazy" }
+   *Click Hide Tracker to close the client's link.*
+   {: .qo-shot }
+
 3. Confirm with **Hide tracker**.
 
 The section then shows "Order tracker is hidden from clients."
@@ -29,6 +38,10 @@ The section then shows "Order tracker is hidden from clients."
 On the order page, click **Show Tracker**. The link works again at once.
 
 Hiding a tracker by hand unticks the quote's **Order Tracker** box, and showing it ticks the box again.
+
+![Client Order Tracker section saying the tracker is hidden from clients, with the Show Tracker button marked]({{ "/assets/images/screenshots/after-acceptance/order-tracker-hide-show/02-hidden-tracker.png" | relative_url }}){: width="2720" height="1495" loading="lazy" }
+*Show Tracker opens the link again at once.*
+{: .qo-shot }
 
 ## Events that hide a tracker for you
 
@@ -71,6 +84,10 @@ On the stable release, unarchiving a quote shows any hidden tracker of that quot
 {% include beta.html since="1.22.56" %}
 
 Each row of the procurement list has a button to hide the client link of a live tracker and a button to show a hidden one again. You can also tick several orders and click **Hide Client Links**. Links already hidden are left as they are. See [The procurement list]({{ "/docs/after-acceptance/procurement-list/" | relative_url }}).
+
+![Hide window over the procurement list asking to confirm, with the Hide link button outlined]({{ "/assets/images/screenshots/after-acceptance/order-tracker-hide-show/04-hide-from-the-list.png" | relative_url }}){: width="2720" height="1546" loading="lazy" }
+*You can also hide the link from the procurement list. Click Hide link to confirm.*
+{: .qo-shot }
 
 ## Related
 

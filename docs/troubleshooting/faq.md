@@ -40,6 +40,10 @@ Exclude the client pages from every cache: `/quote/*` and `/order-tracker/*`. Al
 
 Open **FAQ & Setup** in the QuoteOwl menu. The **Getting Started** checklist is at the top. Some items tick themselves as you complete them; the ones about caching and email you tick yourself once you have checked them.
 
+![FAQ & Setup Guide page with the menu item and the Getting Started checklist, 8 of 13 complete, numbered]({{ "/assets/images/screenshots/troubleshooting/faq/01-getting-started-checklist.png" | relative_url }}){: width="2720" height="2640" loading="lazy" }
+*Open FAQ & Setup, 1. The Getting Started checklist, 2, is at the top.*
+{: .qo-shot }
+
 ## Building and sending quotes
 
 ### Does finalizing a quote email it to my client?
@@ -54,9 +58,17 @@ Not the sent quote itself. Click **Revise Quote** to make a new version, change 
 
 The **Client link** is for your client: opening it marks the quote **Viewed**, and the client accepts through it. The **Review link** is for you or a partner: it shows the same finalized quote, is not counted as a view, and cannot be used to accept. Never send the review link to the client.
 
+![Quote Finalized window over the quote, with the client link, Copy and Send Email to Client]({{ "/assets/images/screenshots/troubleshooting/faq/02-client-link-and-review-link.png" | relative_url }}){: width="2720" height="2079" loading="lazy" }
+*The client link, 1, lets your client accept the quote. 2 emails that link to them. The review link in the same window is only for looking.*
+{: .qo-shot }
+
 ### How do I know whether my client has looked at the quote?
 
 The quote's status changes from **Sent** to **Viewed**. The Quotes list shows the number of views, and the **Activity** panel on the quote lists each one. A **Hot** badge marks a quote opened three or more times in the last 48 hours. Your own visits while signed in to QuoteOwl are not counted.
+
+![Quotes list with a padlock and a 0/5 views badge under the title of one quote]({{ "/assets/images/screenshots/troubleshooting/faq/03-viewed-status-and-count.png" | relative_url }}){: width="2720" height="1799" loading="lazy" }
+*2 counts how often your client has opened the quote, out of the limit you set. The status changes to Viewed after the first time. 1 means it has a password.*
+{: .qo-shot }
 
 ### How long is a quote valid?
 
@@ -191,6 +203,10 @@ No. ZohoSign e-signature is optional. Without it, the client's acceptance on the
 ### Why can a colleague not see cost?
 
 Their **View Cost** permission is off. An Admin ticks it under **Settings → Team**.
+
+![Team table with the three permission columns and the remove button numbered]({{ "/assets/images/screenshots/troubleshooting/faq/04-view-cost-permission.png" | relative_url }}){: width="2720" height="1546" loading="lazy" }
+*On the Team tab, an Admin ticks View Cost, 1, on the person's row. 2 and 3 let them see and edit everyone's quotes, and 4 removes their role.*
+{: .qo-shot }
 
 ## Cost Summary
 

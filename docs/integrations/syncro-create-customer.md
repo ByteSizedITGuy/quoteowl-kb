@@ -24,6 +24,10 @@ Clients live in Syncro. When you need to quote a company that is in neither syst
    *Search for the company in 1. When nothing matches, click New client, 2.*
    {: .qo-shot }
 
+   ![Clients page with the Clients menu item and the New client button outlined]({{ "/assets/images/screenshots/integrations/syncro-create-customer/02-new-client-on-clients-page.png" | relative_url }}){: width="2720" height="1546" loading="lazy" }
+   *Clients, 1, has a New client button too, 2.*
+   {: .qo-shot }
+
 2. Type the **Company name**. It is required.
 3. Optional: fill in **Contact name**, **Email**, **Phone** and **Address**.
 4. Click **Search Syncro**.

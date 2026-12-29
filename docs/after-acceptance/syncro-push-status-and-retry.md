@@ -34,6 +34,10 @@ Open the order under **Procurement**. When something did not reach Syncro, a red
 
 Tick **Sync errors only** to list the orders with a red cross.
 
+![Procurement list with the Sync column and the Sync errors only tick box marked]({{ "/assets/images/screenshots/after-acceptance/syncro-push-status-and-retry/02-sync-column.png" | relative_url }}){: width="2720" height="1408" loading="lazy" }
+*The Sync column, 1, shows at a glance which orders need you. Sync errors only, 2, hides the rest.*
+{: .qo-shot }
+
 The dashboard and the number beside **Procurement** in the menu count the same failures: split billing, single invoices, estimates, tickets and pushes by hand. Under the dashboard box, **See the sync errors in the Syncro Push Log** opens the log.
 
 ### In the Syncro Push Log

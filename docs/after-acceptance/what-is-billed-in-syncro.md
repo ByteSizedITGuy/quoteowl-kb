@@ -57,6 +57,10 @@ For an ordinary quote, the invoice or estimate carries the customer and the line
 
 On the accepted quote, the **Acceptance Details** panel has a **What Was Accepted** table. For each line it shows **Included**, **Declined** or **Scope**, and marks lines billed by a vendor. Compare it with the Syncro invoice if a client questions a bill.
 
+![What Was Accepted table on an accepted quote, with lines marked Included or Declined and a line billed by the vendor]({{ "/assets/images/screenshots/after-acceptance/what-is-billed-in-syncro/01-what-was-accepted.png" | relative_url }}){: width="2720" height="2130" loading="lazy" }
+*Compare this table with the Syncro invoice.*
+{: .qo-shot }
+
 ## An acceptance you recorded yourself
 
 A quote you marked as accepted is billed as offered, with the default choice for every option and term, unless you set the customer's configuration in the dialog. See [Record an acceptance yourself]({{ "/docs/after-acceptance/record-acceptance-manually/" | relative_url }}).

@@ -17,12 +17,18 @@ QuoteOwl updates arrive through the normal WordPress update screen, like any oth
 
 ## Install an update
 
-![QuoteOwl row on the WordPress Plugins screen offering version 1.22.65 with an update now link]({{ "/assets/images/screenshots/getting-started/updating-quoteowl/01-plugins-update-now.png" | relative_url }}){: width="1094" height="147" loading="lazy" }
-*When a new version is out, update QuoteOwl from Plugins.*
-{: .qo-shot }
-
 1. In WordPress, go to **Dashboard → Updates** (or **Plugins**).
+
+   ![WordPress Plugins screen with the QuoteOwl row offering a new version and the update now link outlined]({{ "/assets/images/screenshots/getting-started/updating-quoteowl/01-plugins-update-now.png" | relative_url }}){: width="2720" height="1500" loading="lazy" }
+   *Open Plugins, 1. When a new version is out, QuoteOwl's row, 2, says so. Click update now, 3.*
+   {: .qo-shot }
+
 2. When a QuoteOwl update is listed, update it as you would any plugin.
+
+   ![WordPress Updates screen with QuoteOwl ticked and the Update Plugins button outlined]({{ "/assets/images/screenshots/getting-started/updating-quoteowl/02-wordpress-updates-page.png" | relative_url }}){: width="2720" height="1540" loading="lazy" }
+   *Or open Dashboard, Updates, 1, tick QuoteOwl, 2, and click Update Plugins, 3.*
+   {: .qo-shot }
+
 3. Afterwards, go to **Settings → Permalinks** in WordPress and click **Save Changes**.
 
    ![WordPress Permalink Settings page with Permalinks in the left menu and the Save Changes button numbered]({{ "/assets/images/screenshots/getting-started/updating-quoteowl/03-permalinks-save-changes.png" | relative_url }}){: width="2720" height="2286" loading="lazy" }
@@ -60,6 +66,11 @@ You do not normally need this: updates arrive through WordPress. If you prefer t
 1. Sign in at [quoteowl.tech](https://quoteowl.tech/login) and click **All versions & channels** on your dashboard.
 2. Click **Download** next to the release you want. Choose a version higher than the one your site runs.
 3. In WordPress, go to **Plugins → Add New Plugin → Upload Plugin**, choose the .zip file and click **Install Now**.
+
+   ![WordPress Add Plugins screen with the upload box open and Upload Plugin, Choose File and Install Now numbered]({{ "/assets/images/screenshots/getting-started/updating-quoteowl/05-upload-plugin.png" | relative_url }}){: width="2720" height="1313" loading="lazy" }
+   *Click Upload Plugin, 1, pick the .zip file with Choose File, 2, then click Install Now, 3.*
+   {: .qo-shot }
+
 4. Click **Replace current with uploaded**. Your license, settings and quotes stay as they are.
 5. Save your permalinks and clear your caches, as in steps 3 and 4 of [Install an update](#install-an-update).
 

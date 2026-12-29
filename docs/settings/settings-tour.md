@@ -104,6 +104,10 @@ On the beta channel the **Quotes** tab also has a **Quote Attachments** card, be
 | **Updates** | Your release channel and the **Check Now** button. | [Updating QuoteOwl and release channels]({{ "/docs/getting-started/updating-quoteowl/" | relative_url }}) |
 | **Settings Snapshots** | Save and restore your configuration. | [Settings snapshots]({{ "/docs/settings/settings-snapshots/" | relative_url }}) |
 
+![Settings Snapshots card on the System tab with the take, restore and delete buttons numbered]({{ "/assets/images/screenshots/settings/settings-tour/05-system-tab.png" | relative_url }}){: width="2720" height="1619" loading="lazy" }
+*The System tab, 1, has updates and settings snapshots. 2 takes a snapshot, 3 brings one back and 4 deletes it.*
+{: .qo-shot }
+
 ## Settings that are not on this screen
 
 Some things are managed on their own pages in the QuoteOwl sidebar:
@@ -119,3 +123,7 @@ Some things are managed on their own pages in the QuoteOwl sidebar:
 | **FAQ & Setup** | The Getting Started checklist and the in-product FAQ. | [The Getting Started checklist]({{ "/docs/getting-started/getting-started-checklist/" | relative_url }}) |
 
 Some settings belong to one quote and are set in the quote builder, not here: its expiry date, viewer password, view limit, follow-up reminders, order tracker switch and display choices. See [Building and sending quotes]({{ "/docs/quotes/" | relative_url }}).
+
+![QuoteOwl Dashboard with Quotes, Clients, Products, Procurement and Syncro Push Log numbered in the left menu]({{ "/assets/images/screenshots/settings/settings-tour/06-sidebar-pages.png" | relative_url }}){: width="2720" height="2417" loading="lazy" }
+*These pages have their own place in the left menu instead of a tab in Settings, such as Clients, 2, Products, 3, Procurement, 4, and Syncro Push Log, 5. 1 is Quotes.*
+{: .qo-shot }

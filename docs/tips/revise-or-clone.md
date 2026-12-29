@@ -38,6 +38,10 @@ What follows from a revision:
 - **The new version keeps the quote's settings.** The quote's owner, its follow-up reminder switches and its order tracker setting carry over.
 - **Your quotes list keeps the versions together.** Each quote shows its version, and earlier versions sit behind the newest one.
 
+![Quotes list with one row expanded to show versions 1 and 2, and the revise icon marked on version 1]({{ "/assets/images/screenshots/tips/revise-or-clone/02-versions-in-quotes-list.png" | relative_url }}){: width="2720" height="1822" loading="lazy" }
+*A revision stays with its quote: 1 opens the versions, 2 is the earlier one, 3 starts a new version from it. A clone gets a row of its own.*
+{: .qo-shot }
+
 {: .important }
 Until you finalize and send the new version, the client's link still shows the old one. Do not tell the client "check the link again" before you have sent it.
 

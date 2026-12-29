@@ -49,6 +49,10 @@ If the link uses `{invoice_number}` and the order has no invoice number yet when
 - A link that came from the default shows the client a pay button only once the order's invoice is linked in Syncro or its payment status is set by hand. This stops the button from asking for money on an order QuoteOwl knows nothing about.
 - A link you save on the order page shows the button until the order is paid.
 
+![Client order tracker page with the Pay Now button outlined]({{ "/assets/images/screenshots/integrations/payment-link/02-pay-button-on-tracker.png" | relative_url }}){: width="2720" height="1967" loading="lazy" }
+*The client pays from this button on the order tracker.*
+{: .qo-shot }
+
 ## Rules for the link
 
 | Rule | Message if broken |

@@ -46,6 +46,10 @@ In earlier versions, including the stable release, only failed invoice and estim
 - **List View** shows one row per order.
 - **By Vendor** groups items by vendor: "{Vendor name} (N items across M orders)". Click a vendor to see its items with the columns **Item Name**, **Qty**, **Type**, **Status**, **Tracking #** and **Vendor Order #**. Use it to place one purchase with a vendor for several clients. This view is read-only and lists only items marked as external vendor items. See [Vendors]({{ "/docs/after-acceptance/vendors/" | relative_url }}).
 
+![Procurement page in the By Vendor view with two vendors and the items to buy from each]({{ "/assets/images/screenshots/after-acceptance/procurement-list/03-by-vendor.png" | relative_url }}){: width="2720" height="1500" loading="lazy" }
+*By Vendor, 1, groups items by who you buy them from, so you can order for several clients at once.*
+{: .qo-shot }
+
 ## Find an order
 
 - **Search** by client name, quote title, or the reference of an order entered by hand. Search does not match order numbers or item names.
@@ -56,6 +60,10 @@ In earlier versions, including the stable release, only failed invoice and estim
 - **Sync errors only**: orders whose push to Syncro failed.
 
 The list shows 25 orders per page, newest first.
+
+![Procurement list with the search box, the filter menus, the All, One-Time and Recurring buttons and the Sync errors only box numbered]({{ "/assets/images/screenshots/after-acceptance/procurement-list/04-find-an-order.png" | relative_url }}){: width="2720" height="1408" loading="lazy" }
+*Search, 1, or narrow the list with the menus, 2, the billing type, 3, and Sync errors only, 4.*
+{: .qo-shot }
 
 ## Order statuses
 
@@ -93,6 +101,10 @@ On the stable release the list has no tabs. A status filter that starts on **Ope
 | **Tracker** | **No tracker**, or **Active**, **Hidden** or **Superseded**, with how often the client opened it and any pay button clicks. |
 | **Sync** | A green check when the quote was pushed to Syncro, an amber dot when no push is recorded yet, a red cross when a push failed and has not succeeded since, and a grey dash for an order with no quote. |
 | **Updated** | The date of the last change. |
+
+![Procurement list with the Payment, Tracker and Sync columns and the row buttons of one order numbered]({{ "/assets/images/screenshots/after-acceptance/procurement-list/05-row-buttons.png" | relative_url }}){: width="2720" height="1408" loading="lazy" }
+*Each row shows the payment, 1, the tracker, 2, and the Syncro push, 3. The buttons, 4, act on that order.*
+{: .qo-shot }
 
 ### The grey circle in the Sync column
 {% include beta.html since="1.22.58" %}

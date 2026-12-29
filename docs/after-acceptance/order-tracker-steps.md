@@ -44,6 +44,10 @@ Each row has:
 | **↑** and **↓** | Move the step up or down. |
 | **Delete** | Removes the step after you confirm. It disappears from the client's page the next time they open it. |
 
+![Tracker steps editor on an order with the tick box, name, dates, Client sees box, arrows and Delete numbered 1 to 7]({{ "/assets/images/screenshots/after-acceptance/order-tracker-steps/01-tracker-steps-editor.png" | relative_url }}){: width="2720" height="1667" loading="lazy" }
+*Tick a step, 1, rename it, 2, and set its dates, 3 and 4. Client sees, 5, shows it to the client, the arrows, 6, move it, and Delete, 7, removes it.*
+{: .qo-shot }
+
 To add a step, type its name in the box that reads "New step, e.g. On-site install" and click **Add step**. The new step goes to the end of the list.
 
 Each change saves by itself. There is no Save button.
@@ -73,6 +77,10 @@ The editor shows a note under the payment step. Read it before you rename the st
 | Upcoming | Every later open step. | A grey dot. |
 
 A step you did not mark **Client sees** is left out. With no visible steps the **Order Progress** card is not shown at all. With exactly one visible step the client sees a single badge in place of a timeline.
+
+![Client order tracker with a completed, a waiting, an in progress and an upcoming step numbered on the Order Progress timeline]({{ "/assets/images/screenshots/after-acceptance/order-tracker-steps/02-steps-on-the-client-page.png" | relative_url }}){: width="2720" height="1566" loading="lazy" }
+*The client sees four kinds of step: completed, 1, waiting, 2, in progress, 3, and upcoming, 4.*
+{: .qo-shot }
 
 ### Waiting steps
 {% include beta.html since="1.22.56" %}

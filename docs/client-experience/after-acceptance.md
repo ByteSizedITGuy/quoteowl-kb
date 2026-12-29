@@ -28,6 +28,10 @@ The same link now opens the accepted page. From top to bottom it shows:
 4. **Your contact details**: email address, phone number and address, unless you switched them off.
 5. **View Proposal Details**, a fold-out that holds the whole quote as accepted.
 
+![Accepted client page with the Proposal Accepted banner, the confirmation message, View Proposal Details and the Accepted marker numbered 1 to 4]({{ "/assets/images/screenshots/client-experience/after-acceptance/01-accepted-page.png" | relative_url }}){: width="2720" height="1967" loading="lazy" }
+*The client sees that the proposal is accepted, 1, your confirmation message, 2, and the quote folded below it, 3. Accepted, 4, replaces the button.*
+{: .qo-shot }
+
 In the side panel and on the phone's bottom bar, the Accept button is replaced by an **Accepted** marker.
 
 You set the confirmation heading, message, button and contact details under **Settings** → **Quotes** → **Confirmation Page**.

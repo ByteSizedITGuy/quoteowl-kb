@@ -66,6 +66,14 @@ A client logo is uploaded on the **Clients** screen, in the client's expanded ro
 
 Like your own branding, the client's logo is copied into the quote when you finalize it. Upload it before finalizing, or revise the quote afterwards.
 
+![The New Quote builder with the client, title, logo upload and Create Quote button numbered]({{ "/assets/images/screenshots/troubleshooting/logo-missing-in-pdf/03-client-logo-on-new-quote.png" | relative_url }}){: width="2720" height="2070" loading="lazy" }
+*While you make a quote, choose the client, 1, and add their logo with 3. 2 is the title and 4 creates the quote.*
+{: .qo-shot }
+
+![Clients page with a client's details open and the logo upload marked]({{ "/assets/images/screenshots/troubleshooting/logo-missing-in-pdf/04-client-logo-on-clients.png" | relative_url }}){: width="2720" height="1776" loading="lazy" }
+*You can also add the logo on the Clients page, 1: open the client with 2, then click Upload Logo, 3.*
+{: .qo-shot }
+
 ## What the PDF does differently from the web page
 
 These are intended, not faults:

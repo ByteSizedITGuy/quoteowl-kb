@@ -44,6 +44,10 @@ Use the table when the options are the same things at different levels, for exam
 
 Use cards when the options are different things, for example three different laptop models. Different names are natural here and the cards show each option's own items and descriptions.
 
+![Client quote page with three option cards, one selected and recommended, its included items below and the side panel totals, numbered 1 to 6]({{ "/assets/images/screenshots/tips/good-better-best/02-option-cards.png" | relative_url }}){: width="2720" height="1999" loading="lazy" }
+*1 is the choice, 2 your recommendation, 3 the selected option, 4 its saving, 5 its details, 6 the totals, which change with it.*
+{: .qo-shot }
+
 ### Choosing from the comparison table
 {% include beta.html since="1.22.56" %}
 
@@ -76,6 +80,10 @@ If each option is one item, you do not need a group. Create a section of type **
 ## What the client must do
 
 Any quote with a choose-one set asks the client to click **Confirm Configuration** before accepting, even if they keep the recommended option. Mention it when you send the quote; it is the step clients most often miss.
+
+![Next Steps with Configuration pending, Confirm Configuration, the agreement box and a grey Accept button numbered 1 to 5]({{ "/assets/images/screenshots/tips/good-better-best/04-confirm-configuration.png" | relative_url }}){: width="2720" height="1720" loading="lazy" }
+*While 1 shows, the client clicks 2 and ticks 3. Until then 4 says why the Accept button, 5, stays grey.*
+{: .qo-shot }
 
 ## Related
 

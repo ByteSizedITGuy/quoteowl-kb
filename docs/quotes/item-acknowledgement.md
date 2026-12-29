@@ -58,6 +58,10 @@ When the client accepts, QuoteOwl records which statements they ticked, in the w
 
 See [After a quote is accepted]({{ "/docs/after-acceptance/" | relative_url }}).
 
+![Acceptance Evidence on an accepted quote with the acknowledged item and its statement outlined]({{ "/assets/images/screenshots/quotes/item-acknowledgement/04-acceptance-record.png" | relative_url }}){: width="2720" height="2367" loading="lazy" }
+*The acceptance record keeps each statement as the client saw it.*
+{: .qo-shot }
+
 ## Where it is not available
 
 An item cannot require an acknowledgement when it is in:

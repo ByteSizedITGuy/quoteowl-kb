@@ -22,8 +22,8 @@ Go to **QuoteOwl → Clients**. Type in the search box to match the company name
 
 The table shows the **Company**, **Contact**, **Email**, **Phone** and the number of **Quotes** for each client. Click the arrow at the end of a row to open the client's details.
 
-![Clients page searched for billing, listing four sample companies]({{ "/assets/images/screenshots/settings/clients/01-find-a-client.png" | relative_url }}){: width="860" height="390" loading="lazy" }
-*Search by company, contact or email.*
+![Clients page with the search box and the arrow at the end of a row numbered]({{ "/assets/images/screenshots/settings/clients/01-find-a-client.png" | relative_url }}){: width="2720" height="1776" loading="lazy" }
+*Open Clients, 1. Search by company, contact or email, 2, then click a row's arrow, 3, for details.*
 {: .qo-shot }
 
 ## Add a client
@@ -35,8 +35,8 @@ The table shows the **Company**, **Contact**, **Email**, **Phone** and the numbe
    - click **Use this** beside the right match, to link the existing Syncro customer instead of making a second one. A close match is marked **Likely duplicate**; or
    - if nothing matches, click **Create in Syncro**. QuoteOwl creates the customer in Syncro and adds it here.
 
-![New client window that found Willow Creek Veterinary as a likely duplicate]({{ "/assets/images/screenshots/settings/clients/03-new-client-window.png" | relative_url }}){: width="636" height="585" loading="lazy" }
-*QuoteOwl looks for a match in Syncro first, so you don’t create a duplicate.*
+![New client window over the Clients page with the name, search button and a likely duplicate numbered]({{ "/assets/images/screenshots/settings/clients/02-new-client-window.png" | relative_url }}){: width="2720" height="1656" loading="lazy" }
+*Type the company name, 1, and click Search Syncro, 2. Likely duplicate, 3, warns you when the client is already there.*
 {: .qo-shot }
 
 The **Create in Syncro** button stays locked until you have searched for the exact name you typed. If you change the name, search again. This is what prevents duplicate customers in Syncro.
@@ -64,6 +64,10 @@ Opening a row shows:
 
 A quote appears in the history only if you are allowed to see it.
 
+![Opened client row with the details, logo, reseller and quote history sections numbered]({{ "/assets/images/screenshots/settings/clients/03-client-details.png" | relative_url }}){: width="2720" height="2079" loading="lazy" }
+*An open client shows the address and Syncro ID, 1, the logo, 2, the reseller setting, 3, and past quotes, 4. Start a new one with 5.*
+{: .qo-shot }
+
 ## Client logo
 
 A client's logo makes the quote look prepared for them.
@@ -87,6 +91,10 @@ Use this if another company sells your services to its own customers and you bil
    - Leave it empty for **no tier set**. Quotes for this reseller then carry no buy price until you enter one.
    - Enter **0** if the reseller pays list price. Empty and 0 are different answers.
 3. Click **Save reseller settings**.
+
+![Reseller section of an opened client row with the tick box, discount and save button numbered]({{ "/assets/images/screenshots/settings/clients/05-reseller-settings.png" | relative_url }}){: width="2720" height="2139" loading="lazy" }
+*Tick the box, 1, enter their discount, 2, and save, 3.*
+{: .qo-shot }
 
 A client marked as a reseller can then be chosen as the reseller on a reseller quote (**Create Reseller Quote** on the **Quotes** page). The reseller's buy price is never shown to the end customer. See [Building and sending quotes]({{ "/docs/quotes/" | relative_url }}).
 

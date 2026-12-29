@@ -22,6 +22,10 @@ Each item on a procurement order has a status. You use it to see where things st
 | **Delivered (to client)** | It reached the client. | Delivered |
 | **Setup Complete** | It is installed and configured at the client. | Setup Complete |
 
+![Client order tracker with an items table showing a different status for each item, Arrived and Delivered numbered]({{ "/assets/images/screenshots/after-acceptance/item-statuses/02-statuses-the-client-sees.png" | relative_url }}){: width="2720" height="1967" loading="lazy" }
+*The client sees Arrived, Preparing, 1, until the item is really theirs, 2.*
+{: .qo-shot }
+
 {: .warning }
 **Received** and **Delivered** are different events. Choose **Delivered (to client)** only when the client has the item. If you choose it when the item reaches your bench, the client's tracker tells them they already have equipment that is still with you.
 

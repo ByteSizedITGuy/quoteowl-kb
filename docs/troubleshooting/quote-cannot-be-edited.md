@@ -70,6 +70,10 @@ An accepted quote is the record of what your client agreed to. It cannot be edit
 - Click **Clone Quote** to create a new, independent draft called "Copy of" followed by the title. It starts at version 1 with its own link.
 - Change it, finalize it and send it as a new quote.
 
+![Accepted quote with the yellow sealed message and the Clone Quote button numbered]({{ "/assets/images/screenshots/troubleshooting/quote-cannot-be-edited/05-clone-accepted-quote.png" | relative_url }}){: width="2720" height="2059" loading="lazy" }
+*An accepted quote is sealed, 1. Clone Quote, 2, gives you a copy that you can change.*
+{: .qo-shot }
+
 ### The quote is Expired
 
 Open the Quotes list and use **Revise quote — creates a new version** on the row. In the builder an expired quote shows the note "This quote has expired — revise it to issue a new offer". Its **Preview** button reads **Preview what the client was sent**.

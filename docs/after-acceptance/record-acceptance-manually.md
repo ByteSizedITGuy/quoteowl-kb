@@ -67,6 +67,10 @@ What is billed:
 
 The **Acceptance Details** panel on the quote reads "Accepted on the customer's behalf by {your name}", with the method, the date, the customer contact and your note. It states that a team member recorded it, not the client. No signature and no details of the customer's device are captured, because the customer did not accept on the page.
 
+![Acceptance Details panel saying the quote was accepted on the customer's behalf, with method, date, contact and note]({{ "/assets/images/screenshots/after-acceptance/record-acceptance-manually/05-recorded-acceptance.png" | relative_url }}){: width="2720" height="2367" loading="lazy" }
+*The panel shows that you recorded it, how, and your note.*
+{: .qo-shot }
+
 ## If it is refused
 
 | Message | What to do |

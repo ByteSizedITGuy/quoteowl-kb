@@ -34,6 +34,10 @@ The client can switch the page between light and dark with the **Dark mode** but
 
 On a phone the items table becomes a stack of cards.
 
+![Client order tracker with its heading, progress steps, payment card and items table numbered 1 to 4]({{ "/assets/images/screenshots/after-acceptance/order-tracker/01-client-order-tracker.png" | relative_url }}){: width="2720" height="1967" loading="lazy" }
+*Your client follows the order on this page: who it is for, 1, progress, 2, payment, 3, and each item, 4. Your note and a dark mode button come below.*
+{: .qo-shot }
+
 ### The Payment card
 {% include beta.html since="1.22.56" %}
 
@@ -58,6 +62,10 @@ A tracker link that is hidden or incomplete shows this page:
 > This order is complete or the link is incorrect. Please contact {your company name} for assistance.
 
 Your contact email is shown under it when you have set one. See [Hide or show an order tracker]({{ "/docs/after-acceptance/order-tracker-hide-show/" | relative_url }}).
+
+![Client page with the heading Order Status Unavailable and a message to contact the company]({{ "/assets/images/screenshots/after-acceptance/order-tracker/02-order-status-unavailable.png" | relative_url }}){: width="2720" height="1463" loading="lazy" }
+*A hidden or wrong link shows this page and no order details.*
+{: .qo-shot }
 
 ## Reseller orders
 

@@ -52,6 +52,10 @@ Straight after accepting, the quote page shows your heading and message, the but
 
 The confirmation page is one site-wide setting. A change applies to every client who accepts from then on, including on quotes you sent before the change.
 
+![Accepted client page with the confirmation heading and message numbered]({{ "/assets/images/screenshots/settings/confirmation-page/03-client-confirmation.png" | relative_url }}){: width="2720" height="1967" loading="lazy" }
+*Your client sees your heading, 1, and message, 2, once they accept.*
+{: .qo-shot }
+
 ## Related
 
 - [Acceptance form fields]({{ "/docs/settings/acceptance-form-fields/" | relative_url }})

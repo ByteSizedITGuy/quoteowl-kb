@@ -26,6 +26,11 @@ Everyone with a QuoteOwl role sees the **Templates** page and can create, edit a
 This is the quickest way: build a good quote once, then keep it.
 
 1. Open the quote and click **Save as Template**.
+
+   ![Quote builder with the Save as Template button marked at the top and in the bottom bar]({{ "/assets/images/screenshots/settings/templates-and-bundles/01-save-as-template-button.png" | relative_url }}){: width="2720" height="2079" loading="lazy" }
+   *Save as Template is at the top of the quote and in the bar at the bottom.*
+   {: .qo-shot }
+
 2. Enter a **Template Name**, and optionally a **Description** and **Template Notes**.
 3. Review the list of line items that will be saved.
 4. Click **Save Template**.
@@ -60,6 +65,10 @@ On the **Templates** page:
 - click **Edit** to change it;
 - click **Delete**, then **Delete template**, to remove it. This cannot be undone. Quotes already created from the template are not affected.
 
+![Templates page with the create button, search box, sort list and row buttons numbered]({{ "/assets/images/screenshots/settings/templates-and-bundles/04-templates-page.png" | relative_url }}){: width="2720" height="1426" loading="lazy" }
+*1 makes a new template. Search, 2, or sort, 3, the list. 4 changes a template and 5 deletes it.*
+{: .qo-shot }
+
 ### Good to know
 
 - A template is a copy made at the moment you save it. Changing a template does not change quotes created from it earlier.
@@ -69,6 +78,10 @@ On the **Templates** page:
 ### Use a template
 
 Click **New Quote**. The **New Quote** screen lists your templates; pick one instead of **Start Blank**.
+
+![New Quote page with the Start Blank card and a saved template numbered]({{ "/assets/images/screenshots/settings/templates-and-bundles/05-use-a-template.png" | relative_url }}){: width="2720" height="1500" loading="lazy" }
+*Pick a template, 2, instead of Start Blank, 1.*
+{: .qo-shot }
 
 ## Bundles
 
@@ -90,6 +103,10 @@ The **Bundles** page is shown to **Managers** and **Admins**. Everyone who build
 5. Click **Add Products**, tick the products for the bundle and add them. A product can be in a bundle only once.
 6. Set the quantity for each item. Drag items by the handle to reorder them, and click **×** to remove one.
 
+![Bundle Items section with the Add Products button, quantity, drag handle and remove button numbered]({{ "/assets/images/screenshots/settings/templates-and-bundles/07-bundle-items.png" | relative_url }}){: width="2720" height="2079" loading="lazy" }
+*Add products with 1, drag 2 to change the order, set each quantity in 3, remove a product with 4, and click Done, 5.*
+{: .qo-shot }
+
 ### Find, edit and delete
 
 On the **Bundles** page use **Search bundles...** and the **All / Active Only** filter. The table shows each bundle's **Name**, **Description**, number of **Items** and **Status** (**Active** or **Inactive**).
@@ -97,6 +114,10 @@ On the **Bundles** page use **Search bundles...** and the **All / Active Only** 
 - Click **Edit** to change a bundle.
 - Clear **Active** to retire a bundle without deleting it. An inactive bundle is not offered in the quote builder.
 - Click **Delete**, then **Delete bundle**, to remove it and its item list.
+
+![Bundles page with the new button, search box, filter and row buttons numbered]({{ "/assets/images/screenshots/settings/templates-and-bundles/08-bundles-page.png" | relative_url }}){: width="2720" height="1592" loading="lazy" }
+*Bundles, 1, has the + New Bundle button, 2, a search box, 3, a filter, 4, and Edit, 5, and Delete, 6, on each row.*
+{: .qo-shot }
 
 ### Good to know
 
@@ -106,6 +127,10 @@ On the **Bundles** page use **Search bundles...** and the **All / Active Only** 
 ### Use a bundle
 
 In the quote builder, click **+ Add Product** and open the **Bundles** tab of the product picker.
+
+![Add Products window over the quote builder with the Bundles tab open and a bundle marked]({{ "/assets/images/screenshots/settings/templates-and-bundles/09-use-a-bundle.png" | relative_url }}){: width="2720" height="2208" loading="lazy" }
+*In Add Products, open the Bundles tab, 1, find your bundle, 2, and click Add Bundle, 3.*
+{: .qo-shot }
 
 ## Related
 

@@ -32,6 +32,10 @@ QuoteOwl gives a client five kinds of choice. They look different on the page an
 
 **Watch for:** many optional items in a row turn the quote into a shopping list, and the client has to weigh every one. If several belong together, use an optional section.
 
+![The Item options panel open on a line, with the icon that opens it and each option numbered]({{ "/assets/images/screenshots/tips/optional-items-sections-or-choose-one/02-optional-item-settings.png" | relative_url }}){: width="2720" height="2208" loading="lazy" }
+*1 is the icon that opens Item options. 2 to 5 are Optional item, Client can adjust quantity, Fixed price (no discounts) and Client must acknowledge this item.*
+{: .qo-shot }
+
 ## Optional section
 
 **Use it for** a group of items the client takes or leaves together: a backup add-on with a licence, storage and a setup fee; a whole optional project.
@@ -41,6 +45,10 @@ QuoteOwl gives a client five kinds of choice. They look different on the page an
 **Why it beats several optional items:** the client cannot take the licence and leave out the setup fee. The section shows the package's price as one figure, for example "adds $120.00/mo + $400.00 one-time".
 
 **Limits:** a standard section, a Single-Select section or a project can be optional. A term pricing section, a project phase and a choose-one group cannot.
+
+![The edit form of a section with the opt-out box, the Starts on or Starts off choice and Save numbered]({{ "/assets/images/screenshots/tips/optional-items-sections-or-choose-one/03-optional-section-settings.png" | relative_url }}){: width="2720" height="2208" loading="lazy" }
+*1 makes the section optional, 2 chooses whether it starts on or off, 3 is Save.*
+{: .qo-shot }
 
 ## Choose-one
 

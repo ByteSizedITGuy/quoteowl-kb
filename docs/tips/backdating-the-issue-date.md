@@ -33,6 +33,10 @@ The builder describes the field as: "The date the client sees, and the date in t
 | The expiry date | Your standard validity period is counted from the issue date. |
 | Date placeholders in content blocks | They use the issue date. |
 
+![Client quote page with the header, progress rail, item cards and side panel numbered 1 to 5]({{ "/assets/images/screenshots/tips/backdating-the-issue-date/02-issued-on-client-page.png" | relative_url }}){: width="2720" height="2317" loading="lazy" }
+*The client sees the date you chose at the top of the page, 2, with the expiry date below it.*
+{: .qo-shot }
+
 ## Tips
 
 ### Check the expiry after backdating

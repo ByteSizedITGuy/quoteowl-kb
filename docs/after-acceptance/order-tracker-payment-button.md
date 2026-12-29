@@ -25,6 +25,10 @@ The order tracker can show the client a button that opens your payment page, for
 4. Optional: type the button's wording in **Button text (optional)**. Left blank, the button reads **Pay Now**.
 5. Click **Save payment link**.
 
+![Client Order Tracker section with the payment link box, button text box, and Save payment link button numbered]({{ "/assets/images/screenshots/after-acceptance/order-tracker-payment-button/01-payment-link-fields.png" | relative_url }}){: width="2720" height="1368" loading="lazy" }
+*Paste the link, 1, change the button text if you like, 2, then click Save payment link, 3.*
+{: .qo-shot }
+
 The line under the buttons confirms the result: "The client sees a payment button on their tracker until this order is marked paid or its Payment Received step is done."
 
 To take the button away, click **Remove link**.
@@ -77,6 +81,10 @@ When the button shows, the tracker has a **Payment** card between **Order Progre
 The pay button is filled in your brand colour, with white or black text, whichever is readable on it. It pulses gently three times when the page opens.
 
 The card never shows an amount.
+
+![Client order tracker with a Payment card reading Payment due and a Pay Now button outlined]({{ "/assets/images/screenshots/after-acceptance/order-tracker-payment-button/02-payment-card.png" | relative_url }}){: width="2720" height="1967" loading="lazy" }
+*The client sees the button between the progress steps and the items.*
+{: .qo-shot }
 
 On the stable release the same buttons appear as a plain button at the bottom of the tracker, without the card or the status wording.
 

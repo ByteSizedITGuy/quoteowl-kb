@@ -67,6 +67,14 @@ There is no setting to switch off the procurement order. Every accepted quote ge
 - An **Acceptance Details** panel with who accepted and when, whether the client accepted on the page or a team member recorded it, and **What Was Accepted**: each line with **Included**, **Declined** or **Scope**.
 - A "Quote accepted" entry in the quote's activity.
 
+![Accepted quote in the quote builder with its Accepted status, the Push to Syncro button and the yellow sealed message numbered 1 to 3]({{ "/assets/images/screenshots/after-acceptance/what-happens-on-acceptance/03-accepted-quote.png" | relative_url }}){: width="2720" height="2059" loading="lazy" }
+*An accepted quote is marked Accepted, 1, gains a Push to Syncro button, 2, and is sealed against changes, 3.*
+{: .qo-shot }
+
+![Acceptance Details panel on an accepted quote with the acceptance summary and the document integrity check numbered]({{ "/assets/images/screenshots/after-acceptance/what-happens-on-acceptance/04-acceptance-details.png" | relative_url }}){: width="2720" height="2643" loading="lazy" }
+*Acceptance Details shows who accepted and when, 1, and proves the quote has not changed since, 2.*
+{: .qo-shot }
+
 ## If a step fails
 
 The quote's activity shows a "Post Acceptance Step Failed" entry. It does not say which step, and the step is not run again for you. Check each area:
