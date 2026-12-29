@@ -30,6 +30,10 @@ Two people looking at the Dashboard at the same moment can therefore see differe
 | **Hot Leads** | How many open quotes (status **Sent** or **Viewed**) the client has opened three or more times in the last 48 hours. |
 | **pipeline** (under Hot Leads) | The combined value of every open quote (status **Sent** or **Viewed**): its monthly total plus its one-time total. |
 
+![QuoteOwl Dashboard with the six figure tiles numbered]({{ "/assets/images/screenshots/troubleshooting/dashboard-figures/01-figure-tiles.png" | relative_url }}){: width="2720" height="1635" loading="lazy" }
+*1 is quotes sent, 2 viewed, 3 accepted, 4 your win rate, 5 the average time to accept and 6 your hot leads.*
+{: .qo-shot }
+
 ## Things that surprise people
 
 **The month starts on UTC time.** "This month" for **Quotes Sent** begins at midnight UTC on the first of the month, not at midnight in your own time zone. A quote sent late on the last evening of a month may be counted in the next month.

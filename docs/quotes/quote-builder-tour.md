@@ -103,6 +103,10 @@ A panel for the optional summary at the top of the client's quote. See [The Cost
 {: .warning }
 The **Notes** box is not private. Whatever you type there is shown to the client.
 
+![The Quote Settings & Enhancements area with the Notes box, Security, ROI Calculator and Content Blocks numbered]({{ "/assets/images/screenshots/quotes/quote-builder-tour/07-settings-and-notes.png" | relative_url }}){: width="2720" height="2005" loading="lazy" }
+*Your client can read Notes, 1, so keep internal comments out. 2 holds the security options, 3 the ROI Calculator and 4 content blocks.*
+{: .qo-shot }
+
 ### The hint on the Notes box
 
 {% include beta.html since="1.22.57" %}

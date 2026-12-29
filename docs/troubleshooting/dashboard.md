@@ -49,6 +49,10 @@ Items that have arrived or been cancelled, and items on finished orders, are not
 
 Users who cannot manage procurement see "Failed to load procurement summary" here.
 
+![QuoteOwl Dashboard with the Procurement Actions Needed box and its overdue item numbered]({{ "/assets/images/screenshots/troubleshooting/dashboard/03-procurement-box.png" | relative_url }}){: width="2720" height="1635" loading="lazy" }
+*The Procurement box, 1, counts what needs attention. 2 tells you what it is, here one overdue item.*
+{: .qo-shot }
+
 ### What counts as a sync error
 {% include beta.html since="1.22.58" %}
 
@@ -129,6 +133,10 @@ The five most recently changed quotes that are not accepted, with the client, st
 
 The five accepted quotes you are allowed to view that changed most recently. **View All Accepted** opens the **Accepted** tab of the Quotes list.
 
+![Dashboard with the Recent Quotes and Recently Accepted cards and their View All links numbered]({{ "/assets/images/screenshots/troubleshooting/dashboard/05-recent-quotes.png" | relative_url }}){: width="2720" height="2095" loading="lazy" }
+*Open a quote from either list, or see them all with View All Quotes, 1, and View All Accepted, 2.*
+{: .qo-shot }
+
 ## Customer & Product Sync
 
 This box shows the state of the sync with Syncro. Only QuoteOwl Admins can use it.
@@ -144,6 +152,10 @@ This box shows the state of the sync with Syncro. Only QuoteOwl Admins can use i
 From beta version 1.22.66 the badge reads **Overdue** when the last good sync is more than a day old, and the box says what to do.
 
 Below the badge you see **Last sync** (from 1.22.66 **Last good sync**), **Next scheduled**, the number of **Products** and **Clients**, and **Consecutive failures** when there are any. Click **Sync customers & products now** to run a sync straight away.
+
+![Dashboard with the Customer & Product Sync box showing its badge, sync times and button numbered]({{ "/assets/images/screenshots/troubleshooting/dashboard/06-customer-product-sync.png" | relative_url }}){: width="2720" height="1718" loading="lazy" }
+*1 is the connection, 2 the last finished sync and 3 the next one due. Click 4 to start one now.*
+{: .qo-shot }
 
 ## The Getting Started banner
 

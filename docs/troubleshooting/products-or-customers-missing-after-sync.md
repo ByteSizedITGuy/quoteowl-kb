@@ -46,6 +46,10 @@ Nothing is imported until you click. If the picker says "No match in Syncro eith
 - **Settings → Integrations → Customer & Product Sync**
 - **Clients → Sync customers from Syncro**
 
+![Integrations tab in Settings with the last and next sync times and the sync button numbered]({{ "/assets/images/screenshots/troubleshooting/products-or-customers-missing-after-sync/04-customer-and-product-sync.png" | relative_url }}){: width="2720" height="1927" loading="lazy" }
+*On the Integrations tab, 1, check when the last sync finished, 2, and when the next is due, 3. Click 4 to run one now.*
+{: .qo-shot }
+
 All three run the same sync of customers and products. If you see "A sync is already in progress.", wait for it to finish.
 
 ### The sync is not running

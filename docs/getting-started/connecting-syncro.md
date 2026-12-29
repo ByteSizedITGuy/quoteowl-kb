@@ -55,6 +55,11 @@ If you connected from Settings instead:
 
 1. Stay on **Settings → Integrations** and find the **Customer & Product Sync** card.
 2. Click **Sync customers & products now**.
+
+   ![Customer & Product Sync card on the Integrations tab with the sync button, sync times and counts numbered]({{ "/assets/images/screenshots/getting-started/connecting-syncro/04-sync-now.png" | relative_url }}){: width="2720" height="1927" loading="lazy" }
+   *On the Integrations tab, 1, click 2 to sync now. 3 and 4 are the last and next sync, 5 and 6 what came in.*
+   {: .qo-shot }
+
 3. Wait for the message, for example **Synced 42 customers and 310 products.**
 
 The card shows **Last sync** (from beta version 1.22.66 **Last good sync**), **Next scheduled**, and how many **Customers** and **Products** QuoteOwl holds.
@@ -105,6 +110,10 @@ When a synced product or customer no longer exists in Syncro, the **Dashboard** 
 
 - The **System Health** row on the **Dashboard** shows **Syncro: Connected**, **Disconnected**, **Not configured** or **Error**.
 - **Settings → Integrations → Circuit Breaker Status** shows whether QuoteOwl has paused its calls to Syncro after repeated failures. See [Dashboard health indicators]({{ "/docs/settings/dashboard-health/" | relative_url }}).
+
+![QuoteOwl Dashboard with the Syncro status in the System Health row and the Customer & Product Sync panel numbered]({{ "/assets/images/screenshots/getting-started/connecting-syncro/06-dashboard-connection-status.png" | relative_url }}){: width="2720" height="2141" loading="lazy" }
+*Open the Dashboard. 1 shows whether Syncro is connected, and 2 when it last synced and what it brought in.*
+{: .qo-shot }
 
 ## Changing or removing the connection
 

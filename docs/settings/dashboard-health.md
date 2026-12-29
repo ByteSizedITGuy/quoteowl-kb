@@ -105,6 +105,10 @@ The figures are available to Admins and Managers. A Manager without the **View A
 
 **Quotes Sent** shows this month's count, with the all-time count beneath it.
 
+![Dashboard with the six sales tiles and the two quote lists numbered]({{ "/assets/images/screenshots/settings/dashboard-health/03-sales-and-recent.png" | relative_url }}){: width="2720" height="2916" loading="lazy" }
+*Six tiles, 1, sum up your quoting. Below them are your recent quotes, 2, and recently accepted quotes, 3.*
+{: .qo-shot }
+
 ## Recent Quotes and Recently Accepted
 
 Two lists of your latest quotes, each with a link to the full **Quotes** list.
@@ -123,6 +127,10 @@ At the bottom of the Dashboard, this panel shows the state of the sync from Sync
 From beta version 1.22.66 the panel shows **Overdue** when the last good sync is more than a day old, with what to do.
 
 It also shows **Last sync** (from 1.22.66 **Last good sync**), **Next scheduled**, and the number of **Products** and **Clients**. The panel's figures and its sync button work for Admins only.
+
+![Customer & Product Sync panel on the Dashboard with the status, times and sync button numbered]({{ "/assets/images/screenshots/settings/dashboard-health/04-sync-panel.png" | relative_url }}){: width="2720" height="1718" loading="lazy" }
+*1 shows Syncro is connected, 2 when the last sync finished and 3 when the next one is due. Click 4 to sync now.*
+{: .qo-shot }
 
 ## When calls to Syncro are paused
 

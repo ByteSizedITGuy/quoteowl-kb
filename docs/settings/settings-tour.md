@@ -54,6 +54,10 @@ These connect QuoteOwl to other systems. They are explained in detail under [Int
 | **Webhooks** | Notify another system when a quote is accepted. |
 | **Default client payment link (optional)** | A payment link and button text put on each new order tracker. |
 
+![Settings on the Integrations tab with the Syncro Connection and Customer & Product Sync cards numbered]({{ "/assets/images/screenshots/settings/settings-tour/02-integrations-tab.png" | relative_url }}){: width="2720" height="2067" loading="lazy" }
+*The Integrations tab, 1, starts with the Syncro connection, 2. Next is Customer & Product Sync, 3, then the other cards.*
+{: .qo-shot }
+
 ## Quotes
 
 Defaults and rules for quotes and for what the client sees.

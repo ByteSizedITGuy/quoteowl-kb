@@ -25,6 +25,11 @@ Most runs fetch only what changed in Syncro since the last sync. From time to ti
 
 1. Go to **Settings** and open the **Integrations** tab.
 2. In **Customer & Product Sync**, click **Sync customers & products now**.
+
+   ![Integrations tab with the Customer & Product Sync card, its sync times and its button numbered]({{ "/assets/images/screenshots/integrations/syncro-sync/01-sync-now.png" | relative_url }}){: width="2720" height="1927" loading="lazy" }
+   *On the Integrations tab, 1, the card shows the last sync, 2, and the next one, 3. Click 4 to sync right away.*
+   {: .qo-shot }
+
 3. Wait. The button reads "Syncing…" until the sync finishes. A large catalog takes a while.
 
 The result reads "Synced N customers and N products."
