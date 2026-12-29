@@ -19,6 +19,10 @@ Use these when the client must pick one thing from a list: Good, Better or Best;
 
 In both, the quote total counts only the option that is selected. The client can change the selection on their page, and the totals follow.
 
+![The Line Items toolbar in the builder with the + Single Select and + Section Group buttons numbered]({{ "/assets/images/screenshots/quotes/choose-one-sections/01-two-buttons.png" | relative_url }}){: width="2720" height="2079" loading="lazy" }
+*1 offers one item per choice. 2 offers a whole section per choice.*
+{: .qo-shot }
+
 ## Single-select section: pick one item
 
 1. Click **+ Single Select** next to the **Line Items** heading.
@@ -26,6 +30,10 @@ In both, the quote total counts only the option that is selected. The client can
 3. Click **Add Single Select Section**.
 4. Add one line item for each choice.
 5. Put the item you want selected first at the top. Use **Move up** and **Move down** on the lines.
+
+![A single-select section with three firewall options, with its badge, the Client selects one note and the move buttons numbered]({{ "/assets/images/screenshots/quotes/choose-one-sections/02-single-select-section.png" | relative_url }}){: width="2720" height="2079" loading="lazy" }
+*1 is the section's Single-Select badge, 2 says that the client selects one, 3 moves an item up or down. Put your preferred choice first.*
+{: .qo-shot }
 
 The section's header shows **Single-Select** and **Client selects one** instead of a subtotal. Your totals bar counts the first item only, because that is what the client sees selected when they open the quote.
 
@@ -53,6 +61,10 @@ Each option shows as a card with its number of items, its subtotal and its disco
 
 {: .note }
 An option with no items is not shown to the client. Add at least one item to every option you want offered.
+
+![A section group with three option cards named Essential, Standard and Complete, with the group's badge and buttons numbered]({{ "/assets/images/screenshots/quotes/choose-one-sections/03-section-group.png" | relative_url }}){: width="2720" height="1516" loading="lazy" }
+*1 is the group's badge, 2 Expand, 3 Set Recommended, 4 Duplicate, 5 the recommended option, 6 one option card, 7 + Add Section to Group, 8 Duplicate Section with Adj.*
+{: .qo-shot }
 
 ### Mark the recommended option
 

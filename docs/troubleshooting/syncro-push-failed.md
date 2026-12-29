@@ -59,6 +59,10 @@ A push happens automatically only when **Automatically push to Syncro when a quo
 
 To push by hand, open the accepted quote, click **Push to Syncro**, choose **Invoice**, **Estimate** or **Ticket**, and confirm. The button is only on accepted quotes.
 
+![Integrations tab in Settings with the automatic push box marked on the Syncro Automation card]({{ "/assets/images/screenshots/troubleshooting/syncro-push-failed/02-auto-push-switch.png" | relative_url }}){: width="2720" height="2070" loading="lazy" }
+*On the Integrations tab, 1, look at 2. With this box clear, nothing goes to Syncro until you push it yourself.*
+{: .qo-shot }
+
 ### Syncro is not connected, or the key stopped working
 
 | You see | What to do |

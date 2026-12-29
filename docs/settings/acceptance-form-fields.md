@@ -18,12 +18,13 @@ You have the QuoteOwl **Admin** role.
 
 ## Add a field
 
-![Acceptance Form Fields card with no fields yet and the + Add Field button]({{ "/assets/images/screenshots/settings/acceptance-form-fields/01-acceptance-form-fields-card.png" | relative_url }})
-*Start with + Add Field.*
-{: .qo-shot }
-
 1. Go to **QuoteOwl → Settings → Quotes** and find the **Acceptance Form Fields** card.
 2. Click **+ Add Field**.
+
+   ![Acceptance Form Fields card on the Quotes tab with the + Add Field button marked]({{ "/assets/images/screenshots/settings/acceptance-form-fields/01-add-field-button.png" | relative_url }}){: width="2720" height="2410" loading="lazy" }
+   *On the Quotes tab, 1, find the Acceptance Form Fields card and click + Add Field, 2.*
+   {: .qo-shot }
+
 3. Enter the **Label** the client will see, for example "PO Number" (up to 200 characters).
 4. Choose the **Field Type**:
 
@@ -39,11 +40,16 @@ You have the QuoteOwl **Admin** role.
 
 5. For Text, Email, Phone and Textarea you can enter a **Placeholder**: grey example text shown in the empty box.
 6. For Select, add the choices under **Options (max 20)** with **+ Add Option**. Use the arrows to reorder them and **×** to remove one. Each option can be up to 100 characters.
+
+   ![Add Field window set to Select with three sample options, the arrows and + Add Option numbered]({{ "/assets/images/screenshots/settings/acceptance-form-fields/03-select-options.png" | relative_url }}){: width="2720" height="2410" loading="lazy" }
+   *With Field Type set to Select, write the choices in 1. 2 adds another choice and 3 changes their order.*
+   {: .qo-shot }
+
 7. Tick **Required** if the client must complete the field before they can accept. A required checkbox must be ticked.
 8. Click **Save**. You see **Field saved successfully.**
 
-![Add Field window for a required text field called PO Number]({{ "/assets/images/screenshots/settings/acceptance-form-fields/02-add-field-window.png" | relative_url }})
-*Name the field, pick its type and decide if it is required.*
+![Add Field window over the Quotes tab with the label, type, placeholder, required box and Save numbered]({{ "/assets/images/screenshots/settings/acceptance-form-fields/02-add-field-window.png" | relative_url }}){: width="2720" height="2410" loading="lazy" }
+*Name the field in 1, pick its type in 2 and add a hint in 3. Tick 4 if clients must fill it in, then click Save, 5.*
 {: .qo-shot }
 
 You can have up to 20 fields.

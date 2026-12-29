@@ -92,6 +92,10 @@ When you edit a product's **Cost** or **Price** on the **Products** page, QuoteO
 - The product list shows Syncro's figure in small type under your own.
 - To go back to Syncro's figures for one product, open **Edit** and click **Revert to Syncro prices**.
 
+![Edit Product window over the Products page with the cost and price, Revert to Syncro prices and the protected price line numbered]({{ "/assets/images/screenshots/integrations/syncro-sync/02-own-price-protected.png" | relative_url }}){: width="2720" height="2116" loading="lazy" }
+*Change the cost or price in 1. The line at 3 says it is protected from Syncro sync. 2 puts Syncro's prices back.*
+{: .qo-shot }
+
 ### Revert the whole catalog to Syncro pricing
 
 Use this only when you want to throw away every price you set in QuoteOwl.
@@ -99,8 +103,17 @@ Use this only when you want to throw away every price you set in QuoteOwl.
 1. Go to **Settings** and open the **Integrations** tab.
 2. Under **Danger zone**, find **Revert catalog pricing to Syncro**. It appears only when at least one product has its own pricing.
 3. Click **Revert pricing…**.
+
+   ![Danger zone on the Integrations tab with the Revert pricing button outlined]({{ "/assets/images/screenshots/integrations/syncro-sync/03-revert-catalog-pricing.png" | relative_url }}){: width="2720" height="2371" loading="lazy" }
+   *Revert pricing is in the Danger zone near the middle of the Integrations tab. It shows only when a product has its own price.*
+   {: .qo-shot }
+
 4. Read the list of products that will lose pricing you set.
 5. Type `RESYNC CATALOG` and click **Revert catalog to Syncro**.
+
+![Window listing products that will lose their own pricing, with the list, the confirmation box and the final button numbered]({{ "/assets/images/screenshots/integrations/syncro-sync/04-revert-catalog-window.png" | relative_url }}){: width="2720" height="2371" loading="lazy" }
+*Check the products and prices in 1. Type RESYNC CATALOG in 2, then click 3. There is no undo.*
+{: .qo-shot }
 
 {: .warning }
 This replaces every product's cost and price with the last figures Syncro sent. It cannot be undone. It does not contact Syncro, so the figures may be as old as your last sync.

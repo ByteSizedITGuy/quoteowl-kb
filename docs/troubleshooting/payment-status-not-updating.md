@@ -12,6 +12,10 @@ description: Find out why a procurement order still shows Unpaid after the clien
 
 A procurement order shows **Unpaid** or **Partial** although the client has paid in Syncro. Or it shows **Paid** when it should not.
 
+![Procurement order page with the One-Time Invoice, the Recurring Invoice and the No Syncro invoice linked line numbered]({{ "/assets/images/screenshots/troubleshooting/payment-status-not-updating/01-syncro-invoices-on-order.png" | relative_url }}){: width="2720" height="1631" loading="lazy" }
+*The One-Time Invoice, 1, and Recurring Invoice, 2, are separate. 3 says when no Syncro invoice is linked.*
+{: .qo-shot }
+
 ## Why it happens
 
 QuoteOwl reads payment status from Syncro invoices. It can only read an invoice it knows about. Open the order and look at the **Syncro Invoices** section: there is a card for the **One-Time Invoice** and one for the **Recurring Invoice**, each with its own status. The line under each status tells you where the status comes from:

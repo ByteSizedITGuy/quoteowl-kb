@@ -17,6 +17,10 @@ Offering three levels lets the client choose instead of deciding yes or no. Quot
 3. Add each option's items to its section.
 4. On the option you want to steer the client to, click **★ Set Recommended**.
 
+![Line Items in the quote builder with a section group of Essential, Standard and Complete sections, numbered 1 to 5]({{ "/assets/images/screenshots/tips/good-better-best/01-section-group-in-builder.png" | relative_url }}){: width="2720" height="1516" loading="lazy" }
+*1 adds a section group, 2 is its title. Click 3 on the option you recommend, which then shows 5. 4 copies an option.*
+{: .qo-shot }
+
 Once you have built one option, **Duplicate** on its card gives you a copy to adjust into the next one.
 
 On the client page the options appear side by side and one option is always selected. See [Choose-one options, option cards and the comparison table]({{ "/docs/client-experience/choose-one-options/" | relative_url }}).

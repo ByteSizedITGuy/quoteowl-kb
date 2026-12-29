@@ -13,7 +13,16 @@ A quote can carry an expiry date: the last day the client can accept it. After t
 ## How the expiry date is set
 
 - **Your standard validity period.** An administrator sets **Valid for (days)** under **Quote Validity** in **Settings**. A new quote's expiry is that many days after its **Issue Date**. Set to 0, quotes never expire unless you give one a date. Changing the setting does not affect quotes that already exist.
+
+  ![Quote Validity card on the Quotes settings tab with 30 days entered]({{ "/assets/images/screenshots/quotes/expiry/01-quote-validity-setting.png" | relative_url }}){: width="2720" height="2017" loading="lazy" }
+  *Set how many days a new quote stays open. Each quote can still have its own date.*
+  {: .qo-shot }
+
 - **This quote's own date.** In the quote builder, type a date in **Expires** to override the standard period for this quote. Clear the field to go back to the standard period.
+
+![Draft quote details with the Issue Date and Expires fields marked]({{ "/assets/images/screenshots/quotes/expiry/02-expires-on-a-quote.png" | relative_url }}){: width="2720" height="2068" loading="lazy" }
+*The expiry date, 2, counts from the issue date, 1, unless you type your own.*
+{: .qo-shot }
 
 The expiry is counted from the **issue date**, not from the day you typed the quote. If you set the issue date back, the expiry moves back with it, unless you typed your own expiry date, which is kept.
 
@@ -33,6 +42,10 @@ Nothing needs to be done; the date takes effect by itself.
 
   > This proposal has expired. Please contact your account manager at (your company) to request a revised quote.
 
+  ![Page saying the proposal has expired and to contact the account manager for a revised quote]({{ "/assets/images/screenshots/quotes/expiry/03-client-expiry-notice.png" | relative_url }}){: width="2720" height="1287" loading="lazy" }
+  *After expiry the client sees this notice, with no items or prices.*
+  {: .qo-shot }
+
 - **The quote cannot be accepted.**
 - **Follow-up reminders stop.**
 - **Mark as accepted…** is unavailable in the action bar, with the reason "This quote has expired — revise it to issue a new offer".
@@ -48,6 +61,11 @@ To close a quote before its date, or to mark one whose date has passed:
 
 1. On the **Quotes** list, find the quote. It must be **Sent** or **Viewed**.
 2. Click the **Expire** icon at the end of the row.
+
+   ![Quotes list with the Expire icon marked on a sent quote and the revise icon marked on an expired quote]({{ "/assets/images/screenshots/quotes/expiry/04-expire-and-revise-on-list.png" | relative_url }}){: width="2720" height="1785" loading="lazy" }
+   *1 closes a sent quote early. The quote then shows 2, and later the hint 3. 4 starts a new version of it.*
+   {: .qo-shot }
+
 3. Confirm **Expire quote**.
 
 The status becomes **Expired**, and the client can no longer view or accept the quote. Their link shows the same expiry notice.

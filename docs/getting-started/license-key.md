@@ -22,6 +22,10 @@ Your license key connects this site to your QuoteOwl license. It is what lets th
 2. In the **License** card, paste the key into **License Key**. The key is hidden as you type; use the eye button to show it.
 3. Click **Save License Key**. You see **License key saved successfully.** and the status line at the top of the card updates.
 
+![General tab of Settings with the License card, its status, key field and buttons numbered, and the license badge in the left menu]({{ "/assets/images/screenshots/getting-started/license-key/01-license-card.png" | relative_url }}){: width="2720" height="1543" loading="lazy" }
+*On the General tab, 1, paste your key in 2 and click 3. 4 shows the status, 5 checks it again, and 6 shows it in the left menu.*
+{: .qo-shot }
+
 Once a key is saved, the card shows a masked version of it, the expiry date (with the days remaining) and when the license was last verified.
 
 ## Check the license again

@@ -36,6 +36,14 @@ In the **Cost Summary categories** card, the table lists the categories in the o
 
 Each change saves as you make it and is confirmed under the table, for example **Order saved.**
 
+![Cost Summary categories card on the Quotes tab with each editable column numbered]({{ "/assets/images/screenshots/settings/cost-summary-settings/01-categories-table.png" | relative_url }}){: width="2720" height="2994" loading="lazy" }
+*1 moves a category up or down, 2 sets its colour, 3 its name and description, 4 makes it the balancer, and 5 archives it.*
+{: .qo-shot }
+
+![New category fields under the categories table with the name, description, colour and Add category button numbered]({{ "/assets/images/screenshots/settings/cost-summary-settings/02-add-category.png" | relative_url }}){: width="2720" height="2065" loading="lazy" }
+*Under the table, type a name, 1, and description, 2, pick a colour, 3, then click Add category, 4.*
+{: .qo-shot }
+
 ### The balancer
 
 Every item's breakdown must add up to 100% of its price. When someone changes one share of an item, another share has to absorb the difference. The **balancer** is the category that does that by default.
@@ -62,8 +70,8 @@ The **Cost Summary defaults for new quotes** card sets what a new quote shows ne
    - **Show the share (%)**
 2. Click **Save**. You see **Saved. New quotes start with these; existing quotes keep their own.**
 
-![Cost Summary defaults card with Show the dollar amount and Show the share ticked]({{ "/assets/images/screenshots/settings/cost-summary-settings/01-defaults-for-new-quotes.png" | relative_url }})
-*Choose what new quotes show next to each category.*
+![Cost Summary defaults card on the Quotes tab with its two tick boxes and Save button numbered]({{ "/assets/images/screenshots/settings/cost-summary-settings/03-defaults-for-new-quotes.png" | relative_url }}){: width="2720" height="2033" loading="lazy" }
+*Choose whether new quotes show the dollar amount, 1, and the share, 2, next to each category, then click Save, 3.*
 {: .qo-shot }
 
 Both start ticked. With both off, the client sees only the category names. The headline figure and the unit prices always show.

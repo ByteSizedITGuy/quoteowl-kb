@@ -30,6 +30,10 @@ Check before you click:
 - Optional items and sections start the way you intend.
 - Content blocks, ROI blocks, the Cost Summary and display options are as you want them.
 
+![Draft quote with the client, title, dates, Saved label and Finalize and Generate Link button marked in order]({{ "/assets/images/screenshots/quotes/finalize-a-quote/01-check-and-finalize.png" | relative_url }}){: width="2720" height="2068" loading="lazy" }
+*1 preview the quote, check 2 the email address, 3 the title, 4 the issue date and 5 the expiry date, make sure it says Saved, 6, then finalize, 7.*
+{: .qo-shot }
+
 ## Finalize
 
 1. Click **Finalize & Generate Link**.
@@ -38,6 +42,10 @@ Check before you click:
    - **The quote needs internal approval.** A dialog asks for a reason for your approvers. See [Approvals]({{ "/docs/quotes/approvals/" | relative_url }}). The quote is finalized when an approver approves it.
    - **The quote is refused,** with a message saying why (see below).
 3. From the **Quote Finalized** window you can copy the client link or click **Send Email to Client**. See [Send a quote]({{ "/docs/quotes/send-a-quote/" | relative_url }}).
+
+![Quote Finalized window over the quote, with the client link, Copy and Send Email to Client]({{ "/assets/images/screenshots/quotes/finalize-a-quote/02-quote-finalized-window.png" | relative_url }}){: width="2720" height="2079" loading="lazy" }
+*Finalizing does not send an email. 1 copies the client link, 2 emails it to the client.*
+{: .qo-shot }
 
 {: .note }
 The status **Sent** means the quote is finalized and has a client link. It does not by itself mean an email went out. The quote's **Activity** shows "Email sent to client" when one did.
@@ -74,6 +82,10 @@ Everything the client reads is part of the frozen copy:
 Later changes to your catalog, your branding, the client record or a content block in the library do **not** reach a quote that is already finalized.
 
 The builder shows a banner: "This quote has been finalized and sealed. To make changes, use Revise Quote." The form is dimmed, and **Save** is replaced by **Revise Quote**.
+
+![Finalized quote with a yellow sealed message, a dimmed form and a Revise Quote button]({{ "/assets/images/screenshots/quotes/finalize-a-quote/03-sealed-quote.png" | relative_url }}){: width="2720" height="2068" loading="lazy" }
+*1 says the quote is sealed and the form is dimmed. 2 starts a new version when something must change.*
+{: .qo-shot }
 
 ## What you can still change
 

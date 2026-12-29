@@ -12,6 +12,10 @@ Four settings in the quote builder change how a quote is presented to the client
 
 They appear in the top part of the builder after the quote has been saved once. Each one starts from a site-wide default that your administrator sets in **Settings**; see [Settings and administration]({{ "/docs/settings/" | relative_url }}).
 
+![The four client page display settings in the top part of the builder, numbered one to four]({{ "/assets/images/screenshots/quotes/client-page-display-options/01-four-display-settings.png" | relative_url }}){: width="2720" height="1607" loading="lazy" }
+*1 Note under totals, 2 Totals shown to the client, 3 Discount savings shown to the client, 4 Item cards on the client page.*
+{: .qo-shot }
+
 ## Totals shown to the client
 
 | Choice | What the client sees |
@@ -41,6 +45,10 @@ If the deposit is larger than the one-time total, the totals bar warns you. On a
 
 Example: discounts take $300.00 off the one-time charges and $50.00 off the monthly charges. With one line the client sees a saving of $350.00. With two lines they see $300.00 one-time and $50.00 recurring.
 
+![Client quote page with items two to a row, two savings lines, separate signing and monthly totals and a note]({{ "/assets/images/screenshots/quotes/client-page-display-options/02-client-page-split-two-cards.png" | relative_url }}){: width="2720" height="1958" loading="lazy" }
+*1 is two cards per row, 2 shows savings on two lines, 3 splits the totals into signing, go-live and monthly, 4 is the note under the totals.*
+{: .qo-shot }
+
 ## Item cards on the client page
 
 On a computer screen the client's page shows each line item as a card.
@@ -52,7 +60,15 @@ On a computer screen the client's page shows each line item as a card.
 
 On a phone every card is full width either way.
 
+![Client quote page with one full-width item card per row, one Discount Savings line and a single First Month Total]({{ "/assets/images/screenshots/quotes/client-page-display-options/03-client-page-combined-full-width.png" | relative_url }}){: width="2720" height="1861" loading="lazy" }
+*The same quote: 1 is one full-width card per row, 2 one savings line, 3 one combined total.*
+{: .qo-shot }
+
 The quote's setting is the default for every section. To give one section its own layout, click **Edit section** and set **Item cards on the client page** there.
+
+![The edit form of a section in the Line Items area with the Item cards on the client page setting outlined]({{ "/assets/images/screenshots/quotes/client-page-display-options/04-section-item-cards.png" | relative_url }}){: width="2720" height="2208" loading="lazy" }
+*Edit a section to give it its own card layout here.*
+{: .qo-shot }
 
 Some sections do not use the setting:
 

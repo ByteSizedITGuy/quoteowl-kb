@@ -34,6 +34,10 @@ If you lower the price instead, none of these appear.
 
 A percentage usually reads better on small amounts ("20% off") and a dollar amount on large ones ("$500.00 off").
 
+![Line item in the quote builder with the discount type, the amount, the old and new price and the line total numbered 1 to 4]({{ "/assets/images/screenshots/tips/make-discounts-visible/01-discount-on-a-line.png" | relative_url }}){: width="2720" height="2208" loading="lazy" }
+*Pick the discount type in 1 and type the amount in 2. 3 shows the old and new unit price, 4 is the line total.*
+{: .qo-shot }
+
 ## Use a section discount with a label
 
 A discount on a whole section shows a banner under the section heading with your label and the saving, for example "Multi-Year Discount: Save $80.00/mo". On monthly savings the banner adds the yearly figure: "You save $960.00/year".

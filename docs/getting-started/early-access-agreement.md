@@ -25,7 +25,7 @@ The agreement asks you to confirm two things. Do them first:
 
 You need the QuoteOwl **Admin** role.
 
-![Yellow notice saying new quotes are paused until you accept the early access agreement, with a Read and accept button]({{ "/assets/images/screenshots/getting-started/early-access-agreement/01-read-and-accept-notice.png" | relative_url }})
+![Yellow notice saying new quotes are paused until you accept the early access agreement, with a Read and accept button]({{ "/assets/images/screenshots/getting-started/early-access-agreement/01-read-and-accept-notice.png" | relative_url }}){: width="860" height="200" loading="lazy" }
 *Click Read and accept in the notice at the top of QuoteOwl.*
 {: .qo-shot }
 
@@ -54,6 +54,10 @@ A revision is a new quote. If you are in the middle of a deal, have an administr
 QuoteOwl records your name and title, WordPress username and user number, the time, your IP address, your browser type, your site's address, the QuoteOwl version, the boxes you ticked, and the version of the text. The record is kept on your site and sent to ROI Technology LLC as proof of the agreement.
 
 To see it, go to **QuoteOwl → Settings → General** and find **Early access agreement**. It shows who accepted, when, and the text that was accepted. **Waiting to be confirmed** means that the record has not reached us yet. Your acceptance still counts, and QuoteOwl sends it again by itself.
+
+![General tab of Settings with the Early access agreement card showing who accepted and the date]({{ "/assets/images/screenshots/getting-started/early-access-agreement/03-acceptance-record.png" | relative_url }}){: width="2720" height="2369" loading="lazy" }
+*On the General tab, 1, the Early access agreement card, 2, shows the version, who accepted it and when.*
+{: .qo-shot }
 
 ## If you cannot accept
 

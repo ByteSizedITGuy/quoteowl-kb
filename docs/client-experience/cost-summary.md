@@ -26,6 +26,10 @@ Items you have not broken down into categories are gathered into an **Other** sl
 
 On a quote that includes a credit, a **Credit** line under the legend shows the credit as a minus amount.
 
+![Client quote page opening with the Cost Summary, its headline, chart, category table and unit price numbered 1 to 5]({{ "/assets/images/screenshots/client-experience/cost-summary/01-cost-summary.png" | relative_url }}){: width="2720" height="2009" loading="lazy" }
+*1 links to it in the section list, 2 is the headline, 3 the chart, 4 the categories, 5 the unit price.*
+{: .qo-shot }
+
 ### Unit prices and a hidden section discount
 
 {% include beta.html since="1.22.57" %}
@@ -46,6 +50,10 @@ If you chose to keep optional items visible, the folded page still shows them un
 
 {: .note }
 The totals and the **Next Steps** area stay visible when the details are folded, so a client can accept without opening them.
+
+![Client quote page with the Cost Summary, the View itemized details button and an Optional items section marked]({{ "/assets/images/screenshots/client-experience/cost-summary/02-itemized-details-folded.png" | relative_url }}){: width="2720" height="1885" loading="lazy" }
+*The itemized quote stays folded until the client clicks 1. Optional items, 2, stay in view.*
+{: .qo-shot }
 
 ## On an accepted quote
 

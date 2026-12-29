@@ -106,3 +106,7 @@ Still to do:
 3. [Exclude QuoteOwl pages from caching]({{ "/docs/getting-started/caching-and-security-plugins/" | relative_url }}).
 4. [Add your team]({{ "/docs/getting-started/adding-your-team/" | relative_url }}).
 5. Set your [quote defaults]({{ "/docs/settings/quote-defaults/" | relative_url }}) and [terms and conditions]({{ "/docs/settings/terms-and-conditions/" | relative_url }}).
+
+![QuoteOwl Dashboard with the left menu outlined]({{ "/assets/images/screenshots/getting-started/setup-wizard/06-dashboard-after-setup.png" | relative_url }}){: width="2720" height="2417" loading="lazy" }
+*After the wizard, the left menu appears and you land on the Dashboard.*
+{: .qo-shot }

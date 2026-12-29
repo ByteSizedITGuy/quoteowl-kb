@@ -41,6 +41,10 @@ The test sends you the same email QuoteOwl sends your team when a client accepts
 3. Under **Send the test to**, choose **Send to me** (your own WordPress account's address) or **Send to another address** and type the **Email address**.
 4. Click **Send test email**.
 
+![Quotes tab of Settings with the Test email card, the address choices and the Send test email button numbered]({{ "/assets/images/screenshots/getting-started/email-delivery/01-send-a-test-email.png" | relative_url }}){: width="2720" height="1506" loading="lazy" }
+*On the Quotes tab, 1, choose where the test goes, 2, type the address if it is not you, 3, then click Send test email, 4.*
+{: .qo-shot }
+
 What you see:
 
 - **Sent to (address) without an error.** WordPress handed the email to your mail system. Check that inbox, including spam or junk. "Sent" does not confirm that the email arrived.
@@ -65,9 +69,17 @@ None of these confirm delivery. If your host relays mail at server level, QuoteO
 
 Next to it, **Email:** shows the result of the last email QuoteOwl tried to send: **Operational**, **Failed** or **Not yet used**.
 
+![Dashboard with the Email and Mail transport indicators numbered in the System Health row]({{ "/assets/images/screenshots/getting-started/email-delivery/03-mail-transport.png" | relative_url }}){: width="2720" height="1635" loading="lazy" }
+*In the System Health row, 1 shows whether email is working and 2 shows how your site is likely sending it.*
+{: .qo-shot }
+
 ## Tick it off
 
 On the [Getting Started checklist]({{ "/docs/getting-started/getting-started-checklist/" | relative_url }}), **SMTP / transactional email configured** is ticked by you, not by QuoteOwl, because only you can confirm that mail arrives. Tick it once your test email has landed in an inbox.
+
+![Getting Started checklist with SMTP / transactional email configured outlined in the External Configuration group]({{ "/assets/images/screenshots/getting-started/email-delivery/04-tick-off-email.png" | relative_url }}){: width="2720" height="2426" loading="lazy" }
+*Tick this one yourself once your test email arrives.*
+{: .qo-shot }
 
 ## What your client sees
 

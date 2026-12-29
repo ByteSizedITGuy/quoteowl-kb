@@ -36,6 +36,10 @@ QuoteOwl checks the file and refuses types it does not accept. If a file is refu
 
 The file appears in the list with its name, type and size, and either **Client can download** or **Internal only**.
 
+![The Attachments card in the builder with a file chosen, the client download box ticked and the Upload button numbered]({{ "/assets/images/screenshots/quotes/attachments/01-attach-a-file.png" | relative_url }}){: width="2720" height="1582" loading="lazy" }
+*1 choose the file, 2 decide if the client gets it, 3 Upload.*
+{: .qo-shot }
+
 ## Manage attached files
 
 | Action | What it does |
@@ -46,6 +50,10 @@ The file appears in the list with its name, type and size, and either **Client c
 | **Remove** | Removes the file from this quote after you confirm. |
 
 When five files are attached, remove one before adding another.
+
+![The Attachments card with one client file and one internal file, and the controls of the first file numbered]({{ "/assets/images/screenshots/quotes/attachments/02-manage-attached-files.png" | relative_url }}){: width="2720" height="1803" loading="lazy" }
+*1 switches a file between internal and client-visible, 2 downloads it, 3 renames it, 4 removes it.*
+{: .qo-shot }
 
 ## Internal or client-visible
 
@@ -62,6 +70,10 @@ Files are never attached to emails. The client downloads them from the quote pag
 ## What the client sees
 
 Client-visible files are listed in a **Documents** section on the client's quote page, each as a download link. They are listed the same way on the review link, and their names are printed on the PDF.
+
+![Client quote page with a Documents section holding one download link]({{ "/assets/images/screenshots/quotes/attachments/03-documents-on-client-page.png" | relative_url }}){: width="2720" height="1465" loading="lazy" }
+*The client finds your files under Documents. 1 is the file name, 2 downloads it.*
+{: .qo-shot }
 
 A download by the client is recorded in the quote's activity, with the file name. See [Activity and view tracking]({{ "/docs/quotes/activity-and-view-tracking/" | relative_url }}).
 
@@ -88,6 +100,10 @@ If a copy would go over the limits, or a file's stored copy is missing, that fil
 ## Standard attachments on a template
 
 A template can carry standard files that are copied onto every new quote made from it, such as your terms of service. Open the template for editing, save it, and use its **Attachments** panel in the same way. Removing a file from a template does not remove it from quotes already made from it. See [Templates]({{ "/docs/quotes/templates/" | relative_url }}).
+
+![The Edit Template page with the Attachments card outlined and one file in it]({{ "/assets/images/screenshots/quotes/attachments/04-template-attachments.png" | relative_url }}){: width="2720" height="2307" loading="lazy" }
+*Files added here are copied onto each new quote made from the template.*
+{: .qo-shot }
 
 ## Related
 

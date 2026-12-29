@@ -12,6 +12,10 @@ This article is written for your clients. Copy the text between the two lines in
 
 Remove the parts that do not apply to the quotes you send. For example, leave out the "Terms" bullet if you never offer term pricing, and the signature paragraph if you do not use Zoho Sign.
 
+![Client quote page with the section list, an item card, an optional tick box, the totals and the accept button numbered 1 to 5]({{ "/assets/images/screenshots/client-experience/how-to-read-your-quote/01-parts-of-the-page.png" | relative_url }}){: width="2720" height="2287" loading="lazy" }
+*1 is the list of sections, 2 an item with its price, 3 an optional item, 4 the current totals, 5 Accept Proposal.*
+{: .qo-shot }
+
 ## Choose-one comparison tables
 {% include beta.html since="1.22.56" %}
 

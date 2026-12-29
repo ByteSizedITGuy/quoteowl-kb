@@ -20,6 +20,11 @@ Anyone who can open the quote can export it.
 2. Click **Export JSON** in the action bar.
 3. Read the warning. The file contains every line, option, price, discount and total, including options the client did not choose and figures the client never sees. If you are allowed to see cost, it includes your costs and margins. On a reseller quote it includes the reseller's prices.
 4. Type `internal use only` in the box to confirm. Capital letters do not matter.
+
+   ![Window titled Export contains internal information with the confirmation box and Export JSON button, over the quote builder]({{ "/assets/images/screenshots/troubleshooting/exports/01-export-json-window.png" | relative_url }}){: width="2720" height="2079" loading="lazy" }
+   *Type the phrase in 1, then click Export JSON, 2.*
+   {: .qo-shot }
+
 5. Click **Export JSON**. Your browser downloads a file named after the quote number.
 
 {: .warning }

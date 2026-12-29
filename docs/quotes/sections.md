@@ -22,12 +22,20 @@ A quote does not need sections. Items that are in no section appear under **Ungr
 | **+ Term Pricing** | Term pricing | The price depends on the contract length the client chooses. See [Term pricing sections]({{ "/docs/quotes/term-pricing/" | relative_url }}). |
 | **+ Project** | Project | You are quoting a phased project or statement of work. See [Project sections]({{ "/docs/quotes/project-sections/" | relative_url }}). |
 
+![The Line Items toolbar in the builder with the five section buttons numbered]({{ "/assets/images/screenshots/quotes/sections/01-section-buttons.png" | relative_url }}){: width="2720" height="2378" loading="lazy" }
+*1 + Section, 2 + Term Pricing, 3 + Single Select, 4 + Section Group, 5 + Project.*
+{: .qo-shot }
+
 ## Add a standard section
 
 1. Click **+ Section** next to the **Line Items** heading.
 2. Type a **Title** (required), for example "Firewall Options".
 3. Optionally add a **Description** ("Brief description visible to the client") and pick an **Icon**.
 4. Click **Add Section**.
+
+![The new section form in the builder with its title, description, icons and Add Section button numbered]({{ "/assets/images/screenshots/quotes/sections/02-add-section.png" | relative_url }}){: width="2720" height="1637" loading="lazy" }
+*1 is the title, 2 the description, 3 the icon, 4 Add Section. Only the title is required.*
+{: .qo-shot }
 
 On a brand-new quote you can add sections straight away, but you must save the quote before you can put items in them. The builder says "Save the quote to assign items to sections."
 
@@ -38,11 +46,19 @@ The client sees the title, the description and the icon as the heading of that p
 - Use **Add item from catalog to (section)**, **Add Custom Item** or **Add Credit** at the foot of the section, or
 - on any line, choose the section from **Assign to section**.
 
+![A section in the builder with a line's section list and the three buttons at the foot of the section numbered]({{ "/assets/images/screenshots/quotes/sections/03-items-in-a-section.png" | relative_url }}){: width="2720" height="2378" loading="lazy" }
+*1 moves a line to another section. 2 to 4 add a catalog item, a custom item or a credit to this section.*
+{: .qo-shot }
+
 ## Read a section's header
 
 The header shows the title, a badge for its type (**Single-Select** or **Term Pricing**), the number of items, and the **Subtotal** (monthly and one-time). An optional section shows **Optional · starts on** or **Optional · starts off**.
 
 Click the arrow at the left of the header to collapse or expand the section while you work. This only affects your view of the builder.
+
+![Two section headers in the builder with each badge, figure and button numbered]({{ "/assets/images/screenshots/quotes/sections/04-section-header.png" | relative_url }}){: width="2720" height="2654" loading="lazy" }
+*1 collapses the section, 2 title, 3 type badge, 4 item count, 5 Optional label, 6 subtotal, 7 moves the section, 8 edits it, 9 deletes it.*
+{: .qo-shot }
 
 ## Edit a section
 

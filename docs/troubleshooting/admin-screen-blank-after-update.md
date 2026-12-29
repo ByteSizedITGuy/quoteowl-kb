@@ -32,6 +32,10 @@ Do a hard refresh: hold **Ctrl** and press **F5** (Windows), or hold **Cmd** and
 
 If the **QuoteOwl** menu is missing altogether, your WordPress user has no QuoteOwl role. Being a WordPress Administrator is not enough on its own. Ask a QuoteOwl Admin to add you under **Settings → Team**. See [Permission problems]({{ "/docs/troubleshooting/permission-problems/" | relative_url }}).
 
+![Settings on the Team tab with the Role column and the Add User button numbered]({{ "/assets/images/screenshots/troubleshooting/admin-screen-blank-after-update/01-team-roles.png" | relative_url }}){: width="2720" height="1546" loading="lazy" }
+*On the Team tab, 1, an Admin can check your role, 2, or add you with Add User, 3.*
+{: .qo-shot }
+
 ### 3. Look at the security plugin warnings
 
 Open the QuoteOwl **Dashboard**, if it loads, and look under the **System Health** row. When QuoteOwl detects one of these plugins it shows a yellow line with advice:

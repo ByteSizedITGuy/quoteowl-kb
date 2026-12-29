@@ -19,6 +19,10 @@ For users who can see cost:
 - **On each line:** the **Cost** field, and a coloured dot with the line's margin percentage. Hover over it for the margin amount.
 - **In the totals bar:** **Margin** as a percentage and an amount, **MRR Margin** and **NRR Margin**, **Cost**, **Monthly profit** and **One-time profit**.
 
+![The quote builder with the cost and margin on a line and the margin figures in the totals bar numbered]({{ "/assets/images/screenshots/quotes/margin-and-cost/01-where-margin-appears.png" | relative_url }}){: width="2720" height="2066" loading="lazy" }
+*On the line: 1 is Cost and 2 is the margin. In the totals bar: 3 Margin, 4 MRR Margin, 5 NRR Margin, 6 cost and profit.*
+{: .qo-shot }
+
 ### How the figures are worked out
 
 - Cost of a line = quantity × unit cost.
@@ -45,12 +49,20 @@ Your administrator sets a **Margin Floor** under **Settings**, and can set a dif
 
 A quote under the floor can still be saved. When you finalize it, it goes for internal approval first. See [Approvals]({{ "/docs/quotes/approvals/" | relative_url }}).
 
+![The quote builder with a warning triangle on a line and a below floor warning in the totals bar]({{ "/assets/images/screenshots/quotes/margin-and-cost/02-below-the-floor.png" | relative_url }}){: width="2720" height="2066" loading="lazy" }
+*1 is the triangle on a line under its floor. 2 is the warning when the whole quote is under the floor.*
+{: .qo-shot }
+
 ## Cost on a line
 
 A line's cost starts as the product's cost in your catalog. On a custom item you type it.
 
 - To change the cost for one quote, click the **Cost** figure on the line and type the new one. A small marker shows that it differs from the catalog; hover to see the catalog figure.
 - Changing cost on a quote does not change your catalog.
+
+![A line in the builder with a changed cost and the small dot that marks it numbered]({{ "/assets/images/screenshots/quotes/margin-and-cost/03-change-cost.png" | relative_url }}){: width="2720" height="2208" loading="lazy" }
+*1 is the Cost typed for this quote. The small dot (2) shows it differs from your catalog. Point at the dot to see the catalog cost.*
+{: .qo-shot }
 
 ## What a user without cost permission sees
 

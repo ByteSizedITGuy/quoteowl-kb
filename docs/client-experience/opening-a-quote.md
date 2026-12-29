@@ -50,6 +50,10 @@ When your contact email is set, the page ends with "Need help? Contact" and your
 {: .important }
 QuoteOwl does not send the password to the client. Give it to them yourself, and not in the same message as the link.
 
+![Page saying the proposal is password-protected, with a Password box and a View Proposal button]({{ "/assets/images/screenshots/client-experience/opening-a-quote/02-password-page.png" | relative_url }}){: width="2720" height="1287" loading="lazy" }
+*The client types the password you gave them in 1, then clicks 2.*
+{: .qo-shot }
+
 ## When the link does not show the quote
 
 In each case below the client sees a short page instead of the quote. None of these pages shows prices, items or totals.
@@ -62,6 +66,10 @@ In each case below the client sees a short page instead of the quote. None of th
 | You archived the quote | **Proposal Unavailable**. "This proposal is no longer available. Please contact (your company) for assistance." |
 | The quote reached its view limit | **Proposal Unavailable**. "This proposal is no longer available for viewing. Please contact (your company) if you need access." |
 | The link was mistyped or cut short | The same page as an archived quote. |
+
+![Proposal Unavailable page saying the proposal has expired and to contact the account manager]({{ "/assets/images/screenshots/client-experience/opening-a-quote/03-proposal-unavailable.png" | relative_url }}){: width="2720" height="1287" loading="lazy" }
+*1 is what the client sees. The sentence below it, 2, says why the quote does not open.*
+{: .qo-shot }
 
 ### Expired quotes
 

@@ -13,6 +13,10 @@ The **Dashboard** is the first screen you see when you open QuoteOwl. It tells y
 {: .note }
 Several parts of the Dashboard are for QuoteOwl Admins only. If your role is Manager or Rep, those parts may be empty or show a "failed to load" message in their place. That message is about your permissions. It does not mean something is broken. See [Permission problems]({{ "/docs/troubleshooting/permission-problems/" | relative_url }}).
 
+![Whole QuoteOwl Dashboard with the New Quote button, procurement, System Health, figures, Recent Quotes and Recently Accepted numbered]({{ "/assets/images/screenshots/troubleshooting/dashboard/01-dashboard-overview.png" | relative_url }}){: width="2720" height="2880" loading="lazy" }
+*1 starts a quote, 2 is procurement, 3 System Health, 4 the figures row, 5 Recent Quotes and 6 Recently Accepted.*
+{: .qo-shot }
+
 ## The + New Quote button
 
 **+ New Quote** at the top right opens a new, empty quote.

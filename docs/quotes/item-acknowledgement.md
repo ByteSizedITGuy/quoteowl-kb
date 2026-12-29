@@ -20,6 +20,10 @@ Some items come with a condition the client must knowingly agree to: a non-refun
 2. Tick **Client must acknowledge this item**.
 3. In **Statement the client ticks**, write the statement, for example "I understand this licence is billed annually and cannot be refunded." Leave it blank to use the default: "I have read this item and accept its terms."
 
+![Item options open on a line, with the options icon, acknowledgement box, statement and character counter numbered]({{ "/assets/images/screenshots/quotes/item-acknowledgement/01-require-acknowledgement.png" | relative_url }}){: width="2720" height="1798" loading="lazy" }
+*1 opens Item options, 2 is Client must acknowledge this item, 3 is the statement the client ticks, 4 counts its characters.*
+{: .qo-shot }
+
 The statement is plain text, up to 500 characters. A counter shows how many you have used.
 
 Do this while the quote is a draft. The statement becomes part of the client's copy when you finalize.
@@ -27,8 +31,17 @@ Do this while the quote is a draft. The statement becomes part of the client's c
 ## What the client sees
 
 1. On the quote page, the item is marked **Acknowledgement required**, with your statement.
+
+   ![The client's quote page with an Acknowledgement required label and a statement on one item]({{ "/assets/images/screenshots/quotes/item-acknowledgement/02-client-label.png" | relative_url }}){: width="2720" height="1688" loading="lazy" }
+   *1 is the Acknowledgement required label, 2 is your statement.*
+   {: .qo-shot }
+
 2. When the client clicks Accept, the acceptance step lists every flagged item that is part of their quote, each with its statement and a checkbox.
 3. The **I Accept** button (**Accept & Sign** when the quote requires a signature) stays unavailable until every one is ticked.
+
+![The Confirm Acceptance window with an unticked statement and the unavailable I Accept button numbered]({{ "/assets/images/screenshots/quotes/item-acknowledgement/03-acceptance-step.png" | relative_url }}){: width="2720" height="1932" loading="lazy" }
+*1 is the statement the client has to tick, 2 is I Accept, which stays unavailable until every box is ticked.*
+{: .qo-shot }
 
 Only items the client is actually taking are listed. If a flagged item is optional and the client has switched it off, or it sits in an option they did not choose, they are not asked about it.
 

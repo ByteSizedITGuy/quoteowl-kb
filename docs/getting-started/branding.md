@@ -19,7 +19,7 @@ Branding is what makes a quote look like it came from your company: your name, y
 
 Go to **QuoteOwl → Settings**. On the **General** tab, find the **MSP Branding** card. A **Live Preview** on the right changes as you type.
 
-![MSP Branding card with company name, logo uploads and a Live Preview of a quote]({{ "/assets/images/screenshots/getting-started/branding/01-msp-branding-card.png" | relative_url }})
+![MSP Branding card with company name, logo uploads and a Live Preview of a quote]({{ "/assets/images/screenshots/getting-started/branding/01-msp-branding-card.png" | relative_url }}){: width="860" height="568" loading="lazy" }
 *Your name, logo and contact details, with a live preview.*
 {: .qo-shot }
 
@@ -62,8 +62,8 @@ Optional. These are shown to the client so they know how to reach you. The email
 
 Click **Save Branding** (in the wizard, **Save & Continue**). You see **Branding settings saved.**
 
-![Contact phone and address with the Save Branding button]({{ "/assets/images/screenshots/getting-started/branding/02-contact-details-and-save.png" | relative_url }})
-*Add your contact details, then save.*
+![MSP Branding card on the General tab with the three contact fields and the Save Branding button numbered]({{ "/assets/images/screenshots/getting-started/branding/02-contact-details-and-save.png" | relative_url }}){: width="2720" height="2964" loading="lazy" }
+*Fill in your contact email, 1, phone, 2, and address, 3, then click Save Branding, 4. The Live Preview shows them.*
 {: .qo-shot }
 
 ## What your client sees
@@ -75,6 +75,10 @@ Click **Save Branding** (in the wizard, **Save & Continue**). You see **Branding
 
 {: .important }
 A quote keeps the branding it had when you finalized it. If you change your logo or colour today, quotes you finalize from now on use the new branding; quotes already sent to clients look as they did. To give a sent quote the new branding, revise it and send the new version.
+
+![Client quote page with the company name and its initials tile, the Accept Proposal button in the accent colour and the company name in the side panel, numbered 1 to 3]({{ "/assets/images/screenshots/getting-started/branding/03-branding-on-the-client-page.png" | relative_url }}){: width="2720" height="1967" loading="lazy" }
+*1 is your logo and company name, 2 a button in your accent colour, 3 your company in the side panel. Without a logo, letters of your name show.*
+{: .qo-shot }
 
 ## Related
 

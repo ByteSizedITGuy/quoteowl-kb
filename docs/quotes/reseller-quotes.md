@@ -20,11 +20,20 @@ Use a reseller quote only for that arrangement. For a client you bill directly, 
 ## Create a reseller quote
 
 1. On the **Quotes** list, click **Create Reseller Quote**.
+
+   ![The Quotes screen with the Create Reseller Quote button marked]({{ "/assets/images/screenshots/quotes/reseller-quotes/02-create-reseller-quote.png" | relative_url }}){: width="2720" height="1845" loading="lazy" }
+   *Create Reseller Quote is beside Create Quote on the Quotes page.*
+   {: .qo-shot }
+
 2. Choose a template or **Start Blank**.
 3. In the reseller box, **Select the reseller**.
 4. In **End customer**, choose the customer the quote is for.
 5. Type a **Quote Title**.
 6. Click **Create Quote**. A reseller quote cannot be created without a reseller.
+
+![The new reseller quote with the reseller, end customer, title and Create Quote button numbered]({{ "/assets/images/screenshots/quotes/reseller-quotes/03-reseller-and-customer.png" | relative_url }}){: width="2720" height="1856" loading="lazy" }
+*Choose the reseller (1) and the end customer (2), type a title (3), then click Create Quote (4).*
+{: .qo-shot }
 
 From here you build the quote as usual. The prices you set are what the **end customer** pays.
 
@@ -40,6 +49,10 @@ Each line has a **Reseller** figure: what the reseller pays you for that line. T
 | **Auto** | Drops your typed price and works the buy price out from the reseller's tier again. |
 
 A line shows "No reseller buy price — set a tier on the reseller or type a price" when the reseller should earn on it but there is nothing to work the price out from.
+
+![Lines on a reseller quote with the reseller's price, Earns box, Manual marker, Auto link and margins numbered]({{ "/assets/images/screenshots/quotes/reseller-quotes/04-buy-price-on-a-line.png" | relative_url }}){: width="2720" height="1822" loading="lazy" }
+*1 is what the reseller pays you, 2 is Earns, 3 marks a price you typed, 4 goes back to the automatic price, 5 is your margin and 6 the reseller's.*
+{: .qo-shot }
 
 ### Worked example
 
@@ -72,6 +85,10 @@ On a time-and-materials phase, a reseller quote adds **Reseller rate ($/hr)**: w
 ## What the end customer sees
 
 The end customer's quote page and PDF show the customer's prices only. The reseller's name, and logo if they have one, appear on the quote alongside yours. The reseller's buy prices, their tier and your costs are never shown.
+
+![The client's page for a reseller quote with both company names marked]({{ "/assets/images/screenshots/quotes/reseller-quotes/05-client-view.png" | relative_url }}){: width="2720" height="1638" loading="lazy" }
+*The end customer sees your name and the reseller's name together at the top of the quote.*
+{: .qo-shot }
 
 ## After acceptance
 

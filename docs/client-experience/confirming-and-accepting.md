@@ -40,6 +40,10 @@ A quote has choices when it contains any of these:
 
 Such a quote shows the **Confirm Configuration** button, and the line beside the item count reads "Configuration pending". A quote with no choices has no button and reads "Standard configuration".
 
+![Next Steps with Configuration pending, Confirm Configuration, the agreement box and a grey Accept button numbered 1 to 5]({{ "/assets/images/screenshots/client-experience/confirming-and-accepting/01-configuration-pending.png" | relative_url }}){: width="2720" height="1720" loading="lazy" }
+*While 1 shows, the client clicks 2 and ticks 3. Until then 4 says why the Accept button, 5, stays grey.*
+{: .qo-shot }
+
 When the client clicks **Confirm Configuration**:
 
 1. The button reads "Saving…" for a moment.
@@ -81,6 +85,10 @@ The Accept buttons work only when both of these are true:
 
 1. the configuration is confirmed, on a quote with choices; and
 2. the agreement box is ticked.
+
+![Next Steps with Configuration Saved, the ticked agreement box and both Accept buttons ready, numbered 1 to 4]({{ "/assets/images/screenshots/client-experience/confirming-and-accepting/02-ready-to-accept.png" | relative_url }}){: width="2720" height="1726" loading="lazy" }
+*Once 1 shows and 2 is ticked, both Accept buttons are ready: 3 under Next Steps and 4 in the side panel.*
+{: .qo-shot }
 
 ### The reason shown beside the button
 {% include beta.html since="1.22.56" %}

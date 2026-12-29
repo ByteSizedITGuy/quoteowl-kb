@@ -20,12 +20,20 @@ Open it by clicking a quote's title on the **Quotes** screen, or by creating a n
 - **E-Signature** (only when Zoho Sign is connected). Choose **E-Signature: Default**, **E-Signature: Required** or **E-Signature: Disabled** for this quote. Once the client has the quote this is fixed; revise the quote to change it.
 - **The action bar.** The same buttons appear at the top and at the bottom of the screen, so you never have to scroll for them. See [The action bar](#the-action-bar) below.
 
+![The top of the quote builder with the back link, auto-push list and action buttons numbered]({{ "/assets/images/screenshots/quotes/quote-builder-tour/02-header.png" | relative_url }}){: width="2720" height="2068" loading="lazy" }
+*1 goes back to the list, 2 is the auto-push choice for this quote, 3 holds the main actions.*
+{: .qo-shot }
+
 ## Messages under the header
 
 - A red bar when a save failed, with a **Retry** button. See [Saving](#saving).
 - An amber bar once the quote is finalized: the quote is sealed, and you use **Revise Quote** to change it. See [Finalize a quote]({{ "/docs/quotes/finalize-a-quote/" | relative_url }}).
 - An amber bar while the quote is **awaiting approval**, with a **Withdraw** button. See [Approvals]({{ "/docs/quotes/approvals/" | relative_url }}).
 - **Removed "item name"** with an **Undo** button for a few seconds after you remove a line.
+
+![A finalized quote in the builder with the amber message and the Revise Quote button marked]({{ "/assets/images/screenshots/quotes/quote-builder-tour/03-sealed-message.png" | relative_url }}){: width="2720" height="2068" loading="lazy" }
+*1 says the quote is finalized and locked. Use 2 to change it.*
+{: .qo-shot }
 
 ## Quote details
 
@@ -43,6 +51,10 @@ Open it by clicking a quote's title on the **Quotes** screen, or by creating a n
 | Client logo | Upload or remove the client's logo. |
 
 **Issue Date**, **Quote Number**, **Expires** and the display options appear after the quote has been saved once.
+
+![The quote details area of the builder with each field numbered]({{ "/assets/images/screenshots/quotes/quote-builder-tour/04-quote-details.png" | relative_url }}){: width="2720" height="2068" loading="lazy" }
+*1 is the client, 2 the title, 3 the issue date, 4 the quote number, 5 the expiry date and 6 the note under the totals.*
+{: .qo-shot }
 
 ## Line Items
 
@@ -63,6 +75,10 @@ The **Line Items** heading stays in view as you scroll, with these buttons:
 Under the toolbar are your sections and their items. Items that are not in any section sit under **Ungrouped**. Every section also has its own **Add item from catalog**, **Add Custom Item** and, where allowed, **Add Credit** buttons at its foot.
 
 See [Add line items]({{ "/docs/quotes/add-line-items/" | relative_url }}), [Line item fields]({{ "/docs/quotes/line-item-fields/" | relative_url }}) and [Sections]({{ "/docs/quotes/sections/" | relative_url }}).
+
+![The Line Items area of the builder with each toolbar button numbered above the Ungrouped lines]({{ "/assets/images/screenshots/quotes/quote-builder-tour/05-line-items.png" | relative_url }}){: width="2720" height="2415" loading="lazy" }
+*1 adds products, 2 a custom item, 3 a credit. 4 updates prices from the catalog. 5 to 9 add sections. Lines outside a section sit under 10.*
+{: .qo-shot }
 
 ## Cost Summary
 

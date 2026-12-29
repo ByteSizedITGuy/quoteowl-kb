@@ -62,6 +62,11 @@ The builder bar tells you when something is left out. Look for these notes besid
 1. **Compare like with like.** Open the quote in the builder and read **Total** in the bottom bar, not the **Total** column on the Quotes list.
 2. **See exactly what the client sees.** Click **Preview** in the builder. The preview opens the client's page without counting as a view. A banner reminds you that the acceptance controls are switched off.
 3. **Check the notes beside the builder Total** for excluded optional items, sections that start off, vendor-billed lines and deposits.
+
+   ![Quote builder with the totals bar and notes on items that are not in the total]({{ "/assets/images/screenshots/troubleshooting/totals-differ-from-builder/01-builder-total-and-notes.png" | relative_url }}){: width="2720" height="2068" loading="lazy" }
+   *1 is the total, 2 says what it leaves out, 3 what is due at signing, 4 what a vendor bills directly.*
+   {: .qo-shot }
+
 4. **Check each optional item.** On the line, the button next to the **Optional** badge reads **Starts on** or **Starts off**. Click it to change how the item starts.
 5. **Check your section group.** The option marked **★ Recommended** is the one the client starts on. Click **★ Set Recommended** on a different option to change it.
 6. **Check your project.** Tick or untick **Include in quote grand total** on the project, depending on whether you want it in the headline.

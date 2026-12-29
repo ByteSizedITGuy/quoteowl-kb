@@ -19,6 +19,10 @@ A quote that has been sent cannot be edited, because the client already holds it
 | The old client link | Leads to the new version once you send it | Unaffected |
 | Shown in your quotes list | Grouped with the earlier versions | As its own quote |
 
+![Sealed quote with the Revise Quote and Clone Quote buttons in the header numbered]({{ "/assets/images/screenshots/tips/revise-or-clone/01-revise-and-clone-buttons.png" | relative_url }}){: width="2720" height="2068" loading="lazy" }
+*Clone Quote, 1, starts a separate offer. Revise Quote, 2, makes a new version of this one.*
+{: .qo-shot }
+
 ## Revise: the same offer, changed
 
 Use **Revise Quote** when the client comes back with "can you take out the firewall?" or "we need ten more seats", or when the quote has expired and you want to offer it again.

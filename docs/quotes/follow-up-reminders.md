@@ -21,6 +21,10 @@ There are two levels of control:
 2. Tick **Send follow-up reminders for this quote**.
 3. Under **Which reminders to send**, leave **1st reminder**, **2nd reminder** and **3rd reminder** ticked, or untick any you do not want.
 
+![Follow-up Reminders panel below a finalized quote with reminders on and three reminder boxes ticked]({{ "/assets/images/screenshots/quotes/follow-up-reminders/01-reminders-on-a-quote.png" | relative_url }}){: width="2720" height="2521" loading="lazy" }
+*1 turns reminders on for this quote, 2 chooses which ones to send.*
+{: .qo-shot }
+
 The setting saves straight away; there is no Save button to press.
 
 You can change these at any time, **including after the quote has been sent**. This is deliberate: the moment you most need to silence a reminder is after the client has phoned you.
@@ -79,6 +83,10 @@ See [Settings and administration]({{ "/docs/settings/" | relative_url }}).
 
 {: .note }
 A quote offers three reminder checkboxes, so one quote never gets more than three reminders, even if your site's maximum is set to four or five. If your site's maximum is lower than three, the later reminders are not sent even when ticked.
+
+![Follow-Up Nudges card on the Quotes settings tab with the master switch, timing, limit and email wording]({{ "/assets/images/screenshots/quotes/follow-up-reminders/05-follow-up-nudges-settings.png" | relative_url }}){: width="2720" height="2465" loading="lazy" }
+*1 turns reminders on for the whole site. 2 and 3 set the days between them, 4 the limit per quote, 5 and 6 the email's wording.*
+{: .qo-shot }
 
 ## Revisions
 

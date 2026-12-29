@@ -34,6 +34,10 @@ To choose a term, the client clicks its card. They can also move to a card with 
 
 The client can click an item in the section to open a small window with that item's details at the chosen term.
 
+![Client quote page with four term cards, a savings banner, item cards and the side panel numbered 1 to 5]({{ "/assets/images/screenshots/client-experience/term-pricing/01-term-cards.png" | relative_url }}){: width="2720" height="1609" loading="lazy" }
+*1 is the chosen term, 2 what a term saves, 3 the yearly saving, 4 the price at that term, 5 the term in the side panel.*
+{: .qo-shot }
+
 ## Comparing all terms
 
 On a computer, a table under the item cards lists every item against every term, with the selected term's column highlighted. Its last rows give the totals and the savings for each term:

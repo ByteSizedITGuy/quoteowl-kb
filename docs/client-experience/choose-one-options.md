@@ -30,6 +30,10 @@ Each item is a card with a round selector. The first item starts selected.
 
 To choose, the client clicks a card or its round selector. The previous choice is cleared.
 
+![Client quote page with a Single-Select section of three item cards, one marked Selected]({{ "/assets/images/screenshots/client-experience/choose-one-options/01-single-select-section.png" | relative_url }}){: width="2720" height="1535" loading="lazy" }
+*1 says the client picks one item. 2 is the selected item, 3 is one they can choose instead.*
+{: .qo-shot }
+
 ### The Selected marker
 {% include beta.html since="1.22.56" %}
 
@@ -50,6 +54,10 @@ Each option is a card showing:
 The option that starts selected is the one you marked as recommended; if you marked none, it is the first option.
 
 The selected option's details are shown below the row of cards. They begin "Included with" and the option's title, then show the option's description and its items as ordinary item cards, with their descriptions, quantities, prices and discounts.
+
+![Client quote page with three option cards, one selected and recommended, its included items below and the side panel totals, numbered 1 to 6]({{ "/assets/images/screenshots/client-experience/choose-one-options/02-option-cards.png" | relative_url }}){: width="2720" height="1999" loading="lazy" }
+*1 is the choice, 2 your recommendation, 3 the selected option, 4 its saving, 5 its details, 6 the totals, which change with it.*
+{: .qo-shot }
 
 To choose a different option, the client clicks its card. The details change to the new option and every total updates.
 

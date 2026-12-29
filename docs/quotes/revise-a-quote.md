@@ -25,8 +25,18 @@ Revise when the client asks for a change, when a price has moved, or when a sent
 ## Create a revision
 
 1. Open the quote and click **Revise Quote** in the action bar. Or, on the **Quotes** list, click the **Revise quote — creates a new version** icon on the row.
+
+   ![Finalized quote with the Revise Quote button marked in the header]({{ "/assets/images/screenshots/quotes/revise-a-quote/01-revise-quote-button.png" | relative_url }}){: width="2720" height="2068" loading="lazy" }
+   *Revise Quote is in the header of a finalized quote.*
+   {: .qo-shot }
+
 2. QuoteOwl creates the new version and opens it. The heading shows the version, for example **v2**.
 3. Make your changes.
+
+   ![Draft marked v2 with a new quote number, fresh dates and the Finalize and Generate Link button]({{ "/assets/images/screenshots/quotes/revise-a-quote/02-new-version-draft.png" | relative_url }}){: width="2720" height="2068" loading="lazy" }
+   *1 shows this is version 2. It opens as a draft with its own quote number, 2, and expiry date, 3. Finalize it with 4.*
+   {: .qo-shot }
+
 4. Click **Finalize & Generate Link**. If the new version breaks a pricing rule it goes for approval like any other quote.
 5. Send it. See [Send a quote]({{ "/docs/quotes/send-a-quote/" | relative_url }}).
 
@@ -75,10 +85,19 @@ The same applies to the earlier version's review link. To put an offer back in f
 
 The list shows one row for the whole chain: the newest version that matches the tab you are on. Click the caret at the start of the row to see the other versions. Each row shows its version (**v1**, **v2**) and its own quote number.
 
+![Quotes list with one row expanded to show versions 1 and 2, and the revise icon marked on version 1]({{ "/assets/images/screenshots/quotes/revise-a-quote/03-versions-on-the-list.png" | relative_url }}){: width="2720" height="1822" loading="lazy" }
+*1 opens the list of versions, 2 is the earlier version, 3 starts a new version from it.*
+{: .qo-shot }
+
 ## Compare versions
 
 1. Open any version of the quote and scroll to **Version History**.
 2. Each version is listed, with **Current** on the one you are viewing and **View** to open another.
+
+   ![Version History section with two versions selected and the Compare button]({{ "/assets/images/screenshots/quotes/revise-a-quote/04-version-history.png" | relative_url }}){: width="2720" height="1928" loading="lazy" }
+   *1 select two versions, then 2 compare them.*
+   {: .qo-shot }
+
 3. Select two versions and click **Compare**.
 
 The **Version Comparison** window shows **Line Item Changes**, marked **Added**, **Removed**, **Changed** or **Unchanged**, and **Quote-Level Changes** such as the title. Users who cannot see cost are not shown cost changes.

@@ -28,6 +28,10 @@ Use this to pause QuoteOwl, for example while you investigate a conflict with an
 1. In WordPress, go to **Plugins**.
 2. Click **Deactivate** under QuoteOwl.
 
+![WordPress Plugins page with the Plugins menu item and the Deactivate link on the QuoteOwl row numbered]({{ "/assets/images/screenshots/settings/uninstalling/01-plugins-deactivate.png" | relative_url }}){: width="2720" height="1500" loading="lazy" }
+*Open Plugins, 1, find QuoteOwl and click Deactivate, 2.*
+{: .qo-shot }
+
 While QuoteOwl is deactivated:
 
 - **Client links stop working.** Quote pages and order tracker pages are produced by QuoteOwl, so they do not open while it is deactivated.
@@ -53,6 +57,10 @@ Deleting cannot be undone, and QuoteOwl has no way to bring the data back. First
 3. **Tell clients with open quotes.** Their links will stop working.
 4. **Note your settings** if you might set QuoteOwl up again elsewhere. A [settings snapshot]({{ "/docs/settings/settings-snapshots/" | relative_url }}) does not help here, because snapshots are deleted too.
 5. **Keep your license key** somewhere safe. To move QuoteOwl to another site, remove the license from this site first under **Settings → General → License → Remove License**.
+
+![License card on the General tab with the Remove License button marked]({{ "/assets/images/screenshots/settings/uninstalling/02-remove-license.png" | relative_url }}){: width="2720" height="1543" loading="lazy" }
+*On the General tab, 1, click 2 before you uninstall if you want to use the key on another site.*
+{: .qo-shot }
 
 ### Delete the plugin
 

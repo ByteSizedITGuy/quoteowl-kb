@@ -15,11 +15,21 @@ A credit is always included, at the amount you set. The client cannot switch it 
 ## Add a credit
 
 1. In the quote builder, click **+ Credit** next to the **Line Items** heading. To put it in a section, use **Add Credit** at the foot of that section.
+
+   ![The Line Items area with the Credit button at the top and Add Credit at the foot of a section marked]({{ "/assets/images/screenshots/quotes/credit-lines/01-add-credit-button.png" | relative_url }}){: width="2720" height="1582" loading="lazy" }
+   *1 is + Credit at the top of Line Items. 2 is Add Credit at the foot of a section.*
+   {: .qo-shot }
+
 2. A line with a **Credit** badge appears, named "Courtesy credit". Click the name to rename it.
 3. Under **Applies**, choose **One-time** or **Monthly**.
    - **One-time** comes off the one-time total.
    - **Monthly** comes off the monthly total, every month.
 4. Type the **Credit amount $** as a positive number, without a minus sign. Press Enter or click away to apply it.
+
+   ![A new credit line with its name, Applies choice, amount field and warning numbered]({{ "/assets/images/screenshots/quotes/credit-lines/02-credit-fields.png" | relative_url }}){: width="2720" height="2208" loading="lazy" }
+   *1 marks the line as a credit, 2 is its name, 3 is one-time or monthly, 4 is the amount and 5 shows until you enter one.*
+   {: .qo-shot }
+
 5. Optionally click **+ Add description** and say why the client is getting the credit.
 
 {: .note }
@@ -43,6 +53,10 @@ Credits of one kind can never be more than the charges of the same kind that the
 
 Example: the only one-time charge on a quote is an optional $300.00 setup item. A $100.00 one-time credit is refused, because the client could switch the setup item off and be left with a negative one-time total. Make the setup item required, or apply the credit to the monthly total instead.
 
+![The quote builder with an oversized credit and the warning in the totals bar marked]({{ "/assets/images/screenshots/quotes/credit-lines/03-credit-over-limit.png" | relative_url }}){: width="2720" height="2208" loading="lazy" }
+*The credit (1) is larger than the one-time charges, so the totals bar (2) warns that the quote can't be sent.*
+{: .qo-shot }
+
 ## Where a credit can go
 
 A credit can sit:
@@ -63,6 +77,10 @@ You cannot make a credit by typing a negative price on an ordinary line. Prices 
 ## What the client sees
 
 The credit appears as its own line with a minus amount, for example −$200.00, and the totals are lower by that amount. On a quote with a Cost Summary, the credit is shown as its own **Credit** figure rather than inside a category.
+
+![The client's quote page with a credit shown as a minus amount and the lower total marked]({{ "/assets/images/screenshots/quotes/credit-lines/04-client-view.png" | relative_url }}){: width="2720" height="1726" loading="lazy" }
+*1 is the credit, shown to the client as its own line with a minus amount. 2 is the one-time total after the credit.*
+{: .qo-shot }
 
 ## Related
 

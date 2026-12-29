@@ -29,8 +29,17 @@ You only need the .zip file for the first installation. After that, updates arri
 
 1. In WordPress, go to **Plugins → Add New Plugin**.
 2. Click **Upload Plugin**, choose the QuoteOwl .zip file and click **Install Now**.
+
+   ![WordPress Add Plugins page with the upload box open and Upload Plugin, Choose File and Install Now numbered]({{ "/assets/images/screenshots/getting-started/installing-quoteowl/02-upload-plugin.png" | relative_url }}){: width="2720" height="1313" loading="lazy" }
+   *Click Upload Plugin, 1, pick the .zip file with Choose File, 2, then click Install Now, 3.*
+   {: .qo-shot }
+
 3. Click **Activate Plugin**.
 4. Open **QuoteOwl** in the WordPress admin menu.
+
+![WordPress Plugins page with QuoteOwl in the left menu and its active row in the list numbered]({{ "/assets/images/screenshots/getting-started/installing-quoteowl/03-quoteowl-in-the-menu.png" | relative_url }}){: width="2720" height="1500" loading="lazy" }
+*Once the plugin is active, QuoteOwl is in the WordPress menu, 1. 2 is its row on the Plugins page.*
+{: .qo-shot }
 
 ## What activation does
 
@@ -47,6 +56,10 @@ You land on the setup wizard, titled **Welcome to QuoteOwl**. QuoteOwl keeps ope
 
 {: .tip }
 After installing, and after any update, go to **Settings → Permalinks** in WordPress and click **Save Changes** without changing anything. This refreshes WordPress's list of addresses, so client links open correctly. If a client ever reports "Page Not Found" on a quote link, do this first.
+
+![WordPress Permalink Settings page with Permalinks in the left menu and the Save Changes button numbered]({{ "/assets/images/screenshots/getting-started/installing-quoteowl/04-permalinks-save-changes.png" | relative_url }}){: width="2720" height="2286" loading="lazy" }
+*1 is Permalinks in the Settings menu. Click Save Changes, 2, without changing anything.*
+{: .qo-shot }
 
 ## If nobody is the QuoteOwl Admin
 

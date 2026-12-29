@@ -16,6 +16,11 @@ Only QuoteOwl Admins can create a report.
 
 1. On any QuoteOwl screen, click **Help** at the top right.
 2. Choose **Submit a bug report**.
+
+   ![QuoteOwl Dashboard with the Help menu open and Submit a bug report marked]({{ "/assets/images/screenshots/troubleshooting/send-a-bug-report/01-help-menu.png" | relative_url }}){: width="2720" height="1635" loading="lazy" }
+   *Open Help, 1, at the top right of any QuoteOwl screen, then choose Submit a bug report, 2.*
+   {: .qo-shot }
+
 3. Under **What happened?**, describe the problem: what you clicked, what you expected, and what happened instead. This field is required.
 4. Decide about **Include error messages from Syncro**. It is ticked to begin with. These messages are the most useful part of a report for a Syncro problem. They are written by Syncro, not by QuoteOwl, and can mention a customer name. Untick the box if you do not want them included.
 5. Click **Generate report**.

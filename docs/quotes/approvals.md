@@ -27,6 +27,10 @@ A quote that breaks none of them is finalized straight away, with no approval st
 {: .tip }
 You can see trouble coming. The totals bar shows **Below N% floor** when the margin is too low, and a line shows a warning triangle when its margin or its discount is outside the limit for its category.
 
+![Draft quote with a warning triangle on a discounted line and a below floor warning in the totals bar]({{ "/assets/images/screenshots/quotes/approvals/01-pricing-warnings.png" | relative_url }}){: width="2720" height="2022" loading="lazy" }
+*1 warns that this line is below your floor, 2 shows the same warning for the whole quote.*
+{: .qo-shot }
+
 ## Submit a quote for approval
 
 1. Finish the quote and save it.
@@ -34,6 +38,10 @@ You can see trouble coming. The totals bar shows **Below N% floor** when the mar
 3. If the quote needs approval, a dialog opens: **This quote needs internal approval**. It lists the reasons, for example that the margin is below your margin floor, with the figures from your own settings. Users who cannot see cost are told only that the quote needs a pricing review.
 4. In **Reason for your approvers**, explain why the quote should go out as it is, for example "Competitive displacement — matching an incumbent's price for year one." A reason is required.
 5. Click **Submit for Approval**.
+
+![Window titled This quote needs internal approval, with the rules broken, a typed reason and a Submit for Approval button]({{ "/assets/images/screenshots/quotes/approvals/02-submit-for-approval.png" | relative_url }}){: width="2720" height="2176" loading="lazy" }
+*1 is why the quote needs approval, 2 is your reason for the approvers, 3 sends it to them.*
+{: .qo-shot }
 
 The quote's status becomes **Pending Approval** and it appears in the **Approval Queue**.
 

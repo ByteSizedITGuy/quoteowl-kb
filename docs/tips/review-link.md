@@ -30,6 +30,11 @@ Once a quote is sent, QuoteOwl watches the client link: the first open marks the
 ## How to create and share one
 
 1. Open the sent quote and click **View Link / Send Email**.
+
+   ![Sealed quote with the View Link / Send Email button in the header outlined]({{ "/assets/images/screenshots/tips/review-link/01-view-link-send-email.png" | relative_url }}){: width="2720" height="2068" loading="lazy" }
+   *Open the sent quote and click View Link / Send Email.*
+   {: .qo-shot }
+
 2. In the **Review link** box, click **Create review link**.
 3. Click **Copy** and send the link to your reviewer.
 

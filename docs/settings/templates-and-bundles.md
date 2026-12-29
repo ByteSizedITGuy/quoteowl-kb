@@ -30,29 +30,25 @@ This is the quickest way: build a good quote once, then keep it.
 3. Review the list of line items that will be saved.
 4. Click **Save Template**.
 
-![Save as Template window with a name, description, notes and three line items]({{ "/assets/images/screenshots/settings/templates-and-bundles/01-save-as-template-window.png" | relative_url }})
-*Save a quote you like as a template.*
+![Save as Template window over the quote builder with its fields and Save Template numbered]({{ "/assets/images/screenshots/settings/templates-and-bundles/01-save-as-template-window.png" | relative_url }}){: width="2720" height="2079" loading="lazy" }
+*Name the template, 1, describe it, 2, add notes, 3, remove lines you do not need, 4, then click Save Template, 5.*
 {: .qo-shot }
 
 The quote's line items and notes are saved. Client-specific information is not included.
 
 ### Create a template from scratch
 
-![Create Template page with the name, description and notes filled in]({{ "/assets/images/screenshots/settings/templates-and-bundles/02-create-template-details.png" | relative_url }})
-*Name the template and add notes for your team.*
-{: .qo-shot }
-
 1. Go to **QuoteOwl → Templates** and click **Create Template**.
 2. Enter a **Name** (required), a description and any internal notes.
 3. Under **Line Items**, add products from the catalog or create custom items.
 4. Click **Save Template**.
 
-![Add Products window searched for firewall with two products ticked]({{ "/assets/images/screenshots/settings/templates-and-bundles/03-add-products-window.png" | relative_url }})
-*Tick the products you want, then add them all at once.*
+![Create Template page with the name, the Line Items buttons and the Save Template button numbered]({{ "/assets/images/screenshots/settings/templates-and-bundles/02-create-template-details.png" | relative_url }}){: width="2720" height="2460" loading="lazy" }
+*Name the template, 1, add line items, 2, then click Save Template, 3.*
 {: .qo-shot }
 
-![Three line items on a template with quantity, cost, price and margin]({{ "/assets/images/screenshots/settings/templates-and-bundles/04-template-line-items.png" | relative_url }})
-*Check the line items, then click Save Template.*
+![Add Products window searched for firewall with two products ticked]({{ "/assets/images/screenshots/settings/templates-and-bundles/03-add-products-window.png" | relative_url }}){: width="726" height="687" loading="lazy" }
+*Tick the products you want, then add them all at once.*
 {: .qo-shot }
 
 ### Find, edit and delete
@@ -86,12 +82,13 @@ The **Bundles** page is shown to **Managers** and **Admins**. Everyone who build
 2. Enter a **Name** (required, up to 150 characters; each bundle needs its own name) and a **Description**.
 3. Leave **Active** ticked.
 4. Click **Create Bundle**. The **Bundle Items** section appears.
+
+   ![New Bundle window over the Bundles page with its fields and the Create Bundle button numbered]({{ "/assets/images/screenshots/settings/templates-and-bundles/05-new-bundle-window.png" | relative_url }}){: width="2720" height="1562" loading="lazy" }
+   *Name the bundle, 1, describe it, 2, keep Active ticked, 3, then click Create Bundle, 4.*
+   {: .qo-shot }
+
 5. Click **Add Products**, tick the products for the bundle and add them. A product can be in a bundle only once.
 6. Set the quantity for each item. Drag items by the handle to reorder them, and click **×** to remove one.
-
-![New Bundle window filled in for a bundle called Firewall package]({{ "/assets/images/screenshots/settings/templates-and-bundles/05-new-bundle-window.png" | relative_url }})
-*Name the bundle and keep Active ticked.*
-{: .qo-shot }
 
 ### Find, edit and delete
 

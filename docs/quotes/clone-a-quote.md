@@ -25,8 +25,18 @@ A revision takes over the original's client link. A clone never does.
 
 1. Open the quote. It can be in any status, including accepted.
 2. Click **Clone Quote** in the action bar.
+
+   ![Finalized quote with the Clone Quote button marked in the header]({{ "/assets/images/screenshots/quotes/clone-a-quote/01-clone-quote-button.png" | relative_url }}){: width="2720" height="2068" loading="lazy" }
+   *Clone Quote is in the header, whatever the quote's status.*
+   {: .qo-shot }
+
 3. QuoteOwl creates the copy and opens it. Its title is "Copy of (original title)".
 4. Change the title, and change the client if the copy is for someone else.
+
+   ![Draft quote with a title starting Copy of, the client's Change link and a new quote number]({{ "/assets/images/screenshots/quotes/clone-a-quote/02-the-copy.png" | relative_url }}){: width="2720" height="2068" loading="lazy" }
+   *1 change the title, 2 change the client if needed. The copy gets its own quote number, 3.*
+   {: .qo-shot }
+
 5. Edit, finalize and send it like any other quote.
 
 ## What is copied
@@ -55,6 +65,10 @@ Attachments are copied, but every file becomes **internal only** on the copy. A 
 - **Check prices.** The copy carries the original's prices. If the original is old, click **Sync all from catalog** to see what has changed in your catalog since. See [Sync a line from the catalog]({{ "/docs/quotes/sync-from-catalog/" | relative_url }}).
 - **Check the client-specific wording** in notes and content blocks if you changed the client.
 - **Check reminders and security.** The copy starts with reminders off and your site's default view limit.
+
+![Line Items section of the copied quote with the Sync all from catalog button marked]({{ "/assets/images/screenshots/quotes/clone-a-quote/03-sync-all-from-catalog.png" | relative_url }}){: width="2720" height="2415" loading="lazy" }
+*If the original is old, click Sync all from catalog to update its prices.*
+{: .qo-shot }
 
 ## Related
 

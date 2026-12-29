@@ -8,7 +8,7 @@
     - turns each beta marker into a plain line "> **Beta (since X):** ...",
     - turns each callout ({: .note } and friends) into "> **Note:** ...",
     - removes the raw/endraw markers, so placeholders read literally,
-    - drops any other kramdown attribute line,
+    - drops any other kramdown attribute line, and the size after a picture,
     - leaves code blocks exactly as written.
   The strings it looks for are assembled from pieces, because written out in
   full they would be read as Liquid by this very file.
@@ -60,7 +60,7 @@
     {%- assign ai_quote = false -%}
     {{ ai_nl }}
   {%- else -%}
-    {%- assign ai_out = ai_l | replace: ai_raw_a, "" | replace: ai_raw_b, "" -%}
+    {%- assign ai_out = ai_l | split: "{: width=" | first | replace: ai_raw_a, "" | replace: ai_raw_b, "" -%}
     {%- if ai_callout != "" -%}
       > **{{ ai_callout }}:** {{ ai_out }}{{ ai_nl }}
       {%- assign ai_callout = "" -%}

@@ -19,6 +19,10 @@ A quote must be [finalized]({{ "/docs/quotes/finalize-a-quote/" | relative_url }
 
 The window has three parts: the client link, the review link and the email button.
 
+![Finalized quote with the View Link / Send Email button and the client's email address marked]({{ "/assets/images/screenshots/quotes/send-a-quote/01-view-link-send-email.png" | relative_url }}){: width="2720" height="2068" loading="lazy" }
+*1 opens the sending window, 2 is the address the email goes to.*
+{: .qo-shot }
+
 ## Check who it goes to
 
 In the builder, under the client, QuoteOwl shows the address the email will go to, for example:
@@ -32,6 +36,11 @@ In the builder, under the client, QuoteOwl shows the address the email will go t
 ## Email the quote
 
 1. Click **Send Email to Client**.
+
+   ![Quote Finalized window over the quote with the client link, the review link area and Send Email to Client]({{ "/assets/images/screenshots/quotes/send-a-quote/02-sending-window.png" | relative_url }}){: width="2720" height="2079" loading="lazy" }
+   *1 copies the client link so you can send it yourself, 2 makes a review link, 3 emails the client.*
+   {: .qo-shot }
+
 2. The window confirms "Quote sent to" with the address.
 
 The button then reads **Resend Email**, and you can send again whenever you need to.
@@ -72,6 +81,10 @@ Sometimes you want to open the finalized quote, or show it to a colleague or a p
 1. In the sending window, under **Review link**, click **Create review link**.
 2. Click **Copy**.
 
+![Quote Finalized window with a review link marked Not tracked and its Copy, Regenerate and Revoke controls]({{ "/assets/images/screenshots/quotes/send-a-quote/04-review-link.png" | relative_url }}){: width="2720" height="2079" loading="lazy" }
+*1 copies the review link, 2 replaces it with a new one, 3 turns it off. Opens of this link are not tracked.*
+{: .qo-shot }
+
 The review link is marked **Not tracked**:
 
 - No login is needed to open it.
@@ -80,6 +93,10 @@ The review link is marked **Not tracked**:
 - The quote **cannot be accepted** from it. The page carries a banner saying it is a review copy.
 - If the quote has a password, the review link asks for it too.
 - If the quote is archived, has expired or has been replaced by a later sent version, the review link shows a notice and no prices.
+
+![Quote page opened from a review link with a banner saying it is a review copy]({{ "/assets/images/screenshots/quotes/send-a-quote/05-review-copy-banner.png" | relative_url }}){: width="2720" height="1752" loading="lazy" }
+*A review copy says so at the top, and it cannot be accepted.*
+{: .qo-shot }
 
 {: .important }
 Do not send the review link to the customer. They would not be able to accept, and you would not see that they read it.

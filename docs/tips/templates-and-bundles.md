@@ -27,6 +27,10 @@ Most quotes are variations on a few you have sent before. Templates and bundles 
 3. Give it a name and a description that says when to use it, for example "Endpoint protection + backup + helpdesk".
 4. Remove any lines that were specific to that client, then click **Save Template**.
 
+![Save as Template window over the quote builder with its fields and Save Template button numbered]({{ "/assets/images/screenshots/tips/templates-and-bundles/01-save-as-template.png" | relative_url }}){: width="2720" height="2079" loading="lazy" }
+*Name the template, 1, say when to use it, 2, remove lines that fit only one client, 3, then click 4.*
+{: .qo-shot }
+
 The client's own details are not saved in the template.
 
 ### Start a quote from a template

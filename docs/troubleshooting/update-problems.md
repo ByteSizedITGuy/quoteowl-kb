@@ -24,6 +24,10 @@ Work through these in order.
    - "Update available: v… (currently v…). Go to Dashboard → Updates to install." Install it from the WordPress updates screen.
    - "You're on the latest version (v…)." There is nothing newer on your channel.
 
+![Settings on the System tab with the Check Now button marked in the Updates card]({{ "/assets/images/screenshots/troubleshooting/update-problems/01-check-now.png" | relative_url }}){: width="2720" height="1860" loading="lazy" }
+*On the System tab, 1, click Check Now, 2, and read the result beside it.*
+{: .qo-shot }
+
 Clicking **Check Now** also clears the stored result of the last check, so use it whenever the WordPress updates screen seems out of date.
 
 ### 2. Check your license

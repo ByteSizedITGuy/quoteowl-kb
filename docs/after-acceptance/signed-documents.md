@@ -76,6 +76,11 @@ QuoteOwl can email the signed PDF to the people who need it. All four switches a
    - **The quote's owner**
    - **The acceptance notification list**
    - **The reseller (reseller quotes only)**
+
+   ![Settings page, Integrations tab, with the four email copy boxes in the ZohoSign E-Signature section numbered]({{ "/assets/images/screenshots/after-acceptance/signed-documents/03-email-signed-copies.png" | relative_url }}){: width="2720" height="2226" loading="lazy" }
+   *On the Integrations tab, 1, tick who gets a copy: the signer, 2, the quote's owner, 3, your notification list, 4, or the reseller, 5. All start off.*
+   {: .qo-shot }
+
 4. Save.
 
 What each person receives:

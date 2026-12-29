@@ -24,11 +24,26 @@ A recorded acceptance cannot be undone or edited.
 
 1. Open the quote in the quote builder.
 2. In the action bar, click **Mark as accepted…**.
+
+   ![Sent quote in the quote builder with the Mark as accepted button outlined in the action bar]({{ "/assets/images/screenshots/after-acceptance/record-acceptance-manually/01-mark-as-accepted-button.png" | relative_url }}){: width="2720" height="2068" loading="lazy" }
+   *Mark as accepted... is in the bar at the top of a sent quote.*
+   {: .qo-shot }
+
 3. Under **How did the customer accept?**, choose **Phone call**, **Email**, **In person** or **Other**.
 4. In **Date the customer accepted**, pick the date. It cannot be in the future.
 5. Optional: in **Who at the customer accepted?**, type the person's name and role.
 6. In **What happened?**, describe how the customer accepted, for example "Pat confirmed verbally on a call; PO to follow by email." This is required. It is saved with the record under your name and cannot be edited later.
+
+   ![Mark as accepted window over the quote with the method, date, contact and note fields numbered]({{ "/assets/images/screenshots/after-acceptance/record-acceptance-manually/02-how-the-customer-accepted.png" | relative_url }}){: width="2720" height="2079" loading="lazy" }
+   *1 is how they accepted, 2 the date, 3 who accepted (optional), 4 what happened. Then click Review.*
+   {: .qo-shot }
+
 7. If the quote has options and the customer did not take it exactly as offered, tick **The customer chose a different configuration than offered** and set what they chose: optional sections and items, the option in each choice, the term, and quantities. The same rules apply as when a client confirms their choices online.
+
+   ![Mark as accepted window with the different configuration box ticked, choices for optional items and quantity below it, and Review]({{ "/assets/images/screenshots/after-acceptance/record-acceptance-manually/03-different-configuration.png" | relative_url }}){: width="2720" height="2079" loading="lazy" }
+   *Tick 1 only if the customer changed what you offered, set their choices below it, then click 2.*
+   {: .qo-shot }
+
 8. Click **Review**.
 9. Read the summary, then click **Mark as accepted**.
 

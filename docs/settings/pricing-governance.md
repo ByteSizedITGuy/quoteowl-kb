@@ -29,6 +29,10 @@ You have the QuoteOwl **Admin** role.
 
 3. Click **Save Settings**. You see **Pricing governance settings saved successfully.**
 
+![Pricing Governance card at the bottom of the Quotes tab with the three global limits and Save Settings numbered]({{ "/assets/images/screenshots/settings/pricing-governance/01-global-settings.png" | relative_url }}){: width="2720" height="2203" loading="lazy" }
+*Set the lowest margin, 1, the biggest discount, 2, and the quote value that needs approval, 3, then click Save Settings, 4.*
+{: .qo-shot }
+
 {: .warning }
 Once an **Approval Value Threshold** has been saved, emptying the field and saving does not remove it: the earlier amount stays in force. To stop the rule, enter an amount higher than any quote you will write. Do not enter 0, which sends every quote with a value for approval.
 
@@ -49,6 +53,10 @@ When someone clicks **Finalize & Generate Link**, QuoteOwl checks the quote agai
 While a quote is waiting for approval it cannot be edited and has no client link. It can be withdrawn to make changes.
 
 A Manager or an Admin reviews it under **Approvals** in the sidebar. Approving finalizes the quote and creates its client link. See [Building and sending quotes]({{ "/docs/quotes/" | relative_url }}) for the approval steps.
+
+![Window over the quote builder that names the broken pricing rule and asks for a reason]({{ "/assets/images/screenshots/settings/pricing-governance/03-reason-window.png" | relative_url }}){: width="2720" height="2176" loading="lazy" }
+*1 is the rule the quote breaks. Say why in 2 before it goes for approval.*
+{: .qo-shot }
 
 ### How each rule is measured
 

@@ -44,6 +44,10 @@ Your quotes, clients, products and settings are still in QuoteOwl. The connectio
 
 You will need the original values. Copy your license key from where you keep it, and create or copy the keys in Syncro and Zoho.
 
+![QuoteOwl Settings on the General tab with the License Key field and Save License Key button marked]({{ "/assets/images/screenshots/troubleshooting/credentials-can-no-longer-be-read/01-license-key.png" | relative_url }}){: width="2720" height="1543" loading="lazy" }
+*On the General tab, 1, paste your license key in 2, then click 3 to save it.*
+{: .qo-shot }
+
 ### 2. Check that the notice goes away
 
 The notice can be closed with its **×**, but it comes back on the next page until every listed credential is re-entered. After you save the last one it clears, though it can take a few minutes.

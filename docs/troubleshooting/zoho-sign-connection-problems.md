@@ -32,6 +32,10 @@ With **Enable ZohoSign e-signatures on accepted proposals** ticked, the card sho
 
 If the card says "ZohoSign is configured but disabled", tick the enable box and save.
 
+![Settings on the Integrations tab with the ZohoSign E-Signature card and its Not connected line marked]({{ "/assets/images/screenshots/troubleshooting/zoho-sign-connection-problems/01-connection-status.png" | relative_url }}){: width="2720" height="2037" loading="lazy" }
+*On the Integrations tab, 1, the line at 2 tells you whether QuoteOwl is connected to Zoho Sign.*
+{: .qo-shot }
+
 ## Connect or reconnect
 
 1. In Zoho's API Console, open your Self Client. Use the console for the same Zoho data centre as your ZohoSign account.

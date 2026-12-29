@@ -76,6 +76,10 @@ Use the tabs **All Items**, **One-Time** and **Recurring** to narrow the table.
 | **Visible** | Tick to show the item on the client's order tracker. |
 | **Notes** | Click **Add** or **Edit** to write an internal note for the item. |
 
+![Order Items table with its tabs and columns numbered, showing one ordered item and one shipped with a tracking number]({{ "/assets/images/screenshots/after-acceptance/procurement-order/02-order-items.png" | relative_url }}){: width="2720" height="1043" loading="lazy" }
+*1 switches between item types. Set the status, 2, tracking and vendor order number, 3, dates, 4, what the client sees, 5, and notes, 6.*
+{: .qo-shot }
+
 Every field saves by itself: a pick or a tick at once, a typed field when you leave it. "Saving..." and then "Saved" appear beside the field.
 
 {: .important }
@@ -86,6 +90,10 @@ The client sees a visible item's name, status, tracking number and ETA range. Th
 1. Tick the items, or tick the box in the header to select every item in the current tab.
 2. In the bar that appears, pick a status.
 3. Click **Apply**.
+
+![Order Items table with three items ticked and the tick boxes, status menu and Apply button numbered]({{ "/assets/images/screenshots/after-acceptance/procurement-order/03-update-several-items.png" | relative_url }}){: width="2720" height="1121" loading="lazy" }
+*Tick the items, 1, pick a status, 2, then click Apply, 3.*
+{: .qo-shot }
 
 The change is made at once, without a confirmation. Only the status can be set this way.
 

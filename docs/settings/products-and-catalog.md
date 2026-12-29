@@ -28,8 +28,8 @@ Go to **QuoteOwl → Products**. The heading shows how many products have been s
 
 The list shows 25 products per page.
 
-![Products page searched for firewall, showing cost, price, margin and billing for three products]({{ "/assets/images/screenshots/settings/products-and-catalog/01-search-products.png" | relative_url }})
-*Search the catalog, or filter it by category and billing.*
+![Products page searched for firewall, with the search box, category filter, Show archived and billing buttons numbered]({{ "/assets/images/screenshots/settings/products-and-catalog/01-search-products.png" | relative_url }}){: width="2720" height="1525" loading="lazy" }
+*Search the catalog, 1, pick a category, 2, include archived products, 3, or show one billing type, 4.*
 {: .qo-shot }
 
 ### What the columns mean
@@ -55,10 +55,6 @@ When a product's cost or price has been changed in QuoteOwl, the figure from Syn
 2. Change what you need (each field is described below).
 3. Click **Save**.
 
-![Edit Product window for a small business firewall costing $650 and priced at $899]({{ "/assets/images/screenshots/settings/products-and-catalog/02-edit-product-window.png" | relative_url }})
-*Change the cost, price and billing type.*
-{: .qo-shot }
-
 ### Cost and Price
 
 Type the new figures. The **Margin** line updates as you type.
@@ -77,6 +73,10 @@ When the product is added to a quote or a template, the line starts with this bi
 
 {: .important }
 Go through your monthly services and set them to **Recurring** before you start quoting. A recurring service left as **One-Time** lands in the wrong total and on the wrong invoice.
+
+![Edit Product window over the Products page with the pricing fields, tick boxes and margin numbered]({{ "/assets/images/screenshots/settings/products-and-catalog/02-edit-product-window.png" | relative_url }}){: width="2720" height="2116" loading="lazy" }
+*Change the cost, 1, price, 2, and billing type, 3. 4 blocks discounts, 5 lets resellers earn, and 6 shows the margin.*
+{: .qo-shot }
 
 ### Discount Exempt
 
@@ -97,8 +97,8 @@ What the product's price is made of, as shares of the price across your [Cost Su
 
 A breakdown you add to a product later does not change lines already on quotes.
 
-![Cost Summary breakdown with Labor & Support at 60%, Security 25%, Backup & Recovery 10% and training 5%]({{ "/assets/images/screenshots/settings/products-and-catalog/03-cost-summary-breakdown.png" | relative_url }})
-*Split the price into the categories a Cost Summary shows.*
+![Edit Product window scrolled to Cost Summary breakdown with the category shares, unit price tick box and unit label numbered]({{ "/assets/images/screenshots/settings/products-and-catalog/03-cost-summary-breakdown.png" | relative_url }}){: width="2720" height="2116" loading="lazy" }
+*Split the price into categories, 1. Tick 2 to show a price per unit on the summary, and name the unit in 3.*
 {: .qo-shot }
 
 ### Procurement vendor

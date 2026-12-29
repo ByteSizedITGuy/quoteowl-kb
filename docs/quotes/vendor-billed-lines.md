@@ -16,6 +16,10 @@ Some services are part of the solution you are proposing but are billed to the c
 2. On the line, change **Billed by** from **Us** to **Vendor**.
 3. Type the **Vendor name**.
 
+![A vendor-billed line in the builder with its Billed by list, vendor name, not in your total note and the separate amount in the totals bar numbered]({{ "/assets/images/screenshots/quotes/vendor-billed-lines/01-billed-by-vendor.png" | relative_url }}){: width="2720" height="2208" loading="lazy" }
+*Set Billed by to Vendor (1) and type the vendor's name (2). The line is not in your total (3) and shows apart in the totals bar (4).*
+{: .qo-shot }
+
 The line now shows a note that it is billed directly by the vendor, and **Not in your total** beside its line total.
 
 ## What changes
@@ -45,6 +49,10 @@ Your monthly total is **$400.00**. The client's page shows both lines, with the 
 - The line appears in its section with a **Billed by (vendor name)** badge.
 - The quote shows an **Estimated vendor cost** figure, separate from your totals.
 - Where the page states a total, it adds the vendor estimate in words, for example "(plus est. $120.00/mo billed by the vendor)".
+
+![The client's quote page with a billed by badge on a line and the estimated vendor cost marked]({{ "/assets/images/screenshots/quotes/vendor-billed-lines/02-client-view.png" | relative_url }}){: width="2720" height="2011" loading="lazy" }
+*1 tells the client who bills the line. 2 and 3 show the estimated vendor cost, kept apart from your total.*
+{: .qo-shot }
 
 ## Where a vendor-billed line cannot go
 

@@ -20,6 +20,10 @@ In the quote builder, a line whose catalog product has changed since you added i
 
 Above the line items, **Sync all from catalog** shows a count when any lines are affected, for example "Sync all from catalog (3 changed)".
 
+![Line Items in the quote builder with a changed line marked and a count on Sync all from catalog]({{ "/assets/images/screenshots/tips/keep-catalog-in-sync/01-changed-lines.png" | relative_url }}){: width="2720" height="2208" loading="lazy" }
+*1 counts the changed lines, 2 marks the line that changed, 3 brings in the catalog's figures for that line only.*
+{: .qo-shot }
+
 ## Updating lines
 
 To update one line, use **Sync from catalog** on the line. To review the whole quote, click **Sync all from catalog**.

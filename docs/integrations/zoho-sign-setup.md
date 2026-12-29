@@ -48,6 +48,10 @@ The grant code expires within minutes and works once. If saving fails, generate 
 5. Paste the code into **Grant Code**.
 6. Click **Save Settings**.
 
+![ZohoSign E-Signature card on the Integrations tab with its switch, credential fields and Save Settings button numbered]({{ "/assets/images/screenshots/integrations/zoho-sign-setup/02-connect-quoteowl.png" | relative_url }}){: width="2720" height="2336" loading="lazy" }
+*Tick 1 and pick your Zoho region in 2. Paste the Client ID, 3, Client Secret, 4, and Grant Code, 5, then click Save Settings, 6.*
+{: .qo-shot }
+
 QuoteOwl connects and keeps the connection renewed by itself. You see "Connected to ZohoSign. The access token will refresh automatically." You do not repeat this step.
 
 7. Click **Test Connection**. It should answer "ZohoSign connection successful."
@@ -99,6 +103,10 @@ Get the webhook working first, then add the secret. If status stops arriving aft
 ## Step 4: Choose who gets the signed copy (optional)
 
 Four switches email the signed PDF to the signer, the quote's owner, your notification list and the reseller. All are off to begin with. See [Signed documents with Zoho Sign]({{ "/docs/after-acceptance/signed-documents/" | relative_url }}).
+
+![ZohoSign E-Signature card with the webhook secret, the webhook address and the four signed copy boxes numbered]({{ "/assets/images/screenshots/integrations/zoho-sign-setup/04-webhook-and-signed-copies.png" | relative_url }}){: width="2720" height="2398" loading="lazy" }
+*Paste the secret from Zoho in 1, copy the webhook address from 2, and tick who gets the signed PDF in 3.*
+{: .qo-shot }
 
 ## Switch Zoho Sign off
 

@@ -23,6 +23,10 @@ The **Settings** menu item is shown to users with the QuoteOwl **Admin** role.
 {: .tip }
 Before a round of changes, take a [settings snapshot]({{ "/docs/settings/settings-snapshots/" | relative_url }}) on the **System** tab. You can restore it if you change your mind.
 
+![QuoteOwl Settings on the General tab with the Settings menu item, the five tabs and one card's Save button numbered]({{ "/assets/images/screenshots/settings/settings-tour/01-general-tab.png" | relative_url }}){: width="2720" height="2369" loading="lazy" }
+*Open Settings, 1. It has five tabs, 2. Each card saves with its own button, such as 3.*
+{: .qo-shot }
+
 ## General
 
 | Card | What it is for | Read more |
@@ -73,6 +77,10 @@ Defaults and rules for quotes and for what the client sees.
 | **Security Defaults** | The default limit on how many times a quote can be opened. | [Quote defaults]({{ "/docs/settings/quote-defaults/" | relative_url }}) |
 | **Pricing Governance** | Margin floors, discount limits and the approval threshold. | [Pricing governance]({{ "/docs/settings/pricing-governance/" | relative_url }}) |
 
+![Settings on the Quotes tab with its first three cards numbered]({{ "/assets/images/screenshots/settings/settings-tour/03-quotes-tab.png" | relative_url }}){: width="2720" height="2735" loading="lazy" }
+*The Quotes tab, 1, starts with the Confirmation Page, 2, Quote Validity, 3, and Totals Shown to the Client, 4. Scroll down for the rest.*
+{: .qo-shot }
+
 ### Quote Attachments
 
 {% include beta.html since="1.22.56" %}
@@ -84,6 +92,10 @@ On the beta channel the **Quotes** tab also has a **Quote Attachments** card, be
 | Card | What it is for | Read more |
 |---|---|---|
 | **Team Management** | Who has a QuoteOwl role, and what each person may see and edit. | [Team, roles and permissions]({{ "/docs/settings/team-and-roles/" | relative_url }}) |
+
+![Settings on the Team tab with the Team Management table of sample users marked]({{ "/assets/images/screenshots/settings/settings-tour/04-team-tab.png" | relative_url }}){: width="2720" height="1546" loading="lazy" }
+*The Team tab, 1, lists who can use QuoteOwl, 2, with their role and permissions.*
+{: .qo-shot }
 
 ## System
 

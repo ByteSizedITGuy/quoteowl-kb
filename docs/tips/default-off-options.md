@@ -39,6 +39,10 @@ An item that starts off still shows its price on its card, and an optional secti
 
 So you do not need to repeat prices in a description. Use the description to say why the client might want the extra.
 
+![Client quote page with the options banner, an unticked option, an optional section showing what it adds, and the total, numbered 1 to 4]({{ "/assets/images/screenshots/tips/default-off-options/01-starts-off-client-page.png" | relative_url }}){: width="2720" height="2188" loading="lazy" }
+*1 tells the client there are choices. 2 and 3 start off but show their price. 4 leaves them out.*
+{: .qo-shot }
+
 ## Tip 3: Say in the quote that there are extras
 
 A client skimming the total may not notice unticked extras further down the page. Help them:

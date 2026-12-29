@@ -19,12 +19,25 @@ Use it on a draft that has been open for a while, on a quote started from an old
 
 A line you changed on purpose, such as a special price for this client, is not flagged just because it differs from the catalog. The badge appears only when the **catalog** has moved.
 
+![The Line Items area with a Catalog changed badge, the toolbar sync button with a count and the line's sync icon numbered]({{ "/assets/images/screenshots/quotes/sync-from-catalog/01-catalog-changed.png" | relative_url }}){: width="2720" height="2208" loading="lazy" }
+*1 is the badge on a line whose catalog product changed, 2 counts the changed lines and 3 opens the sync window for one line.*
+{: .qo-shot }
+
 ## Sync one line
 
 1. On the line, click **Sync from catalog** (or click the **Catalog changed** badge).
 2. The window lists each value that differs, with this quote's value and the catalog's.
 3. Tick the values you want replaced with the catalog's. Leave the others unticked to keep this quote's own.
+
+   ![The sync window for one line with the quote's value, the catalog's value, the tick boxes and the apply button numbered]({{ "/assets/images/screenshots/quotes/sync-from-catalog/02-sync-one-line.png" | relative_url }}){: width="2720" height="2208" loading="lazy" }
+   *1 is the value on this quote and 2 the value in the catalog. Tick only what you want to bring in (3), then click Apply (4).*
+   {: .qo-shot }
+
 4. Click **Apply N changes**.
+
+![The sync window with nothing ticked and the Keep this quote's values button marked]({{ "/assets/images/screenshots/quotes/sync-from-catalog/03-keep-values.png" | relative_url }}){: width="2720" height="2208" loading="lazy" }
+*With nothing ticked, the button reads Keep this quote's values. Click it to clear the badge.*
+{: .qo-shot }
 
 If you want to keep everything as it is, tick nothing and click **Keep this quote's values**. The line is marked as reviewed and the badge clears until the product changes again.
 
@@ -35,6 +48,11 @@ If the line already matches, the window says "This item matches the catalog."
 1. Click **Sync all from catalog** next to the **Line Items** heading. The button appears when the quote has catalog items.
 2. The window shows every catalog item on the quote that differs, one block per item. Items whose product changed are marked **changed in catalog**.
 3. Tick what to bring in, item by item.
+
+   ![The Sync all from catalog window with one block for each changed item, its tick boxes and the apply button numbered]({{ "/assets/images/screenshots/quotes/sync-from-catalog/04-sync-all.png" | relative_url }}){: width="2720" height="1964" loading="lazy" }
+   *1 marks a value that changed in the catalog. Untick (2) anything you want to keep, then click Apply (3).*
+   {: .qo-shot }
+
 4. Click **Apply N changes**.
 
 If nothing differs you see "Every catalog item on this quote matches the catalog."

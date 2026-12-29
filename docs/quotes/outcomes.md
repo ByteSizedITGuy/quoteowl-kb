@@ -22,6 +22,11 @@ To record a quote as lost while it is still Sent or Viewed, mark it **Expired** 
 ## Tag an outcome
 
 1. Open the quote and click **Tag Outcome**.
+
+   ![Expired quote with the Tag Outcome button marked in the header]({{ "/assets/images/screenshots/quotes/outcomes/01-tag-outcome-button.png" | relative_url }}){: width="2720" height="2068" loading="lazy" }
+   *Tag Outcome appears once a quote is accepted or expired.*
+   {: .qo-shot }
+
 2. In **Tag Quote Outcome**, choose **Won**, **Lost** or **No Decision**.
 3. Optionally give a reason. Click one of the **Suggested reasons** or type your own in **Reason (optional)**.
 
@@ -33,10 +38,24 @@ To record a quote as lost while it is still Sent or Viewed, mark it **Expired** 
 
 4. Click **Save Outcome**.
 
+![Tag Quote Outcome window with Lost chosen, suggested reasons and Save Outcome]({{ "/assets/images/screenshots/quotes/outcomes/02-tag-outcome-window.png" | relative_url }}){: width="2720" height="2079" loading="lazy" }
+*1 pick the outcome, 2 click a suggested reason or 3 type your own, then 4 save.*
+{: .qo-shot }
+
 ## Where the outcome shows
 
 - In the builder, a line under the header that reads **Outcome:**, followed by the tag and your reason.
+
+  ![Expired quote with an outcome line reading Lost, Chose competitor, and an Update Outcome button]({{ "/assets/images/screenshots/quotes/outcomes/03-outcome-on-the-quote.png" | relative_url }}){: width="2720" height="2068" loading="lazy" }
+  *1 is the outcome and its reason, 2 lets you change them.*
+  {: .qo-shot }
+
 - On the **Quotes** list, beside the status.
+
+  ![Quotes list with a Lost tag beside the Expired status of one quote]({{ "/assets/images/screenshots/quotes/outcomes/04-outcome-on-the-list.png" | relative_url }}){: width="2720" height="1785" loading="lazy" }
+  *The Quotes list shows the outcome beside the status.*
+  {: .qo-shot }
+
 - On a template's page, in its **Win Rate**, **Won** and **Lost** figures and its list of recent quotes. See [Templates]({{ "/docs/quotes/templates/" | relative_url }}).
 
 ## Change an outcome

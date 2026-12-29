@@ -29,15 +29,16 @@ You can require clients to agree to your terms and conditions when they accept a
 3. Fill in what the mode asks for:
    - **External URL:** enter the address in **Terms & Conditions URL**. It must be an HTTPS address.
    - **Custom Text:** write or paste the terms in **Terms & Conditions Content**. The editor supports bold, italics, headings, links, lists and quotes. The limit is 100 KB of text.
+
+   ![Terms & Conditions card on the Quotes tab with the mode choices, URL box and Save Settings numbered]({{ "/assets/images/screenshots/settings/terms-and-conditions/01-external-url.png" | relative_url }}){: width="2720" height="1573" loading="lazy" }
+   *Choose External URL in 1, enter the address of your terms in 2, then click Save Settings, 3.*
+   {: .qo-shot }
+
+   ![Terms & Conditions card on the Quotes tab set to Custom Text with the editor numbered]({{ "/assets/images/screenshots/settings/terms-and-conditions/02-custom-text.png" | relative_url }}){: width="2720" height="1704" loading="lazy" }
+   *Choose Custom Text in 1, then write your terms in the editor, 2.*
+   {: .qo-shot }
+
 4. Click **Save Settings**. You see **Terms & Conditions settings saved successfully.**
-
-![Terms & Conditions card set to External URL with an example link]({{ "/assets/images/screenshots/settings/terms-and-conditions/01-external-url.png" | relative_url }})
-*Link to terms you already host.*
-{: .qo-shot }
-
-![Terms & Conditions card set to Custom Text with three sample sentences in the editor]({{ "/assets/images/screenshots/settings/terms-and-conditions/02-custom-text.png" | relative_url }})
-*Or write your terms here, and clients read them on the quote.*
-{: .qo-shot }
 
 ## What your client sees
 

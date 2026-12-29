@@ -26,8 +26,8 @@ When a client accepts a quote, QuoteOwl emails your team. This article covers wh
 2. In **Also notify**, type one email address per line. You can list up to 20.
 3. Click **Save**. You see **Saved.**
 
-![Acceptance Notifications card with one example address in the Also notify box and a Save button]({{ "/assets/images/screenshots/settings/notifications/01-acceptance-notifications.png" | relative_url }})
-*Add anyone else who should hear about an accepted quote.*
+![Acceptance Notifications card on the Quotes tab with the Also notify box and Save button numbered]({{ "/assets/images/screenshots/settings/notifications/01-acceptance-notifications.png" | relative_url }}){: width="2720" height="2072" loading="lazy" }
+*On the Quotes tab, 1, add anyone else who should hear about an accepted quote in 2, one address per line, then click Save, 3.*
 {: .qo-shot }
 
 Typical entries: a shared sales mailbox, your service desk or onboarding team, and the person who raises invoices.
@@ -44,6 +44,10 @@ The **Test email** card, on the same tab, sends the acceptance notification to a
 1. Under **Send the test to**, choose **Send to me** or **Send to another address**.
 2. If you chose another address, type it in **Email address**.
 3. Click **Send test email**.
+
+![Test email card on the Quotes tab with the two choices, address box and send button numbered]({{ "/assets/images/screenshots/settings/notifications/02-test-email.png" | relative_url }}){: width="2720" height="1506" loading="lazy" }
+*Send the test to yourself, 1, or to another address, 2, typed in 3. Then click Send test email, 4.*
+{: .qo-shot }
 
 The test is marked **[TEST]**. No quote is created or changed.
 

@@ -32,6 +32,10 @@ A quote with no client-visible files has no **Documents** section at all.
 2. The client clicks **Download** beside the file.
 3. Their browser downloads the file.
 
+![Client quote page with a Documents section holding one PDF and its Download link, numbered 1 to 3]({{ "/assets/images/screenshots/client-experience/attachments/01-documents-section.png" | relative_url }}){: width="2720" height="1465" loading="lazy" }
+*The Documents section, 1, lists each file, 2, with its own Download link, 3, just above Next Steps.*
+{: .qo-shot }
+
 ## What the client does not see
 
 - Files you left as internal. Only files you ticked as client-visible are listed.

@@ -15,10 +15,19 @@ You can add line items while a quote is a draft. Once it is finalized, revise it
 ## Add products from the catalog
 
 1. In the quote builder, click **+ Add Product** next to the **Line Items** heading. To add straight into a section, use **Add item from catalog to (section name)** at the foot of that section instead.
+
+   ![The Line Items area with the add buttons at the top and at the foot of a section numbered]({{ "/assets/images/screenshots/quotes/add-line-items/01-add-buttons.png" | relative_url }}){: width="2720" height="1582" loading="lazy" }
+   *Buttons at the top of Line Items: 1 + Add Product, 2 + Custom Item, 3 + Credit. At the foot of a section: 4 Add item from catalog, 5 Add Custom Item.*
+   {: .qo-shot }
+
 2. The **Add Products** window opens on the **Products** tab.
 3. Find what you need: type in the search box (it searches name, SKU and description) and, if you like, pick a category from **All Categories**.
 4. Click each product you want. You can select as many as you like; the window shows how many are selected.
 5. Click **Add Selected (N)**.
+
+![The Add Products window over the builder with the search box, category list, ticked products and Add Selected button numbered]({{ "/assets/images/screenshots/quotes/add-line-items/02-add-products-window.png" | relative_url }}){: width="2720" height="2208" loading="lazy" }
+*1 is the search box and 2 the category list. Tick products (3), then click Add Selected (4).*
+{: .qo-shot }
 
 Each product becomes a line with the product's name, description, price, cost and billing type from the catalog, and a quantity of 1.
 
@@ -43,6 +52,10 @@ A bundle is a saved set of products you often sell together.
 2. Switch to the **Bundles** tab.
 3. Expand a bundle to see what is in it.
 4. Click **Add Bundle**.
+
+![The Bundles tab of the Add Products window with a saved bundle and its Add Bundle button numbered]({{ "/assets/images/screenshots/quotes/add-line-items/04-add-bundle.png" | relative_url }}){: width="2720" height="2208" loading="lazy" }
+*1 is the Bundles tab and 2 a saved bundle with its number of items and price. Click Add Bundle (3) to add it all.*
+{: .qo-shot }
 
 Every active product in the bundle is added as its own line, with the bundle's quantity for that product. The lines are grouped under a **Bundle: (name)** label so you can see where they came from. If a product in the bundle is inactive it is skipped, and QuoteOwl tells you which ones were left out.
 

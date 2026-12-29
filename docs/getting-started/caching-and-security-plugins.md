@@ -30,6 +30,10 @@ Exclude these everywhere caching happens (the plugin, the host and the CDN):
 {: .important }
 Exclude by address pattern. QuoteOwl's links carry a hint asking not to be cached, but many caches ignore it.
 
+![FAQ & Setup Guide page with the caching answer open and the three patterns to exclude numbered]({{ "/assets/images/screenshots/getting-started/caching-and-security-plugins/01-caching-faq.png" | relative_url }}){: width="2720" height="2141" loading="lazy" }
+*Open FAQ & Setup, 1, and find Caching & CDN Configuration, 2. Copy the three patterns in 3.*
+{: .qo-shot }
+
 ### Caching plugins
 
 Find the plugin's "never cache these pages" or "exclusions" setting and add the two page patterns and the pattern for QuoteOwl's own requests. The exact name of the setting differs between plugins.
@@ -90,6 +94,11 @@ List only proxies that you or your host run.
 ### Check that it works
 
 1. Make a small test quote for a test client. On the saved quote, set **Auto-push** to **Auto-push: Skip**, so nothing is billed in Syncro.
+
+   ![Draft quote in the builder with the Auto-push choice set to Skip and outlined]({{ "/assets/images/screenshots/getting-started/caching-and-security-plugins/02-auto-push-skip.png" | relative_url }}){: width="2720" height="2070" loading="lazy" }
+   *Set Auto-push to Skip so the test bills nothing in Syncro.*
+   {: .qo-shot }
+
 2. Finalize it, open the client link in a private browser window and accept it.
 3. Open the quote in QuoteOwl. In the **Acceptance Details** panel, under **Acceptance Evidence**, read **IP address**.
 4. On the same device, search the web for "what is my IP address" and compare.
@@ -99,6 +108,11 @@ If they are the same, you are done. If they differ, a proxy is probably missing 
 ## After an update
 
 - Go to **Settings → Permalinks** in WordPress and click **Save Changes**.
+
+  ![WordPress Permalink Settings page with Permalinks in the left menu and the Save Changes button numbered]({{ "/assets/images/screenshots/getting-started/caching-and-security-plugins/04-permalinks-save-changes.png" | relative_url }}){: width="2720" height="2286" loading="lazy" }
+  *1 is Permalinks in the Settings menu. Click Save Changes, 2, without changing anything.*
+  {: .qo-shot }
+
 - Clear your caches.
 - If the site still behaves like the old version after an update, ask your host to restart PHP. Some hosts keep compiled copies of plugin files until PHP restarts.
 

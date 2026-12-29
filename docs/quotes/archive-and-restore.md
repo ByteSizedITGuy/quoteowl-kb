@@ -23,6 +23,10 @@ Nothing is archived automatically. A quote stays where it is until you archive i
 {: .warning }
 Think before archiving an **accepted** quote. The client loses access to the page that records what they agreed to. If you only want it off your active list, it is already on the **Accepted** tab.
 
+![Page titled Proposal Unavailable, saying the proposal is no longer available and to contact the company]({{ "/assets/images/screenshots/quotes/archive-and-restore/04-client-not-found.png" | relative_url }}){: width="2720" height="1287" loading="lazy" }
+*Clients who open the link of an archived quote see this page.*
+{: .qo-shot }
+
 ### An archived quote that was marked Expired
 
 {% include beta.html since="1.22.56" %}
@@ -38,6 +42,10 @@ On the **Active** and **Accepted** tabs, a quote that is finished (accepted or e
 1. On the **Quotes** list, find the quote on the **Active** or **Accepted** tab.
 2. Click the **Archive quote** icon at the end of the row.
 
+![Quotes list with an Archivable hint on an expired quote and the archive icon marked]({{ "/assets/images/screenshots/quotes/archive-and-restore/01-archive-one-quote.png" | relative_url }}){: width="2720" height="1785" loading="lazy" }
+*1 is only a hint that the quote can be archived. 2 archives it at once.*
+{: .qo-shot }
+
 The quote moves to the **Archived** tab.
 
 ## Archive several quotes
@@ -45,6 +53,10 @@ The quote moves to the **Archived** tab.
 1. Tick the checkbox on each quote, or the header checkbox for the whole page.
 2. Click **Archive Selected**.
 3. Confirm **Archive quotes**. The dialog reminds you: "Archived quotes move to the Archived tab and are no longer viewable by clients."
+
+![Quotes list with two quotes ticked and the Archive quotes window open]({{ "/assets/images/screenshots/quotes/archive-and-restore/02-archive-several.png" | relative_url }}){: width="2720" height="1937" loading="lazy" }
+*1 tick the quotes and click Archive Selected, then 2 confirm.*
+{: .qo-shot }
 
 ## Find an archived quote
 
@@ -59,6 +71,10 @@ Open the **Archived** tab. Filter by status with the chips (**Draft**, **Pending
 Restoring puts the quote back as it was. If nothing else is closing it (it has not expired and has not been replaced by a later version), the client's link works again.
 
 For what restoring does to the client's order tracker link, see [After a quote is accepted]({{ "/docs/after-acceptance/" | relative_url }}).
+
+![Archived tab with status filters, two archived quotes, their restore icon and the Restore & Revise button]({{ "/assets/images/screenshots/quotes/archive-and-restore/03-archived-tab-restore.png" | relative_url }}){: width="2720" height="1592" loading="lazy" }
+*1 opens the archive, 2 filters it by status, 3 restores one quote, 4 restores it and starts a new version, 5 restores every ticked quote.*
+{: .qo-shot }
 
 ## Archiving and follow-ups
 

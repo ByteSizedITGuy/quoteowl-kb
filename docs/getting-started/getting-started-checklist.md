@@ -20,6 +20,10 @@ You can also click **View Getting Started** in the banner that appears on QuoteO
 
 ## The items
 
+![Getting Started checklist with the three External Configuration items numbered]({{ "/assets/images/screenshots/getting-started/getting-started-checklist/02-items-you-tick.png" | relative_url }}){: width="2720" height="2426" loading="lazy" }
+*You tick these three yourself: caching plugin exclusions, 1, CDN and cache rules, 2, and email, 3.*
+{: .qo-shot }
+
 ### Setup Wizard
 
 These follow the [setup wizard]({{ "/docs/getting-started/setup-wizard/" | relative_url }}).
@@ -67,6 +71,10 @@ When everything is ticked the banner changes to **All setup tasks complete — y
 
 - Click **Hide for all admins** on the banner, then **Confirm**. This hides it for every QuoteOwl Admin, not only for you.
 - Or go to **Settings → General**, find the **Getting Started** card and clear **Show Getting Started banner on admin pages**.
+
+![General tab of Settings with the Getting Started card and its banner tick box marked]({{ "/assets/images/screenshots/getting-started/getting-started-checklist/04-show-banner-setting.png" | relative_url }}){: width="2720" height="1759" loading="lazy" }
+*On the General tab, 1, tick 2 to show the banner, or clear it to hide it.*
+{: .qo-shot }
 
 Tick that box again to bring the banner back. The checklist itself always stays available under **FAQ & Setup**.
 

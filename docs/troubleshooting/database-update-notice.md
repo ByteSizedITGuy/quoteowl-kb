@@ -47,6 +47,11 @@ If a feature described for your version is not there and you see no notice:
 
 1. Open a WordPress admin page and look again for the notice. It is shown to QuoteOwl Admins only, so ask an Admin to look.
 2. Check that the update actually installed: the WordPress **Plugins** screen shows the QuoteOwl version.
+
+   ![WordPress Plugins page with the version number on the QuoteOwl row outlined]({{ "/assets/images/screenshots/troubleshooting/database-update-notice/01-version-on-plugins-screen.png" | relative_url }}){: width="2720" height="1500" loading="lazy" }
+   *The QuoteOwl row on the Plugins page shows the version you are running.*
+   {: .qo-shot }
+
 3. Check that the feature is on your release channel. Beta features are marked in these articles. See [Update problems]({{ "/docs/troubleshooting/update-problems/" | relative_url }}).
 
 ## Related

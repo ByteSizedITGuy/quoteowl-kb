@@ -18,6 +18,11 @@ You do not need the email to deliver a quote.
 
 1. Open the quote and click **View Link / Send Email**.
 2. Under **Client link**, click **Copy**.
+
+   ![Quote Finalized window over a sealed quote with the Copy button of the client link and Send Email to Client numbered]({{ "/assets/images/screenshots/troubleshooting/client-did-not-receive-quote-email/01-copy-client-link.png" | relative_url }}){: width="2720" height="2079" loading="lazy" }
+   *Copy the client link with 1 and send it yourself, or email it from here with 2.*
+   {: .qo-shot }
+
 3. Paste the link into an email from your own mailbox, or into a chat message.
 
 Use the link marked **Tracked**. Do not send the **Review link**; nobody can accept through it.

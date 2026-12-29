@@ -16,6 +16,11 @@ For contract-length discounts, see [Term pricing sections]({{ "/docs/quotes/term
 
 1. On the line, click the dash under **Discount**.
 2. Choose the type.
+
+   ![A line in the builder with its discount type, value, discounted price and line total numbered]({{ "/assets/images/screenshots/quotes/discounts/01-line-discount.png" | relative_url }}){: width="2720" height="2208" loading="lazy" }
+   *1 is the discount type, 2 is the value, 3 is the price for each unit before and after, and 4 is the line total.*
+   {: .qo-shot }
+
 3. Type the value. For **Tiered**, set up the tiers in the window that opens.
 
 The line shows the discounted price per unit beside the discount, and the line total updates.
@@ -50,6 +55,10 @@ A tiered discount gives a bigger percentage for a bigger quantity.
 2. Add a row for each tier with a **Min Qty** and a **Rate (%)**. The **Effective Price** column shows the price per unit at that tier.
 3. Click **Save**.
 
+![The Tiered Discount panel under a line with three tiers and its columns numbered]({{ "/assets/images/screenshots/quotes/discounts/02-tiered-discount.png" | relative_url }}){: width="2720" height="2208" loading="lazy" }
+*1 is the smallest quantity for each tier, 2 is its rate, 3 is what each unit then costs, and 4 is Save.*
+{: .qo-shot }
+
 Rules:
 
 - Up to 10 tiers.
@@ -77,6 +86,10 @@ A section discount takes a percentage or an amount off the items in one section.
 3. Type the value.
 4. Optionally type a label, for example "Multi-Year Discount". The client sees it.
 5. Click **Save**.
+
+![A section being edited, with the discount type, value, label, show to client box and Save numbered]({{ "/assets/images/screenshots/quotes/discounts/03-section-discount.png" | relative_url }}){: width="2720" height="2208" loading="lazy" }
+*For a section discount, choose the type (1), the value (2) and a label (3). 4 decides if the client sees it, and 5 is Save.*
+{: .qo-shot }
 
 ### Which items a section discount reaches
 
@@ -115,6 +128,10 @@ You can give the client the lower prices of a section discount without showing t
 2. Under **Discount**, choose **% Off** or **$ Off** and type the value, if the section has no discount yet.
 3. Untick **Show this discount to the client**. The box appears only while the section has a discount, and it starts ticked. The text under it reads: "When off, the client sees the lower prices but not the discount: no discount banner, no struck-through original prices, no saving counted for it, and the lines it lowers show no unit price."
 4. Click **Save**.
+
+![A section header in the builder with a badge reading 10% off, hidden from client]({{ "/assets/images/screenshots/quotes/discounts/04-discount-hidden.png" | relative_url }}){: width="2720" height="2208" loading="lazy" }
+*The badge beside the section title ends in hidden from client.*
+{: .qo-shot }
 
 The discount badge on the section header now ends with "hidden from client", for example "10% off · hidden from client". An option inside a section group shows it as "10% off (hidden from client)". Your own totals in the builder do not change: hiding a discount changes what is displayed, never what is charged.
 

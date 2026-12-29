@@ -21,12 +21,13 @@ You have the QuoteOwl **Admin** role.
 3. Enter a **Message**, for example `{companyName} will follow up within 24 hours.`
 4. Tick **Display MSP contact information on confirmation page** to show your contact details from [Branding]({{ "/docs/getting-started/branding/" | relative_url }}).
 5. To add a button, fill in both **CTA Button Label** (for example "Schedule Onboarding Call") and **CTA Button URL** (for example a booking page). Leave both empty for no button.
+
+   ![Confirmation Page card at the top of the Quotes tab with each field numbered]({{ "/assets/images/screenshots/settings/confirmation-page/01-heading-message-button.png" | relative_url }}){: width="2720" height="2031" loading="lazy" }
+   *Set the heading, 1, message, 2, contact details, 3, button wording, 4, and the page the button opens, 5.*
+   {: .qo-shot }
+
 6. Check the preview at the bottom of the card. It fills the variables with sample values.
 7. Click **Save Settings**. You see **Confirmation settings saved successfully.**
-
-![Confirmation Page card filled in with a heading, message and button]({{ "/assets/images/screenshots/settings/confirmation-page/01-confirmation-page-card.png" | relative_url }})
-*Set the heading, message and button your client sees after accepting.*
-{: .qo-shot }
 
 ## Variables you can use
 
@@ -41,8 +42,8 @@ Type these exactly, with single curly brackets, in the heading or the message. Q
 {: .note }
 `{companyName}` is your own company, not the client's. "Thank you, `{companyName}`!" would thank yourself.
 
-![Template variables, a preview reading Thank you, John Smith! and the Save Settings button]({{ "/assets/images/screenshots/settings/confirmation-page/02-variables-and-preview.png" | relative_url }})
-*Check the preview, then save.*
+![Confirmation Page card with the template variables, preview and Save Settings button numbered]({{ "/assets/images/screenshots/settings/confirmation-page/02-variables-and-preview.png" | relative_url }}){: width="2720" height="2205" loading="lazy" }
+*1 lists the variables you can use, 2 shows how the page will look, and 3 saves it.*
 {: .qo-shot }
 
 ## What your client sees

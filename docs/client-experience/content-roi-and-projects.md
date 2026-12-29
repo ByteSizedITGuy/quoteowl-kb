@@ -14,6 +14,10 @@ A quote can carry more than prices: written content, a return-on-investment case
 
 A content block is a piece of written content, for example an executive summary or your service commitments. On the client page a block appears as a heading followed by formatted text: paragraphs, sub-headings, bold and italic text, bulleted and numbered lists, quotations and links.
 
+![Client quote page with an Executive Summary block and a Why Choose Us block above the One-Time section, numbered 1 to 3]({{ "/assets/images/screenshots/client-experience/content-roi-and-projects/01-content-blocks.png" | relative_url }}){: width="2720" height="1855" loading="lazy" }
+*1 and 2 are content blocks you wrote. 3 is where the priced items start.*
+{: .qo-shot }
+
 ### Where blocks appear
 
 You place each block in one of four positions:
@@ -39,6 +43,10 @@ The values are fixed when you finalize the quote. On an accepted quote the money
 ## ROI figures
 
 When you add ROI blocks to a quote, the client sees a dark banner followed by one card for each block.
+
+![Client quote page with the dark Investment Value Analysis banner, a slider with its number box and Reset to original, numbered 1 to 3]({{ "/assets/images/screenshots/client-experience/content-roi-and-projects/02-roi-figures.png" | relative_url }}){: width="2720" height="2176" loading="lazy" }
+*1 shows the result. The client can move the sliders or type a number, 2, and 3 puts your figures back. The quote's prices stay the same.*
+{: .qo-shot }
 
 ### The banner
 

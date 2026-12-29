@@ -21,6 +21,10 @@ Everything below is done from the procurement order: open **Procurement**, open 
 
 **Why:** a tracker is created at acceptance only when **Give the client an order tracker for this quote** is ticked on the quote. That box is in the quote's **Order Tracker** panel and is off unless you tick it.
 
+![Sealed quote with the Order Tracker panel and its tick box]({{ "/assets/images/screenshots/troubleshooting/order-tracker-empty-or-no-pay-button/01-tracker-box-on-quote.png" | relative_url }}){: width="2720" height="1918" loading="lazy" }
+*This box on the quote decides whether the client gets a tracker.*
+{: .qo-shot }
+
 **What to do:**
 
 1. On the order, the section reads "This order has no client order tracker."

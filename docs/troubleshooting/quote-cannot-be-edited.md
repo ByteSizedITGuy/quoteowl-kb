@@ -35,6 +35,11 @@ Once you finalize a quote, your client holds an exact copy of it. QuoteOwl freez
 ### The quote is Sent or Viewed: revise it
 
 1. Open the quote and click **Revise Quote**. The button is in the action bar at the top and at the bottom of the builder. On the Quotes list you can use the row action **Revise quote — creates a new version** instead.
+
+   ![Greyed-out sealed quote with its banner and the Revise Quote button marked]({{ "/assets/images/screenshots/troubleshooting/quote-cannot-be-edited/01-sealed-quote-revise.png" | relative_url }}){: width="2720" height="2068" loading="lazy" }
+   *A sealed quote is locked, 1. Revise Quote, 2, makes a new version you can edit.*
+   {: .qo-shot }
+
 2. QuoteOwl creates a new draft, one version higher, and opens it. It copies the client, sections, lines, content blocks, ROI blocks and the quote's settings.
 3. Make your changes.
 4. Click **Finalize & Generate Link**, then send the new link to your client.

@@ -39,6 +39,10 @@ A quote that has a term pricing section has no totals block in the main column. 
 
 A row is left out when it would be zero and cannot change, for example **One-Time** on a quote with only monthly items.
 
+![Client quote page with the totals block and the side panel in view, and the rows marked]({{ "/assets/images/screenshots/client-experience/totals-and-savings/01-totals-on-the-page.png" | relative_url }}){: width="2720" height="1948" loading="lazy" }
+*1 is the totals block, 2 the First Month Total, 3 your note. 4 repeats the totals in the side panel, with the saving in 5.*
+{: .qo-shot }
+
 ### What is counted
 
 The totals count what is currently in the quote:
@@ -57,6 +61,10 @@ On a quote with both one-time and monthly charges, a short billing note can appe
 ### Split totals
 
 If you set the quote to show split totals, the combined headline is replaced by up to three rows: **Due at signing**, **Balance due at go-live** and **Monthly from go-live**. The phone's bottom bar then shows **Due at signing** while anything is due, and otherwise **Monthly from go-live**.
+
+![Client quote page with Due at signing, Balance due at go-live and Monthly from go-live marked]({{ "/assets/images/screenshots/client-experience/totals-and-savings/02-split-totals.png" | relative_url }}){: width="2720" height="1958" loading="lazy" }
+*1 is due at signing, 2 at go-live, and 3 each month from go-live. The totals after the items say the same.*
+{: .qo-shot }
 
 ## Savings
 

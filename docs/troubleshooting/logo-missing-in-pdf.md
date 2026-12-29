@@ -12,6 +12,10 @@ description: Find out why your logo or your client's logo is missing from a quot
 
 Your logo appears on the client's quote page, but the PDF shows your company name in plain text instead. Or the client's logo is missing. Or a logo you just changed is not on a quote.
 
+![First page of a quote PDF with the company name printed where the logo would be]({{ "/assets/images/screenshots/troubleshooting/logo-missing-in-pdf/01-pdf-without-logo.png" | relative_url }}){: width="2720" height="1308" loading="lazy" }
+*When the logo cannot be used, the PDF prints your company name.*
+{: .qo-shot }
+
 ## Why it happens, and what to do
 
 ### Your logo is an SVG file

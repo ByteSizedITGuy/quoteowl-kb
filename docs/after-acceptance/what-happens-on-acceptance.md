@@ -52,6 +52,14 @@ The background work relies on your WordPress site's scheduled tasks. On a site w
 
 There is no setting to switch off the procurement order. Every accepted quote gets one.
 
+![Settings page, Integrations tab, with the automatic push tick box in the Syncro Automation card outlined]({{ "/assets/images/screenshots/after-acceptance/what-happens-on-acceptance/01-automatic-push-setting.png" | relative_url }}){: width="2720" height="2070" loading="lazy" }
+*Automatic billing in Syncro stays off until you tick this box and save.*
+{: .qo-shot }
+
+![Quote builder with the Auto-push menu and the Order Tracker box outlined]({{ "/assets/images/screenshots/after-acceptance/what-happens-on-acceptance/02-per-quote-controls.png" | relative_url }}){: width="2720" height="1803" loading="lazy" }
+*Each quote has its own Auto-push menu, 1, and Order Tracker box, 2.*
+{: .qo-shot }
+
 ## What you see on the quote afterwards
 
 - The status **Accepted**, and a banner explaining that the quote is sealed and that you use **Revise Quote** to make changes.

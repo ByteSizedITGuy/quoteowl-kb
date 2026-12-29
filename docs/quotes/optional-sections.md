@@ -21,6 +21,10 @@ For a switch on a single item, see [Optional items and adjustable quantities]({{
    - **Starts off**: "Left out of the total until the client adds it."
 4. Click **Save**.
 
+![The edit form of a section with the opt-out box, the Starts on or Starts off choice and Save numbered]({{ "/assets/images/screenshots/quotes/optional-sections/01-opt-out-setting.png" | relative_url }}){: width="2720" height="2208" loading="lazy" }
+*1 makes the section optional, 2 chooses whether it starts on or off, 3 is Save.*
+{: .qo-shot }
+
 The section header now shows **Optional · starts on** or **Optional · starts off**.
 
 For a project, tick **Client can opt out of this whole project** inside the project block. The same two choices apply.
@@ -29,6 +33,10 @@ For a project, tick **Client can opt out of this whole project** inside the proj
 
 - A section that **starts on** is in the quote's total.
 - A section that **starts off** is not. The totals bar lists it, for example "Not in total: Security Awareness Training (starts off, +$250.00/mo)", so you can see what it would add.
+
+![A section header marked Optional, starts off, and the Not in total note in the totals bar]({{ "/assets/images/screenshots/quotes/optional-sections/02-not-in-total.png" | relative_url }}){: width="2720" height="1734" loading="lazy" }
+*1 marks a section that starts off, 2 shows that it is not in the total.*
+{: .qo-shot }
 
 ### Worked example
 
@@ -59,6 +67,10 @@ The switch is one wide bar under the section heading that shows whether the sect
 
 When the section is included, the bar is green with an **Included** chip. When it is not included, the bar is dashed and still shows how many items the section holds.
 
+![The client's quote page with the section bar in green, its Include in my quote switch on and an Included label]({{ "/assets/images/screenshots/quotes/optional-sections/03-client-view-on.png" | relative_url }}){: width="2720" height="1679" loading="lazy" }
+*1 is the client's switch, 2 says Included while the section is on.*
+{: .qo-shot }
+
 ### Items of a section that is not included
 
 {% include beta.html since="1.22.57" %}
@@ -66,6 +78,10 @@ When the section is included, the bar is green with an **Included** chip. When i
 A section that is not included keeps its items on the client's page, in grey and not clickable, under a grey bar with a **Not included** chip and "adds" with the amount. The client can read what the section holds before switching it on. The items still count in no total. In earlier versions, and on the stable release, the items are hidden until the client switches the section on.
 
 The printed page and the PDF are the same in every version, and so is an accepted quote: a section the client left out is not shown. See [How clients use optional sections]({{ "/docs/client-experience/optional-sections/" | relative_url }}) for the client's view.
+
+![The client's quote page with a grey section bar, a Not included label and two greyed items beneath it]({{ "/assets/images/screenshots/quotes/optional-sections/04-client-view-off.png" | relative_url }}){: width="2720" height="1679" loading="lazy" }
+*1 is the section's bar, 2 says Not included, 3 shows its items in grey.*
+{: .qo-shot }
 
 ## Which sections can be optional
 

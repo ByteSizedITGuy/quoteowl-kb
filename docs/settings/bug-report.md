@@ -18,11 +18,24 @@ When something goes wrong, QuoteOwl can put the technical details support needs 
 ## Create the report
 
 1. On any QuoteOwl screen, click **Help** at the top of the page, then **Submit a bug report**.
+
+   ![QuoteOwl Dashboard with the Help menu open and Submit a bug report marked]({{ "/assets/images/screenshots/settings/bug-report/01-help-menu.png" | relative_url }}){: width="2720" height="1635" loading="lazy" }
+   *Open Help, 1, at the top right of any QuoteOwl screen, then choose Submit a bug report, 2.*
+   {: .qo-shot }
+
 2. Under **What happened?**, describe the problem: what you clicked, what you expected, and what happened instead. A description is required.
 3. Leave **Include error messages from Syncro** ticked unless you have a reason not to (see below).
 4. Click **Generate report**.
 
+![Submit a bug report window with the description box, Syncro tick box, contents link and Generate report button numbered]({{ "/assets/images/screenshots/settings/bug-report/02-report-window.png" | relative_url }}){: width="2720" height="1635" loading="lazy" }
+*Say what happened, 1, keep the Syncro error messages ticked, 2, see what is included, 3, then click Generate report, 4.*
+{: .qo-shot }
+
 Your browser downloads a .zip file. The window changes to **Bug report ready** and shows the file's name and a **report ID**.
+
+![Bug report ready window with the file name, report ID and Download again button numbered]({{ "/assets/images/screenshots/settings/bug-report/03-report-ready.png" | relative_url }}){: width="2720" height="1635" loading="lazy" }
+*Email the downloaded file, 1, to support with the report ID, 2. Click 3 if you need the file again.*
+{: .qo-shot }
 
 5. Email the file to QuoteOwl support and quote the report ID in your message.
 

@@ -26,6 +26,10 @@ You need the QuoteOwl **Admin** role.
 3. In **Also notify**, type one email address per line. You can enter up to 20.
 4. Click **Save**.
 
+![Settings page, Quotes tab, with the Also notify box and Save button of the Acceptance Notifications card marked]({{ "/assets/images/screenshots/after-acceptance/acceptance-notifications/01-notification-list.png" | relative_url }}){: width="2720" height="2072" loading="lazy" }
+*On the Quotes tab, 1, type one email address per line in 2, then click Save, 3.*
+{: .qo-shot }
+
 {: .note }
 The same list is used for reseller paperwork and, if you switch it on, for copies of signed Zoho Sign documents.
 
@@ -60,12 +64,20 @@ To change it:
 4. Tick or untick **Display MSP contact information on confirmation page**.
 5. Check the **Preview** and click **Save Settings**.
 
+![Settings page, Quotes tab, with the fields and preview of the Confirmation Page card numbered]({{ "/assets/images/screenshots/after-acceptance/acceptance-notifications/04-confirmation-page-settings.png" | relative_url }}){: width="2720" height="2732" loading="lazy" }
+*Write the heading, 1, and message, 2. 3 shows your contact details, 4 and 5 set the button. Check the preview, 6, before you save.*
+{: .qo-shot }
+
 {: .note }
 The confirmation is not frozen with the quote. A change here also changes what clients of already accepted quotes see when they open their link again.
 
 ## Check that the email reaches you
 
 Use **Send test email** under **Settings**, **Quotes** tab, **Test email**. It sends the real acceptance email, marked [TEST], without touching any quote. See [Email delivery]({{ "/docs/integrations/email-delivery/" | relative_url }}).
+
+![Settings page, Quotes tab, with the Send test email button outlined]({{ "/assets/images/screenshots/after-acceptance/acceptance-notifications/05-send-test-email.png" | relative_url }}){: width="2720" height="1506" loading="lazy" }
+*Send test email sends you a copy marked [TEST] without touching any quote.*
+{: .qo-shot }
 
 ## Other emails after acceptance
 

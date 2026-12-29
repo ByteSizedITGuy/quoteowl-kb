@@ -53,6 +53,10 @@ Replacing the security keys is right after a break-in, but it affects QuoteOwl. 
 
 The steps are in [The "credentials can no longer be read" notice]({{ "/docs/troubleshooting/credentials-can-no-longer-be-read/" | relative_url }}).
 
+![Sealed quote in the quote builder with the Revise Quote button marked]({{ "/assets/images/screenshots/troubleshooting/site-was-hacked/02-revise-quote.png" | relative_url }}){: width="2720" height="2068" loading="lazy" }
+*Revise each open quote to send your client a link that works.*
+{: .qo-shot }
+
 ## 5. Check who has access
 
 1. In WordPress, open **Users** and remove every account you do not know, administrators first.

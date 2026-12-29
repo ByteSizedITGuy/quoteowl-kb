@@ -18,18 +18,19 @@ You need the QuoteOwl **Admin** role.
 
 ## Add a vendor
 
-![Empty Vendors page with a search box and the + Add Vendor button]({{ "/assets/images/screenshots/after-acceptance/vendors/01-vendors-page.png" | relative_url }})
-*Open Vendors and click + Add Vendor.*
-{: .qo-shot }
-
 1. Go to **Vendors**, under **Fulfilment** in the QuoteOwl menu.
 2. Click **+ Add Vendor**.
+
+   ![Vendors page, still empty, with the Vendors menu item, + Add Vendor button and search box numbered]({{ "/assets/images/screenshots/after-acceptance/vendors/01-vendors-page.png" | relative_url }}){: width="2720" height="1525" loading="lazy" }
+   *Open Vendors, 1, and click + Add Vendor, 2. Search, 3, finds a vendor later.*
+   {: .qo-shot }
+
 3. Fill in **Name**. It is required, must be unique and can be up to 100 characters.
 4. Optional: fill in **Website**, **Contact Email**, **Contact Phone** and **Notes**.
 5. Click **Create Vendor**.
 
-![Add Vendor form filled in for a sample company called Northgate Distribution]({{ "/assets/images/screenshots/after-acceptance/vendors/02-add-vendor-form.png" | relative_url }})
-*Only the name is required.*
+![Add Vendor page filled in for a sample company, with its five fields and the Create Vendor button numbered]({{ "/assets/images/screenshots/after-acceptance/vendors/02-add-vendor-form.png" | relative_url }}){: width="2720" height="1525" loading="lazy" }
+*Only the name, 1, is required. Add the website, 2, email, 3, phone, 4, and notes, 5, then click Create Vendor, 6.*
 {: .qo-shot }
 
 To change a vendor, click its name or **Edit**, make the change and click **Save Changes**.
@@ -45,8 +46,8 @@ The list shows each vendor's contact details and how many products use it. The s
 5. Optional: fill in **Vendor SKU** and **Lead Time (days)**. These are kept on the product for your reference.
 6. Click **Save Vendor Info**.
 
-![Procurement vendor part of the Edit Product window with External vendor item ticked and boxes for vendor, SKU and lead time]({{ "/assets/images/screenshots/after-acceptance/vendors/03-procurement-vendor-on-a-product.png" | relative_url }})
-*Tick External vendor item, choose the vendor, then click Save Vendor Info.*
+![Edit Product window over the Products page, with the tick box, vendor fields and Save Vendor Info button numbered]({{ "/assets/images/screenshots/after-acceptance/vendors/03-procurement-vendor-on-a-product.png" | relative_url }}){: width="2720" height="2116" loading="lazy" }
+*Tick External vendor item, 1, pick a vendor, 2, add its SKU, 3, and lead time, 4, then click Save Vendor Info, 5, not Save.*
 {: .qo-shot }
 
 {: .important }

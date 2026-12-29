@@ -32,6 +32,10 @@ Use it when the same services are offered at different prices depending on commi
 4. Optionally add a description and an icon.
 5. Click **Add Term Pricing Section**.
 
+![The new term pricing form with its title, term labels, discounts, default choice and buttons numbered]({{ "/assets/images/screenshots/quotes/term-pricing/01-create-term-section.png" | relative_url }}){: width="2720" height="2049" loading="lazy" }
+*1 is the title, 2 the term labels, 3 their discounts, 4 the default term, 5 + Add Term, 6 Add Term Pricing Section.*
+{: .qo-shot }
+
 ## Add items
 
 Add items with the buttons at the foot of the section. Each new item starts with the section's default discount for every term.
@@ -39,6 +43,10 @@ Add items with the buttons at the foot of the section. Each new item starts with
 Under each item is a **Term discounts:** row with one percentage per term. Change any of them to price that item differently. For example, hardware you cannot discount could be 0% on every term while the service lines keep 10% on the 3-Year term.
 
 At the foot of the section the builder lists the section's total at each term, for example "3-Year: $1800.00/mo ★". The star marks the default term.
+
+![A term pricing section in the builder with its badge, default term, an item's term discounts and the totals numbered]({{ "/assets/images/screenshots/quotes/term-pricing/02-term-section.png" | relative_url }}){: width="2720" height="1994" loading="lazy" }
+*1 is the Term Pricing badge, 2 the starred default term, 3 an item's term discounts, 4 the total for each term.*
+{: .qo-shot }
 
 ## How the price is worked out
 
@@ -83,6 +91,10 @@ Always check the per-term totals at the foot of the section after editing terms.
 - Sections with both monthly and one-time items show both, for example "$1,080.00 per month + $272.00 one-time", with the first-year total beneath.
 
 The term the client has selected when they accept is the term they are billed at.
+
+![The client's quote page with a card for each term, the recommended term and its saving numbered]({{ "/assets/images/screenshots/quotes/term-pricing/03-client-view.png" | relative_url }}){: width="2720" height="1609" loading="lazy" }
+*1 is one card per term, 2 marks the recommended term, 3 is what that term saves.*
+{: .qo-shot }
 
 ## Limits
 

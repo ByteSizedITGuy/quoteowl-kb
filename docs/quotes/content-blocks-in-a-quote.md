@@ -19,6 +19,10 @@ This article covers using blocks in a quote. Creating and managing the library i
 3. Under **Available Blocks**, find the block. Use **Search blocks...** if the library is long.
 4. Click **Add**.
 
+![The Content Blocks panel open in a draft quote, with its heading, the search box and an Add button numbered]({{ "/assets/images/screenshots/quotes/content-blocks-in-a-quote/01-add-a-block.png" | relative_url }}){: width="2720" height="1683" loading="lazy" }
+*1 opens Content Blocks, 2 searches the library, 3 adds the block to the quote.*
+{: .qo-shot }
+
 The block is placed in the **Overview** location. A quote can hold up to 50 placed blocks.
 
 If the library is empty you see "No content blocks yet. Create blocks in the Content Blocks page."
@@ -36,6 +40,10 @@ Each placed block has a **Location**:
 
 Within a location, drag a block by its handle to change the order.
 
+![Client quote page with an Executive Summary block and a Why Choose Us block numbered]({{ "/assets/images/screenshots/quotes/content-blocks-in-a-quote/04-block-on-client-page.png" | relative_url }}){: width="2720" height="2003" loading="lazy" }
+*1 is a block placed in Overview, 2 is a block placed in Before Items.*
+{: .qo-shot }
+
 ## Tailor a block for this quote
 
 1. Click into the placed block's text.
@@ -48,9 +56,17 @@ Your edits apply to this quote only. The block in the library, and every other q
 
 To throw away your changes, click **Reset to template** and confirm. The block goes back to the library's text.
 
+![A placed content block open for editing in a draft quote, with its handle, location, buttons and Customized badge numbered]({{ "/assets/images/screenshots/quotes/content-blocks-in-a-quote/02-placed-block-controls.png" | relative_url }}){: width="2720" height="2617" loading="lazy" }
+*1 is the drag handle, 2 removes the block, 3 sets its location, 4 shows it was customized, 5 is Preview, 6 is Reset to template.*
+{: .qo-shot }
+
 ## Placeholders
 
 A placeholder is a tag that QuoteOwl replaces with a real value for each quote. Type {% raw %}`{{`{% endraw %} in a block and pick from the list, or type the tag yourself.
+
+![Content block editor with two opening braces typed and the list of placeholders open below and outlined]({{ "/assets/images/screenshots/quotes/content-blocks-in-a-quote/03-placeholder-list.png" | relative_url }}){: width="2720" height="2617" loading="lazy" }
+*Type {% raw %}`{{`{% endraw %} in a block to pick a placeholder from this list.*
+{: .qo-shot }
 
 {% raw %}
 | Placeholder | Becomes |

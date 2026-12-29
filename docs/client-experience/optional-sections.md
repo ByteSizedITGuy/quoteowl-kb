@@ -20,6 +20,10 @@ An optional section has an **Optional** label beside its title. The section also
 
 Whether the section starts included is your choice in the quote builder (**Starts on** or **Starts off**).
 
+![Client quote page with one optional section included in green and one not included in grey, with the switches and amounts marked]({{ "/assets/images/screenshots/client-experience/optional-sections/01-included-and-not-included.png" | relative_url }}){: width="2720" height="1899" loading="lazy" }
+*1 marks an optional section, 2 is its switch, 3 means it is in the quote. When it is off, 4 shows what it would add, and 5 leaves it out.*
+{: .qo-shot }
+
 ### The control bar
 {% include beta.html since="1.22.56" %}
 

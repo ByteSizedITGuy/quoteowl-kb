@@ -16,20 +16,21 @@ Connecting Syncro lets QuoteOwl pull in your customers and products and bill acc
 - You need a Syncro API token. Create one in Syncro under **Admin > API > API Tokens**, with the permissions listed in [What QuoteOwl does with Syncro]({{ "/docs/integrations/syncro-overview/" | relative_url }}).
 - You need your Syncro subdomain: the part before `.syncromsp.com` in the address you use to sign in to Syncro.
 
-![List of the Syncro permissions QuoteOwl checks, needs and can optionally use]({{ "/assets/images/screenshots/integrations/syncro-connect/01-token-permissions.png" | relative_url }})
-*Give the Syncro token these permissions and no others.*
+![Settings page on the Integrations tab with the blue list of Syncro token permissions numbered]({{ "/assets/images/screenshots/integrations/syncro-connect/02-token-permissions.png" | relative_url }}){: width="2720" height="2641" loading="lazy" }
+*On the Integrations tab, 1, the blue box, 2, lists every permission the Syncro token needs.*
 {: .qo-shot }
 
 ## Steps
-
-![Empty Syncro Subdomain and Syncro API Key fields with the Validate and Disconnect buttons]({{ "/assets/images/screenshots/integrations/syncro-connect/02-subdomain-and-api-key.png" | relative_url }})
-*Enter your Syncro subdomain and API key, then click Validate.*
-{: .qo-shot }
 
 1. Go to **Settings** and open the **Integrations** tab.
 2. In **Syncro Connection**, type your subdomain in **Syncro Subdomain**. For `your-company.syncromsp.com`, type `your-company`.
 3. Paste the token into **Syncro API Key**.
 4. Click **Validate**.
+
+   ![Syncro Connection card on the Integrations tab with the two fields and the Validate and Disconnect buttons numbered]({{ "/assets/images/screenshots/integrations/syncro-connect/03-subdomain-and-api-key.png" | relative_url }}){: width="2720" height="2052" loading="lazy" }
+   *Enter your Syncro subdomain in 1 and your API key in 2, then click Validate, 3. Disconnect, 4, removes the connection.*
+   {: .qo-shot }
+
 5. Read the results under **Endpoint Validation**. QuoteOwl checks three areas: **Customers**, **Contacts and customer details**, and **Products**.
 6. Read the box below them. It says whether the token can do more than QuoteOwl needs. See [The warning about too much access](#the-warning-about-too-much-access).
 7. When every check passes, the button changes to **Save**. Click it.

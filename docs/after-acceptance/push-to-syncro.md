@@ -25,8 +25,8 @@ Automatic push is off until you switch it on.
 3. Choose a **Push Strategy** (see below).
 4. Click **Save Settings**.
 
-![Syncro Automation card with automatic push on, Create Invoice ticked and Split billing chosen]({{ "/assets/images/screenshots/after-acceptance/push-to-syncro/01-syncro-automation-card.png" | relative_url }})
-*Choose what QuoteOwl creates in Syncro, and how.*
+![Settings page, Integrations tab, with the tick box, push strategy and Save Settings button of the Syncro Automation card numbered]({{ "/assets/images/screenshots/after-acceptance/push-to-syncro/01-syncro-automation-card.png" | relative_url }}){: width="2720" height="2155" loading="lazy" }
+*On the Integrations tab, 1, tick 2, choose how invoices are made in 3, then click Save Settings, 4.*
 {: .qo-shot }
 
 From then on every accepted quote is billed in Syncro in the background, shortly after acceptance.
@@ -70,6 +70,10 @@ On a saved quote, the quote builder has an **Auto-push** dropdown:
 | **Auto-push: Force** | Push this quote automatically even when automatic push is off. |
 
 The override only affects the automatic push. You can still push by hand.
+
+![Quote builder with the Auto-push menu near the top of the page outlined]({{ "/assets/images/screenshots/after-acceptance/push-to-syncro/02-auto-push-menu.png" | relative_url }}){: width="2720" height="2070" loading="lazy" }
+*Choose Default, Skip or Force for this quote only.*
+{: .qo-shot }
 
 ## Push by hand
 

@@ -17,9 +17,18 @@ Both are set in the **Security** part of **Quote Settings & Enhancements**, whil
 1. In **Security**, tick **Password protect this quote**.
 2. Type a password of at least 4 characters, or click **Generate Random** to have one made for you.
 3. Save the quote.
+
+   ![Security section of a draft quote with a view limit of 5 and password protection ticked]({{ "/assets/images/screenshots/quotes/password-and-view-limits/01-security-panel.png" | relative_url }}){: width="2720" height="2005" loading="lazy" }
+   *1 sets the view limit, 2 removes it, 3 turns the password on, 4 is where you type one, 5 makes one for you, 6 saves.*
+   {: .qo-shot }
+
 4. Give the password to the client separately from the link: by phone or text message, not in the same email.
 
 To change the password on a draft, type a new one. Leaving the box blank keeps the current password.
+
+![Page titled This proposal is password-protected with an empty password box]({{ "/assets/images/screenshots/quotes/password-and-view-limits/02-client-password-prompt.png" | relative_url }}){: width="2720" height="1287" loading="lazy" }
+*The client must enter the password before anything is shown.*
+{: .qo-shot }
 
 ### What the client sees
 
@@ -37,6 +46,10 @@ QuoteOwl does not show you the password again after you save it. Note it down wh
 3. Save the quote.
 
 Each time the client link is opened counts as one view. When the limit is reached, the link stops showing the quote.
+
+![Quotes list with a padlock and a 0/5 views badge under the title of one quote]({{ "/assets/images/screenshots/quotes/password-and-view-limits/03-list-padlock-and-views.png" | relative_url }}){: width="2720" height="1799" loading="lazy" }
+*1 means the quote has a password, 2 shows views used out of the limit.*
+{: .qo-shot }
 
 ### What the client sees
 

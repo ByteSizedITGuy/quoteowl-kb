@@ -17,19 +17,20 @@ QuoteOwl updates arrive through the normal WordPress update screen, like any oth
 
 ## Install an update
 
-![QuoteOwl row on the WordPress Plugins screen offering version 1.22.65 with an update now link]({{ "/assets/images/screenshots/getting-started/updating-quoteowl/01-plugins-update-now.png" | relative_url }})
+![QuoteOwl row on the WordPress Plugins screen offering version 1.22.65 with an update now link]({{ "/assets/images/screenshots/getting-started/updating-quoteowl/01-plugins-update-now.png" | relative_url }}){: width="1094" height="147" loading="lazy" }
 *When a new version is out, update QuoteOwl from Plugins.*
 {: .qo-shot }
 
 1. In WordPress, go to **Dashboard → Updates** (or **Plugins**).
 2. When a QuoteOwl update is listed, update it as you would any plugin.
 3. Afterwards, go to **Settings → Permalinks** in WordPress and click **Save Changes**.
+
+   ![WordPress Permalink Settings page with Permalinks in the left menu and the Save Changes button numbered]({{ "/assets/images/screenshots/getting-started/updating-quoteowl/03-permalinks-save-changes.png" | relative_url }}){: width="2720" height="2286" loading="lazy" }
+   *1 is Permalinks in the Settings menu. Click Save Changes, 2, without changing anything.*
+   {: .qo-shot }
+
 4. Clear any page cache or CDN cache.
 5. Reload QuoteOwl in your browser.
-
-![Bottom of the WordPress Permalinks screen with the Save Changes button]({{ "/assets/images/screenshots/getting-started/updating-quoteowl/03-permalinks-save-changes.png" | relative_url }})
-*Open Settings, Permalinks and click Save Changes. You don’t need to change anything.*
-{: .qo-shot }
 
 QuoteOwl looks for a new version twice a day, so an update can take up to twelve hours to show by itself.
 
@@ -40,6 +41,10 @@ Take a backup of your WordPress site before any plugin update, and a [settings s
 
 1. Go to **QuoteOwl → Settings → System**.
 2. In the **Updates** card, under **Check for Updates**, click **Check Now**.
+
+![System tab of Settings with the Check Now button marked in the Updates card]({{ "/assets/images/screenshots/getting-started/updating-quoteowl/04-check-for-updates.png" | relative_url }}){: width="2720" height="1860" loading="lazy" }
+*On the System tab, 1, click Check Now, 2, to look for a new version right away.*
+{: .qo-shot }
 
 You see one of:
 
@@ -71,10 +76,6 @@ A channel decides which releases your site is offered.
 
 The **Updates** card shows your **Current Channel**.
 
-![Updates card reading Current Channel: Beta with a caution about beta versions]({{ "/assets/images/screenshots/getting-started/updating-quoteowl/04-updates-card.png" | relative_url }})
-*Settings, System shows which release channel you’re on.*
-{: .qo-shot }
-
 ### What the channels mean in practice
 
 - Stable and beta are separate lines of releases. A feature normally appears on beta first and reaches stable later.
@@ -87,12 +88,13 @@ The **Updates** card shows your **Current Channel**.
 1. Go to **QuoteOwl → Settings → System**.
 2. Under **Select Channel**, choose **Stable** or **Beta**.
 3. Click **Save Channel**. You see **Update channel saved successfully.**
+
+   ![System tab of Settings with the current channel, the channel choices and the Save Channel button numbered]({{ "/assets/images/screenshots/getting-started/updating-quoteowl/06-change-channel.png" | relative_url }}){: width="2720" height="2520" loading="lazy" }
+   *1 shows your current channel. Choose another in 2, then click Save Channel, 3. It stays grey until you change the choice.*
+   {: .qo-shot }
+
 4. Click **Check Now** to see what the new channel offers. From version 1.22.64 QuoteOwl looks by itself when you save.
 5. If a new version is offered, install it from **Dashboard → Updates**.
-
-![Stable, Beta and Alpha choices with Beta selected, Save Channel and the Check Now button]({{ "/assets/images/screenshots/getting-started/updating-quoteowl/05-check-for-updates.png" | relative_url }})
-*Pick a channel and save it, or click Check Now to look for a new version.*
-{: .qo-shot }
 
 A channel marked **(not available on your license)** cannot be selected. If you want that channel, contact QuoteOwl support.
 

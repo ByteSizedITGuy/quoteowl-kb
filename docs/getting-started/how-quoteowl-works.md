@@ -21,12 +21,21 @@ QuoteOwl is a WordPress plugin for managed service providers. You build a quote 
 | Acceptance | The client's recorded agreement: who accepted, when, and what they chose. | On the quote, after the client accepts |
 | After acceptance | Estimates, invoices and a ticket in Syncro, a procurement order for your team, notifications, and an order tracker page for the client if you switched one on for the quote. | **Procurement**, **Syncro Push Log**, the quote itself |
 
+![QuoteOwl Dashboard with Quotes, Clients, Products, Procurement and Syncro Push Log numbered in the left menu]({{ "/assets/images/screenshots/getting-started/how-quoteowl-works/01-where-the-pieces-are.png" | relative_url }}){: width="2720" height="2417" loading="lazy" }
+*Each main piece has its place in the left menu: Quotes, 1, Clients, 2, Products, 3, Procurement, 4, and Syncro Push Log, 5.*
+{: .qo-shot }
+
 ## The path of a quote
 
 1. **You build the quote.** In **Quotes**, you choose a client, give the quote a title and add line items from your catalog. A new quote is a **Draft**. You can edit a draft freely.
 2. **You finalize it.** **Finalize & Generate Link** freezes the quote, creates its client link and changes the status to **Sent**. From this point the quote cannot be edited; to change it you create a revision, which is a new version with its own link. If the quote breaks one of your pricing rules (for example a margin below your floor), QuoteOwl asks for an internal approval first.
 3. **You send the link.** **Send Email to Client** sends a branded email with a button that opens the quote. The email contains no prices. You can also copy the link and send it yourself.
 4. **The client reads the quote.** The first time the client opens the link the quote becomes **Viewed**. If you made items optional, offered a choice between options or allowed quantities to change, the client makes those choices on the page and the totals update as they go.
+
+   ![Client quote page with the quote title, cost summary, totals and the Accept Proposal button outlined]({{ "/assets/images/screenshots/getting-started/how-quoteowl-works/02-client-quote-page.png" | relative_url }}){: width="2720" height="1967" loading="lazy" }
+   *The client reads and accepts the quote on one private page.*
+   {: .qo-shot }
+
 5. **The client accepts.** The client ticks the agreement box, enters their name and email address, and accepts. The quote becomes **Accepted**. The accepted quote is kept exactly as the client saw it.
 6. **QuoteOwl does the follow-up work.** After an acceptance QuoteOwl, on its own:
    - pushes the accepted items to Syncro as estimates and invoices, one-time and recurring charges separately, and can open a ticket (if you have switched automatic push on);

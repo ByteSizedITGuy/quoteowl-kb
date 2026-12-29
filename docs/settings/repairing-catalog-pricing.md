@@ -27,8 +27,8 @@ None of these tools contacts Syncro. They restore the cost and price QuoteOwl re
 2. Under **Syncro prices**, compare Syncro's cost and price with yours.
 3. Click **Revert to Syncro prices**.
 
-![Syncro prices box in the Edit Product window with the Revert to Syncro prices link]({{ "/assets/images/screenshots/settings/repairing-catalog-pricing/01-revert-one-product.png" | relative_url }})
-*Revert to Syncro prices puts a single product back.*
+![Edit Product window over the Products page with the Syncro prices box and the revert link numbered]({{ "/assets/images/screenshots/settings/repairing-catalog-pricing/01-revert-one-product.png" | relative_url }}){: width="2720" height="2116" loading="lazy" }
+*Compare your price with Syncro's in 1, then click Revert to Syncro prices, 2, to put it back.*
 {: .qo-shot }
 
 The product takes Syncro's figures and follows Syncro again on later syncs. The link is only shown for a product whose pricing was changed in QuoteOwl.
@@ -54,12 +54,13 @@ This replaces every product's cost and price with the last figures Syncro sent a
 
 The **Danger zone** card appears on **Settings → Integrations** only when at least one product's pricing differs from Syncro by your own change.
 
-![Danger zone card with the Revert pricing button]({{ "/assets/images/screenshots/settings/repairing-catalog-pricing/02-danger-zone-revert-pricing.png" | relative_url }})
-*Read this card before you click Revert pricing. It replaces every price you’ve set.*
-{: .qo-shot }
-
 1. Read the card. It tells you how many products currently override Syncro, and how many of those look deliberate: prices somebody chose, which you would lose.
 2. Click **Revert pricing…**.
+
+   ![Danger zone card on the Integrations tab with the Revert pricing button marked]({{ "/assets/images/screenshots/settings/repairing-catalog-pricing/03-danger-zone.png" | relative_url }}){: width="2720" height="2371" loading="lazy" }
+   *On the Integrations tab, 1, read the Danger zone card before you click 2. It replaces every price you've set.*
+   {: .qo-shot }
+
 3. In the **Revert the entire catalog to Syncro?** window, check the table headed **Pricing that will be replaced**. It compares **Yours** with **Syncro** for the products that look deliberate.
 4. Type the confirmation phrase shown in the window.
 5. Click **Revert catalog to Syncro**.

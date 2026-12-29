@@ -24,6 +24,10 @@ Each order has two sides, shown on the order page under **Syncro Invoices**:
 
 Each side is **Unpaid**, **Partial** or **Paid**. Every order starts with both sides **Unpaid**.
 
+![Syncro Invoices section of an order with the One-Time Invoice, Recurring Invoice and Unpaid status numbered]({{ "/assets/images/screenshots/after-acceptance/payment-status/01-syncro-invoices.png" | relative_url }}){: width="2720" height="1631" loading="lazy" }
+*The One-Time Invoice, 1, and Recurring Invoice, 2, each have their own payment status, 3.*
+{: .qo-shot }
+
 A line under each side tells you where its status comes from:
 
 | Line | Meaning |
@@ -123,8 +127,8 @@ The tick is never removed automatically, even if a status later goes back to unp
 2. In **Nightly Invoice Poll**, set **Check orders created in the last (days)**. The default is 180. You can enter 30 to 3650.
 3. Click **Save**.
 
-![Nightly Invoice Poll card set to 180 days]({{ "/assets/images/screenshots/after-acceptance/payment-status/01-nightly-invoice-poll.png" | relative_url }})
-*Set how far back the nightly check looks.*
+![Settings page, Integrations tab, with the days box and Save button of the Nightly Invoice Poll card numbered]({{ "/assets/images/screenshots/after-acceptance/payment-status/05-nightly-invoice-poll.png" | relative_url }}){: width="2720" height="2419" loading="lazy" }
+*On the Integrations tab, 1, set how many days back the nightly check looks, 2, then click Save, 3.*
 {: .qo-shot }
 
 Orders older than this are not checked overnight. Each still refreshes when you open its order page.
@@ -135,11 +139,12 @@ Orders older than this are not checked overnight. Each still refreshes when you 
 
 1. Go to **Settings** and open the **Integrations** tab.
 2. In **Re-check paid invoices**, click **Re-check paid invoices**.
-3. Wait for the result. It lists every order that was corrected, with a link to each.
 
-![Re-check paid invoices card and its button]({{ "/assets/images/screenshots/after-acceptance/payment-status/02-recheck-paid-invoices.png" | relative_url }})
-*Re-check every invoice marked Paid.*
-{: .qo-shot }
+   ![Settings page, Integrations tab, with the Re-check paid invoices button outlined]({{ "/assets/images/screenshots/after-acceptance/payment-status/06-recheck-paid-invoices.png" | relative_url }}){: width="2720" height="2419" loading="lazy" }
+   *This button reads every invoice marked Paid from Syncro again and corrects the ones that are not paid.*
+   {: .qo-shot }
+
+3. Wait for the result. It lists every order that was corrected, with a link to each.
 
 What to know:
 

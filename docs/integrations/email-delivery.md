@@ -33,6 +33,11 @@ You need the QuoteOwl **Admin** role.
 1. Go to **Settings** and open the **Quotes** tab.
 2. In **Test email**, choose **Send to me** or **Send to another address**.
 3. Click **Send test email**.
+
+   ![Settings page on the Quotes tab with the Test email options, the send button and the Mail setup line marked]({{ "/assets/images/screenshots/integrations/email-delivery/01-send-test-email.png" | relative_url }}){: width="2720" height="1506" loading="lazy" }
+   *On the Quotes tab, 1, send the test to yourself, 2, or another address, 3, with 4. 5 describes how your site sends mail.*
+   {: .qo-shot }
+
 4. Check the inbox, including spam or junk.
 
 The test is the real email QuoteOwl sends when a client accepts a quote, marked [TEST] and filled with example data. No quote is affected.
@@ -51,6 +56,10 @@ The **System Health** row on the dashboard has a **Mail transport** pill. The sa
 | **Mail plugin active** | Something has taken over email delivery on your site, usually a mail plugin. |
 | **PHP mail() likely** | Nothing was found, so email is most likely going straight from the web server. Expect quote emails in spam. |
 | **Unknown** | QuoteOwl could not tell. Treat delivery as unverified. |
+
+![Dashboard with the Email and Mail transport indicators numbered in the System Health row]({{ "/assets/images/screenshots/integrations/email-delivery/02-mail-transport-pill.png" | relative_url }}){: width="2720" height="1635" loading="lazy" }
+*On the Dashboard, 1 shows whether email is working and 2 shows how your site is likely sending it.*
+{: .qo-shot }
 
 {: .important }
 None of these states proves that email is delivered. QuoteOwl can see that a mail plugin is in place. It cannot see whether the plugin signs in correctly, whether your SPF and DKIM records are right, or whether any message arrived. Only a test email that you find in the inbox proves that.

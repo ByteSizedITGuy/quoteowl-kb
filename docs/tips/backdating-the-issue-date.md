@@ -17,6 +17,10 @@ Sometimes you agree a price on a call and write the quote up days later. The quo
 3. Pick the date you made the offer.
 4. Save.
 
+![Top of the quote builder with Issue Date, quote number, Expires and Save numbered]({{ "/assets/images/screenshots/tips/backdating-the-issue-date/01-issue-date-field.png" | relative_url }}){: width="2720" height="2068" loading="lazy" }
+*Set Issue Date, 1, to the day you made the offer. 2 takes that date, 3 may need a change, then click Save, 4.*
+{: .qo-shot }
+
 The builder describes the field as: "The date the client sees, and the date in the quote number. Set it back if you quoted verbally before writing this up."
 
 ## What the issue date changes

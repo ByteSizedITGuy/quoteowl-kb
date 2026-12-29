@@ -35,6 +35,10 @@ To change a quantity, the client can:
 1. click **+** or **−**; or
 2. type a number into the box.
 
+![Client quote page with a quantity control, a ticked item, an item marked Optional and not included, the totals and the item count numbered 1 to 5]({{ "/assets/images/screenshots/client-experience/optional-items-and-quantities/01-optional-and-adjustable-items.png" | relative_url }}){: width="2720" height="1690" loading="lazy" }
+*1 changes a quantity, 2 is an optional item that is ticked, 3 one that is not. 4 and 5 follow every change.*
+{: .qo-shot }
+
 The line total and all the totals update straight away.
 
 Limits you set apply:
@@ -64,6 +68,10 @@ A quote with optional items or adjustable quantities has a **Confirm Configurati
 
 {: .note }
 This applies even when the client changes nothing. A quote with one optional item still asks the client to confirm before they accept.
+
+![Next Steps on the client quote page with Configuration pending, Confirm Configuration and a grey Accept button numbered 1 to 3]({{ "/assets/images/screenshots/client-experience/optional-items-and-quantities/02-confirm-configuration.png" | relative_url }}){: width="2720" height="1720" loading="lazy" }
+*While 1 shows, the client clicks 2 to confirm their choices. Then they can use 3.*
+{: .qo-shot }
 
 ## Limits
 

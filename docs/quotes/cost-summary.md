@@ -24,6 +24,10 @@ The chart is built from **categories**, which your administrator sets up under *
 2. Tick **Show a Cost Summary on this quote**.
 3. Set the options (below). The **Preview** in the panel updates as you go.
 
+![The Cost Summary panel, with its settings on the left and a preview chart on the right, each numbered]({{ "/assets/images/screenshots/quotes/cost-summary/01-cost-summary-panel.png" | relative_url }}){: width="2720" height="1656" loading="lazy" }
+*1 switches the summary on. 2 to 5 set the title, chart, itemized quote and optional items. 6 and 7 choose what shows next to each category. 8 is the preview.*
+{: .qo-shot }
+
 ### Cost Summary settings
 
 | Setting | What it does |
@@ -56,11 +60,19 @@ There are two places to set a breakdown:
 - **In the catalog.** Edit a product and fill in its Cost Summary breakdown. New quote lines for that product start with it.
 - **On the quote.** Open the line's options and, under **Cost Summary**, click **Edit breakdown**. This changes the breakdown for this quote only.
 
+![A line in the builder with its Cost Summary options open and the breakdown buttons, unit price box and unit label numbered]({{ "/assets/images/screenshots/quotes/cost-summary/02-line-cost-summary.png" | relative_url }}){: width="2720" height="1980" loading="lazy" }
+*1 is Edit breakdown, 2 Use product breakdown, 3 Show unit price on the summary, 4 its Unit label.*
+{: .qo-shot }
+
 In the breakdown editor:
 
 1. Click **Add component** and choose a category. A breakdown can have up to 12 components.
 2. Type a percentage, or a dollar amount.
 3. The components always total 100%. When you change one, the others move to make room.
+
+![The breakdown editor with four categories, one of them locked, and its fields and buttons numbered]({{ "/assets/images/screenshots/quotes/cost-summary/03-breakdown-editor.png" | relative_url }}){: width="2720" height="2429" loading="lazy" }
+*1 is the category, 2 its percentage and dollar amount, 3 the padlock that holds a share (Security is locked), 4 Add component, 5 how the others change.*
+{: .qo-shot }
 
 Under **When I change one component** you choose how they move:
 
@@ -79,6 +91,10 @@ A line with no breakdown is counted under a neutral **Other** slice, and the pan
 
 {: .note }
 A breakdown you add to a product later does not change lines already on a quote. Use **Use product breakdown** or **Fill from the catalog** to bring it in.
+
+![The Cost Summary preview with an Other category and a message naming one item that is not broken down]({{ "/assets/images/screenshots/quotes/cost-summary/04-lines-without-a-breakdown.png" | relative_url }}){: width="2720" height="2001" loading="lazy" }
+*1 is the Other category, 2 names the item with no breakdown.*
+{: .qo-shot }
 
 ## Show a unit price
 

@@ -35,6 +35,11 @@ Leave everything else off, above all scripts, assets, policies and payments. The
 2. In the **Syncro Connection** card, enter the **Syncro Subdomain**.
 3. Paste the **Syncro API Key**. Use the eye button to show what you pasted.
 4. Click **Validate**. Under **Endpoint Validation** QuoteOwl lists each area it tested, with a tick or a cross and a short message.
+
+   ![Integrations tab of Settings with the Syncro Connection card, its two fields, the Validate button and the permissions list numbered]({{ "/assets/images/screenshots/getting-started/connecting-syncro/02-syncro-connection.png" | relative_url }}){: width="2720" height="2815" loading="lazy" }
+   *On the Integrations tab, 1, enter your subdomain, 2, and API key, 3, then click Validate, 4. 5 lists the permissions the token needs.*
+   {: .qo-shot }
+
 5. If you see **This token can do more than QuoteOwl needs**, you can still save it, but a token with fewer permissions is safer. QuoteOwl cannot check whether a token can run scripts or change policies, so check that in Syncro yourself.
 6. When you see **All permissions verified. Ready to save.**, click **Save** (in the wizard, **Save & Continue**).
 
@@ -84,6 +89,10 @@ See [Products and the catalog]({{ "/docs/settings/products-and-catalog/" | relat
 
 {: .important }
 Check billing types before your first real quote. A monthly service left as **One-Time** is quoted, totalled and invoiced as a one-time charge.
+
+![Products page with the Products menu item and the Billing column numbered, showing Recurring and One-Time products]({{ "/assets/images/screenshots/getting-started/connecting-syncro/05-check-billing-types.png" | relative_url }}){: width="2720" height="1920" loading="lazy" }
+*Open Products, 1, and check the Billing column, 2. Monthly services should say Recurring before your first quote.*
+{: .qo-shot }
 
 {: .note }
 If a product shows a price of $0.00 after a sync, open it in Syncro and check that both its cost and its retail price are filled in, then sync again.

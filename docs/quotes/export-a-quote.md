@@ -28,9 +28,18 @@ The confirmation dialog lists exactly which of these apply to the quote you are 
 
 1. Open the quote and save any changes. The export reads the saved quote, so the button is unavailable while there are unsaved changes.
 2. Click **Export JSON** in the action bar.
+
+   ![Saved draft quote with the Export JSON button marked in the header]({{ "/assets/images/screenshots/quotes/export-a-quote/01-export-json-button.png" | relative_url }}){: width="2720" height="2068" loading="lazy" }
+   *When you see 1, Saved, click 2.*
+   {: .qo-shot }
+
 3. Read the dialog **Export contains internal information**.
 4. In the box, type the phrase shown: **internal use only**.
 5. Click **Export JSON**.
+
+![Window titled Export contains internal information with the phrase typed and the Export JSON button active]({{ "/assets/images/screenshots/quotes/export-a-quote/02-confirm-export.png" | relative_url }}){: width="2720" height="2079" loading="lazy" }
+*1 lists what the file holds. Type the phrase in 2 to turn on the button, 3.*
+{: .qo-shot }
 
 The file downloads to your computer. **Export JSON** in the dialog stays unavailable until the phrase is typed.
 

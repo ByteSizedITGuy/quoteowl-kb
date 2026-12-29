@@ -20,6 +20,10 @@ QuoteOwl gives a client five kinds of choice. They look different on the page an
 | The same services at different commitment lengths | A term pricing section | A row of term cards |
 | "How many do you need?" | An adjustable quantity | Minus and plus buttons |
 
+![Client quote page showing a choose-one set, an optional section with one switch and an optional item, numbered 1 to 3]({{ "/assets/images/screenshots/tips/optional-items-sections-or-choose-one/01-client-view-of-choices.png" | relative_url }}){: width="2720" height="2195" loading="lazy" }
+*1 is a choose-one set, 2 an optional section with one switch, 3 a single optional item.*
+{: .qo-shot }
+
 ## Optional item
 
 **Use it for** a single add-on: a spare power supply, an extra licence, an extended warranty.

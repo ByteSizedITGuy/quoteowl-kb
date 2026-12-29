@@ -45,8 +45,8 @@ How a quote presents what the client pays.
 
 This changes the display only. Invoicing is the same either way. Each quote can choose differently in the builder. Changing the default does not affect quotes already sent.
 
-![Quote Validity card set to 30 days above the Totals Shown to the Client card]({{ "/assets/images/screenshots/settings/quote-defaults/01-quote-validity-and-totals-shown.png" | relative_url }})
-*Choose how long quotes stay valid and how totals are shown.*
+![Settings on the Quotes tab with the validity days and the two totals choices numbered]({{ "/assets/images/screenshots/settings/quote-defaults/01-quote-validity-and-totals.png" | relative_url }}){: width="2720" height="2017" loading="lazy" }
+*On the Quotes tab, 1, set how many days quotes stay open, 2, and whether clients see one total or a split, 3.*
 {: .qo-shot }
 
 ## Discount Savings Shown to the Client
@@ -69,8 +69,8 @@ How a new quote lays out its item cards on a wide screen. Choose under **Default
 
 On a phone, and on paper, every card is full width either way. Each quote, and each section within a quote, can change this in the builder until the quote is sent. New quotes start with the default; existing quotes keep their own setting.
 
-![Discount Savings card and Item Cards card, each with a default for new quotes]({{ "/assets/images/screenshots/settings/quote-defaults/02-discount-savings-and-item-cards.png" | relative_url }})
-*Choose how savings and item cards look on new quotes.*
+![Settings on the Quotes tab with the discount savings and item card choices numbered]({{ "/assets/images/screenshots/settings/quote-defaults/03-savings-and-item-cards.png" | relative_url }}){: width="2720" height="2100" loading="lazy" }
+*1 sets how a new quote shows the client's savings. 2 sets one or two item cards per row.*
 {: .qo-shot }
 
 ## Quote Attachments
@@ -87,8 +87,8 @@ How large the files attached to a quote may be. A quote can carry up to 5 files.
 1. Enter whole numbers of megabytes. The per-quote total cannot be smaller than the per-file limit.
 2. Click **Save**.
 
-![Quote Attachments card with a 10 MB file limit and 25 MB per quote]({{ "/assets/images/screenshots/settings/quote-defaults/03-quote-attachments.png" | relative_url }})
-*Set how large attached files can be.*
+![Settings on the Quotes tab with the two file size limits and the Save button numbered]({{ "/assets/images/screenshots/settings/quote-defaults/06-quote-attachments.png" | relative_url }}){: width="2720" height="2270" loading="lazy" }
+*1 limits the size of one file and 2 the total for a quote. Click Save, 3.*
 {: .qo-shot }
 
 - A changed limit applies to the next upload. Files already attached stay.
@@ -104,7 +104,7 @@ A short note shown under the totals when a quote has both one-time and monthly c
 1. In the **Note Under Totals** card, type the note in **Default note** (up to 500 characters).
 2. Click **Save**.
 
-![Note Under Totals card with a default note about recurring charges]({{ "/assets/images/screenshots/settings/quote-defaults/04-note-under-totals.png" | relative_url }})
+![Note Under Totals card with a default note about recurring charges]({{ "/assets/images/screenshots/settings/quote-defaults/04-note-under-totals.png" | relative_url }}){: width="860" height="287" loading="lazy" }
 *The note clients see under the totals.*
 {: .qo-shot }
 
@@ -117,7 +117,7 @@ A view limit is the number of times a quote's client link can be opened. Once th
 1. In the **Security Defaults** card, enter a number in **Default View Limit**, or click a preset: **Unlimited**, **10**, **25** or **50**.
 2. Click **Save Settings**.
 
-![Security Defaults card with the Default View Limit set to Unlimited]({{ "/assets/images/screenshots/settings/quote-defaults/05-security-defaults.png" | relative_url }})
+![Security Defaults card with the Default View Limit set to Unlimited]({{ "/assets/images/screenshots/settings/quote-defaults/05-security-defaults.png" | relative_url }}){: width="860" height="329" loading="lazy" }
 *Limit how many times a new quote can be opened, or leave it unlimited.*
 {: .qo-shot }
 

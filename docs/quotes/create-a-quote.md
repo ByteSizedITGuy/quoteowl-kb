@@ -14,11 +14,20 @@ A quote needs two things before it can be saved for the first time: a client and
 
 1. Go to **Quotes** and click **Create Quote**.
 2. On the **New Quote** screen choose **Start Blank** ("Empty quote, add items manually") or click one of your templates. A template starts the quote with that template's line items and notes. See [Templates]({{ "/docs/quotes/templates/" | relative_url }}).
+
+   ![The New Quote screen with a Start Blank card beside a template card]({{ "/assets/images/screenshots/quotes/create-a-quote/02-start-blank-or-template.png" | relative_url }}){: width="2720" height="1500" loading="lazy" }
+   *1 starts an empty quote, 2 starts from a template.*
+   {: .qo-shot }
+
 3. The quote builder opens with the heading **New Quote**.
 4. Choose the **Client** (see below).
 5. Type a **Quote Title**, for example "IT Infrastructure Upgrade — Acme Dental".
 6. Add line items if you like. See [Add line items]({{ "/docs/quotes/add-line-items/" | relative_url }}).
 7. Click **Create Quote**.
+
+![The New Quote builder with the client, title, logo upload and Create Quote button numbered]({{ "/assets/images/screenshots/quotes/create-a-quote/03-client-title-create.png" | relative_url }}){: width="2720" height="2070" loading="lazy" }
+*1 choose the client, 2 type a title, 3 add a logo if you like, 4 create the quote.*
+{: .qo-shot }
 
 The button stays unavailable until the quote has both a client and a title. After the first save the heading changes to **Edit Quote** and the rest of the builder (issue date, expiry, content blocks, ROI blocks, reminders) becomes available.
 
@@ -34,6 +43,11 @@ A title longer than 255 characters is refused with a message. Shorten it and sav
 ## Choose the client
 
 1. Click in the **Client** box and start typing. You can search by company, contact name or email.
+
+   ![The New Quote builder with cedar typed in the Client box and one matching client listed]({{ "/assets/images/screenshots/quotes/create-a-quote/04-search-client.png" | relative_url }}){: width="2720" height="2070" loading="lazy" }
+   *1 search by company, contact name or email, then 2 click the client.*
+   {: .qo-shot }
+
 2. Click the client in the list.
 
 The chosen client appears with a **Change** link in case you picked the wrong one.
@@ -55,6 +69,11 @@ If Syncro is not connected, or cannot be reached at that moment, the Syncro look
 ### The client is new
 
 1. In the client search, click **New client**.
+
+   ![The New Quote builder with no match for Juniper Bakery and a New client link below the search]({{ "/assets/images/screenshots/quotes/create-a-quote/06-client-not-found.png" | relative_url }}){: width="2720" height="2070" loading="lazy" }
+   *1 says there is no match in Syncro either. Click 2 to add the client.*
+   {: .qo-shot }
+
 2. Fill in **Company name**. **Contact name**, **Email**, **Phone** and **Address** are optional, but add the email now if you plan to email the quote.
 3. Click **Search Syncro**. QuoteOwl looks for existing Syncro customers with that company name.
    - If it finds any, they are listed under **Existing Syncro customers**. A close match is marked **Likely duplicate**, and one that is already in QuoteOwl is marked **Already in QuoteOwl**. Click **Use this** to use the existing customer instead of creating a second one.

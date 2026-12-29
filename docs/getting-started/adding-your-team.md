@@ -27,9 +27,18 @@ QuoteOwl has its own roles, separate from WordPress roles. A WordPress user with
 
 1. Go to **QuoteOwl → Settings → Team**.
 2. Click **Add User**. The **Add Team Member** window opens.
+
+   ![Team tab of Settings with the Team Management table and the Add User button marked]({{ "/assets/images/screenshots/getting-started/adding-your-team/01-team-tab.png" | relative_url }}){: width="2720" height="1546" loading="lazy" }
+   *Open the Team tab, 1, and click Add User, 2.*
+   {: .qo-shot }
+
 3. Choose the **Role**.
 4. Under **Search WordPress Users**, type at least three characters of their name or email address and click **Search**. Only users who do not have a QuoteOwl role yet are listed.
 5. Click the person in the results (the row reads **Add as Rep**, **Add as Manager** or **Add as Admin**). You see **User added to team**.
+
+![Add Team Member window over the Team tab with the role, search box and Search button numbered]({{ "/assets/images/screenshots/getting-started/adding-your-team/02-add-team-member-window.png" | relative_url }}){: width="2720" height="1546" loading="lazy" }
+*Choose a role, 1, type the person's name, 2, and click Search, 3. Then click the person's row.*
+{: .qo-shot }
 
 The person sees **QuoteOwl** in their WordPress menu the next time they load a page.
 
@@ -45,6 +54,10 @@ Each tick is saved straight away. An Admin always has all three. A Manager can s
 
 {: .tip }
 A typical setup: Reps with nothing ticked, Managers with **View Cost** and **View All Quotes**, and one or two Admins.
+
+![Team table with the three permission columns and the remove button numbered]({{ "/assets/images/screenshots/getting-started/adding-your-team/03-permissions-and-remove.png" | relative_url }}){: width="2720" height="1546" loading="lazy" }
+*Tick what each person can do: see cost, 1, see everyone's quotes, 2, and edit them, 3. The bin, 4, removes their role.*
+{: .qo-shot }
 
 ## Remove someone
 

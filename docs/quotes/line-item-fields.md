@@ -12,6 +12,10 @@ Every line on a quote has the same set of fields. This article explains each one
 
 You can edit a line while the quote is a draft.
 
+![A line in the quote builder with each field numbered]({{ "/assets/images/screenshots/quotes/line-item-fields/01-fields-on-a-line.png" | relative_url }}){: width="2720" height="1536" loading="lazy" }
+*1 name, 2 description, 3 section, 4 Type, 5 Billed by, 6 Qty, 7 Cost, 8 Price, 9 Discount, 10 line total.*
+{: .qo-shot }
+
 ## Name and description
 
 - **Name.** Click the name to change it. This is the heading of the item on the client's page.
@@ -75,6 +79,10 @@ Click **Item options (optional, qty range, bundle)** on the line to open:
 - **Move to section**.
 - **Cost Summary** breakdown, when the quote shows a Cost Summary. See [The Cost Summary]({{ "/docs/quotes/cost-summary/" | relative_url }}).
 
+![The Item options panel open on a line, with the icon that opens it and each option numbered]({{ "/assets/images/screenshots/quotes/line-item-fields/02-item-options.png" | relative_url }}){: width="2720" height="2208" loading="lazy" }
+*1 is the icon that opens Item options. 2 to 5 are Optional item, Client can adjust quantity, Fixed price (no discounts) and Client must acknowledge this item.*
+{: .qo-shot }
+
 ### Client acknowledgement
 
 {% include beta.html since="1.22.56" %}
@@ -95,6 +103,10 @@ Item options also holds **Client must acknowledge this item**. See [Item acknowl
 | A small dot beside the price or cost | The price or cost differs from the catalog. Hover to see the catalog figure. |
 
 Margin, cost and the margin markers are hidden from users who are not allowed to see cost. See [Margin, cost and who can see them]({{ "/docs/quotes/margin-and-cost/" | relative_url }}).
+
+![Several lines in the builder with their margin, warning triangle, catalog changed, optional and fixed price markers numbered]({{ "/assets/images/screenshots/quotes/line-item-fields/03-markers.png" | relative_url }}){: width="2720" height="2667" loading="lazy" }
+*1 is the line's margin, 2 warns that it is under the floor, 3 shows the catalog product changed, 4 marks an optional line and 5 a fixed price.*
+{: .qo-shot }
 
 ## Related
 

@@ -55,6 +55,10 @@ Anyone who can edit an accepted quote can push it to Syncro by hand. From versio
 
 These are the tick boxes in the team table. They apply to Reps and Managers. An Admin always has all three, and they cannot be switched off. A Manager can switch on only the permissions they have themselves.
 
+![Team Management table with the role list, the three permission tick boxes and the remove button numbered]({{ "/assets/images/screenshots/settings/team-and-roles/01-team-table.png" | relative_url }}){: width="2720" height="1546" loading="lazy" }
+*1 sets a person's role. 2, 3 and 4 set what they can see and edit. 5 removes the role. Admins always have all three permissions.*
+{: .qo-shot }
+
 ### View Cost
 
 Without it, the person sees prices but not what things cost you. Cost, margin and profit are left out everywhere: on the Products page, in the quote builder, in templates and in the totals bar. The figures are withheld from that person entirely, not just hidden on the screen.
@@ -78,18 +82,19 @@ When a quote is revised, the new version still belongs to the person who created
 
 ## Add a team member
 
-![Team Management card with the Add User button and the columns of the team table]({{ "/assets/images/screenshots/settings/team-and-roles/01-team-tab-add-user.png" | relative_url }})
-*Open Settings, Team and click Add User.*
-{: .qo-shot }
-
 1. Go to **QuoteOwl → Settings → Team**.
 2. Click **Add User**.
+
+   ![Settings on the Team tab with the Add User button marked]({{ "/assets/images/screenshots/settings/team-and-roles/02-add-user-button.png" | relative_url }}){: width="2720" height="1546" loading="lazy" }
+   *Open the Team tab, 1, and click Add User, 2.*
+   {: .qo-shot }
+
 3. In **Add Team Member**, choose the **Role**.
 4. Type at least three characters of the person's name or email in **Search WordPress Users** and click **Search**. Users who already have a QuoteOwl role are not listed.
 5. Click the person in the results. You see **User added to team**.
 
-![Add Team Member window with the role set to Rep and a user search box]({{ "/assets/images/screenshots/settings/team-and-roles/02-add-team-member-window.png" | relative_url }})
-*Choose a role, then search for the WordPress user.*
+![Add Team Member window over the Team tab with the role, search box and Search button numbered]({{ "/assets/images/screenshots/settings/team-and-roles/03-add-team-member-window.png" | relative_url }}){: width="2720" height="1546" loading="lazy" }
+*Choose a role, 1, type the person's name, 2, and click Search, 3. Then click their name in the results.*
 {: .qo-shot }
 
 A new Rep or Manager starts with all three permissions off.

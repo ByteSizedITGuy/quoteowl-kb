@@ -25,7 +25,15 @@ Before a client opens a quote you can look at the same page yourself. QuoteOwl g
 2. Save any changes. A preview shows the saved quote.
 3. Click **Preview**.
 
+![Edit Quote page with the Preview button in the header marked]({{ "/assets/images/screenshots/client-experience/previewing/01-preview-button.png" | relative_url }}){: width="2720" height="2068" loading="lazy" }
+*Preview is at the top of the quote and again in the bar at the foot.*
+{: .qo-shot }
+
 The client page opens with a banner under **Next Steps**: "Admin Preview Mode — acceptance controls are disabled". You can tick items, change quantities, pick options and pick terms to see how the totals respond, but you cannot confirm or accept.
+
+![Preview of the client page at Next Steps with the Admin Preview Mode banner and the faded Accept This Proposal button numbered]({{ "/assets/images/screenshots/client-experience/previewing/02-preview-banner.png" | relative_url }}){: width="2720" height="1700" loading="lazy" }
+*1 says you are in Preview. The accept button, 2, is switched off.*
+{: .qo-shot }
 
 What Preview shows depends on the quote:
 

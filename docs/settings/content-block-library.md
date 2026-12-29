@@ -20,15 +20,15 @@ A content block is a piece of written content you reuse across quotes: an execut
 
 QuoteOwl creates five starter blocks when it is installed: **Executive Summary**, **Our Approach**, **SLA Commitment**, **Why Choose Us** and **Next Steps**. They are ordinary blocks. Rewrite them in your own words, or delete the ones you do not want.
 
-![Content Blocks page listing Executive Summary, Our Approach, SLA Commitment, Why Choose Us and Next Steps]({{ "/assets/images/screenshots/settings/content-block-library/01-content-blocks-page.png" | relative_url }})
-*QuoteOwl starts you off with five blocks.*
-{: .qo-shot }
-
 ## Find a block
 
 Go to **QuoteOwl → Content Blocks**. Use **Search content blocks...** and the **All / Locked / Unlocked** filter.
 
 The table shows each block's **Name**, whether it is locked (**Lock**), how many quotes use it (**Usage**), and when it was created. A block whose heading is hidden from clients is marked **No heading on the quote**.
+
+![Content Blocks page with the search box, filter, + New Block button, Lock and Usage columns and an Edit link numbered]({{ "/assets/images/screenshots/settings/content-block-library/01-content-blocks-page.png" | relative_url }}){: width="2720" height="1525" loading="lazy" }
+*Search, 1, or filter, 2, your blocks, or add one, 3. 4 shows if a block is locked, 5 how often it is used, and 6 opens it.*
+{: .qo-shot }
 
 ## Create a block
 
@@ -39,8 +39,8 @@ The table shows each block's **Name**, whether it is locked (**Lock**), how many
 5. Write the **Body** (required). The toolbar gives you bold, italic, two heading sizes, links, bullet lists, numbered lists and block quotes. A link must start with `https://`.
 6. Click **Create Block**.
 
-![New Content Block window filled in for a block called Onboarding timeline]({{ "/assets/images/screenshots/settings/content-block-library/02-new-content-block-window.png" | relative_url }})
-*Name the block, write the heading and body your client reads, then create it.*
+![New Content Block window over the Content Blocks page with each field and the Create Block button numbered]({{ "/assets/images/screenshots/settings/content-block-library/02-new-content-block-window.png" | relative_url }}){: width="2720" height="1562" loading="lazy" }
+*Name the block, 1, give it a heading, 2, choose whether clients see that heading, 3, write the body, 4, then click Create Block, 5.*
 {: .qo-shot }
 
 ### Personalise with placeholders
@@ -70,16 +70,16 @@ Click **Edit** on the block's row, make your changes and click **Save Changes**.
 {: .important }
 Editing a library block does not rewrite quotes that have already been sent. A finalized quote keeps the wording, and the heading, it was finalized with. Draft quotes that use the block without their own edits pick up your change.
 
-![Edit Content Block window showing the Executive Summary text]({{ "/assets/images/screenshots/settings/content-block-library/03-edit-content-block-window.png" | relative_url }})
-*Edit the wording of any block. Placeholders fill themselves in on each quote.*
-{: .qo-shot }
-
 ## Lock a block
 
 Locking is for wording that must not be altered, such as an SLA or legal text.
 
 1. Open the block.
 2. Switch on **Lock block** and confirm **Lock this block?**
+
+![Edit Content Block window with a client name placeholder, the Unlocked switch and Save Changes numbered]({{ "/assets/images/screenshots/settings/content-block-library/03-edit-content-block-window.png" | relative_url }}){: width="2720" height="1904" loading="lazy" }
+*1 is a placeholder that fills itself in. Turn on the switch, 2, to lock the block, then click Save Changes, 3.*
+{: .qo-shot }
 
 | | Unlocked block | Locked block |
 |---|---|---|

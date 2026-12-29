@@ -12,6 +12,10 @@ Every accepted quote gets a procurement order: your to-do list for buying, recei
 
 Go to **Procurement**, under **Fulfilment** in the QuoteOwl menu. The page is headed **Procurement Orders**.
 
+![Procurement Orders page with the menu item, New order button and the Open, Complete and Archived tabs numbered]({{ "/assets/images/screenshots/after-acceptance/procurement-list/01-procurement-list.png" | relative_url }}){: width="2720" height="1525" loading="lazy" }
+*Procurement, 1, lists every order. New order is 2. The tabs show Open orders, 3, Complete ones, 4, and Archived ones, 5.*
+{: .qo-shot }
+
 ## Before you start
 
 You need the QuoteOwl **Admin** role. Managers and reps do not see **Procurement** or **Vendors**.
@@ -25,6 +29,10 @@ The number beside **Procurement** in the menu counts things that need attention.
 - "N sync errors": quotes with a failed push to Syncro. What is counted depends on your version. See [What counts as a sync error](#what-counts-as-a-sync-error).
 
 Items on orders that are complete, cancelled or archived are not counted. When there is nothing to do, the dashboard reads "Procurement: All clear".
+
+![Dashboard with the Procurement menu item and its badge, and the Procurement Actions Needed box, numbered]({{ "/assets/images/screenshots/after-acceptance/procurement-list/02-procurement-actions-needed.png" | relative_url }}){: width="2720" height="1635" loading="lazy" }
+*The number beside Procurement, 1, and the Procurement Actions Needed box, 2, count the same items.*
+{: .qo-shot }
 
 ### What counts as a sync error
 {% include beta.html since="1.22.58" %}

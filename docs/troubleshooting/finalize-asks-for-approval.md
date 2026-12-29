@@ -39,6 +39,11 @@ The margin and value rules look at the value of **every** line on the quote, inc
 
 1. Type why this pricing is right in **Reason for your approvers**. The field is required.
 2. Click **Submit for Approval**.
+
+   ![This quote needs internal approval window over a draft, with a reason box and Submit for Approval]({{ "/assets/images/screenshots/troubleshooting/finalize-asks-for-approval/01-approval-dialog.png" | relative_url }}){: width="2720" height="2176" loading="lazy" }
+   *1 says which rule was broken. Write your reason in 2, then click Submit for Approval, 3.*
+   {: .qo-shot }
+
 3. The quote's status becomes **Pending Approval** and it appears on the **Approvals** screen.
 4. Wait for the decision, or change the quote so it no longer breaks the rule (see "Withdraw" below).
 

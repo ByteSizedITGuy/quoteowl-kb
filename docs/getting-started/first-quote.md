@@ -23,8 +23,23 @@ For a first run, send the quote to yourself. Use a client record in Syncro whose
 ## 1. Create the quote
 
 1. Click **New Quote** in the QuoteOwl sidebar, or go to **Quotes** and click **Create Quote**.
+
+   ![Quotes page with New Quote and Quotes outlined in the left menu and the Create Quote button at the top right]({{ "/assets/images/screenshots/getting-started/first-quote/01-create-quote.png" | relative_url }}){: width="2720" height="2249" loading="lazy" }
+   *Start from New Quote, 1, or open Quotes, 2, and click Create Quote, 3.*
+   {: .qo-shot }
+
 2. On the **New Quote** screen, click **Start Blank**. (Later, you can pick a template here to start with its lines already filled in.)
+
+   ![New Quote page with the Start Blank card outlined]({{ "/assets/images/screenshots/getting-started/first-quote/02-start-blank.png" | relative_url }}){: width="2720" height="1500" loading="lazy" }
+   *Choose Start Blank for an empty quote.*
+   {: .qo-shot }
+
 3. Choose the client. Start typing in the search box (**Search clients by company, name, or email...**) and pick the company. If the company is in Syncro but not yet in QuoteOwl, it appears under **Found in Syncro** and you can bring it in from there.
+
+   ![New Quote page with a client search typed and the matching company outlined below it]({{ "/assets/images/screenshots/getting-started/first-quote/03-search-client.png" | relative_url }}){: width="2720" height="2070" loading="lazy" }
+   *Type part of the company name in 1, then pick the match, 2.*
+   {: .qo-shot }
+
 4. Enter a **Quote Title**, for example "Managed IT Services — Acme Dental". The client sees this title.
 5. Click **Create Quote**. The quote is saved as a **Draft**.
 

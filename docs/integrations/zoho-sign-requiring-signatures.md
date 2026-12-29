@@ -23,6 +23,10 @@ The switch **Enable ZohoSign e-signatures on accepted proposals**, under **Setti
 
 There is no separate "optional by default" setting.
 
+![ZohoSign E-Signature card on the Integrations tab with the box for signatures on accepted proposals marked]({{ "/assets/images/screenshots/integrations/zoho-sign-requiring-signatures/01-rule-for-every-quote.png" | relative_url }}){: width="2720" height="1612" loading="lazy" }
+*On the Integrations tab, 1, the box at 2 sets the rule for every quote.*
+{: .qo-shot }
+
 ## The exception for one quote
 
 1. Open the quote in the quote builder. It must be saved first.

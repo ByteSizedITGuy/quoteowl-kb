@@ -84,10 +84,13 @@ Do not document features that are switched off, unreleased or only planned.
 - In the article, after the steps it belongs to, with empty lines around it:
 
   ```
-  ![What the picture shows, for people who cannot see it]({{ "/assets/images/screenshots/settings/clients/01-find-a-client.png" | relative_url }})
+  ![What the picture shows, for people who cannot see it]({{ "/assets/images/screenshots/settings/clients/01-find-a-client.png" | relative_url }}){: width="2720" height="1700" loading="lazy" }
   *One sentence that says what to do or notice.*
   {: .qo-shot }
   ```
+
+  `width` and `height` are the file's own size: the page keeps the place free, so the text does not jump. `loading="lazy"` makes the browser fetch a picture only when the reader comes near it. Every picture has all three.
+- A picture between two steps of a list is indented like the text of the step (three spaces after `1. `, two after `- `), or the numbering starts again at 1.
 
 - Take pictures on a demo site with invented clients. Look at every picture at full size before it goes in: no real names, email or IP addresses, domains, Syncro subdomains, keys, quote links, file paths, server settings, or notices of other plugins. The rules under "What never goes in" count for pictures too.
 - The steps must make sense without the picture. When a screen changes, retake the picture or take it out.

@@ -33,6 +33,10 @@ If the client changes anything afterwards, such as a tick, a quantity, an option
 
 If confirming fails, the client sees "Unable to save your configuration. Please check your connection and try again." Ask them to reload the page and try again.
 
+![Next Steps on the client page with Confirm Configuration above a grey Accept This Proposal button]({{ "/assets/images/screenshots/troubleshooting/client-cannot-accept/01-confirm-configuration.png" | relative_url }}){: width="2720" height="1720" loading="lazy" }
+*The client clicks 1 first. Until then the reason shows in 2 and the Accept button, 3, stays off.*
+{: .qo-shot }
+
 ### Step 2: the agreement box is not ticked
 
 Above the Accept button is a checkbox: "I have reviewed and agree to accept this proposal." If you have set up terms and conditions, it reads "I have reviewed the Terms & Conditions and agree to accept this proposal." The Accept button works only when it is ticked.

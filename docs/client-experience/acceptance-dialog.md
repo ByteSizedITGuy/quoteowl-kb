@@ -24,6 +24,10 @@ The dialog is headed **Confirm Acceptance**. From top to bottom:
 8. The line "This acceptance is binding and cannot be undone."
 9. **Cancel** and **I Accept**. When you use Zoho Sign for the quote, the second button reads **Accept & Sign**.
 
+![Confirm Acceptance window over the quote with the summary, name, email, authority box and I Accept numbered 1 to 5]({{ "/assets/images/screenshots/client-experience/acceptance-dialog/01-acceptance-dialog.png" | relative_url }}){: width="2720" height="1726" loading="lazy" }
+*The client checks the total at 1, fills in 2 and 3, ticks 4, and only then does I Accept, 5, light up.*
+{: .qo-shot }
+
 ## Accepting
 
 1. The client types their full name.
@@ -68,6 +72,10 @@ You can add your own fields to the dialog under **Settings** → **Quotes** → 
 | Checkbox | A tick box with your label |
 
 A required checkbox must be ticked before the client can accept.
+
+![Settings page on the Quotes tab with the Acceptance Form Fields card and + Add Field marked]({{ "/assets/images/screenshots/client-experience/acceptance-dialog/02-acceptance-form-fields.png" | relative_url }}){: width="2720" height="2410" loading="lazy" }
+*Add your own questions with + Add Field, in the Acceptance Form Fields card on the Quotes tab.*
+{: .qo-shot }
 
 ## Terms and conditions
 

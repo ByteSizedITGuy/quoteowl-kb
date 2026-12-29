@@ -39,6 +39,10 @@ An Admin always has all three. A newly added Manager or Rep starts with all thre
 
 All changes are made by a QuoteOwl Admin under **Settings → Team**.
 
+![Team tab in Settings with the Add User button, the three permission columns and the remove button numbered]({{ "/assets/images/screenshots/troubleshooting/permission-problems/01-team-tab.png" | relative_url }}){: width="2720" height="1546" loading="lazy" }
+*On the Team tab, 1, 2 adds a person, 3, 4 and 5 set what each person can see and edit, and 6 removes their role.*
+{: .qo-shot }
+
 ### There is no QuoteOwl menu
 
 Your WordPress user has no QuoteOwl role. Being a WordPress Administrator does not give you one.

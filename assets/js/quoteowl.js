@@ -124,7 +124,9 @@
         note.textContent = text;
         big.alt = img.alt;
         // Pictures wider than 1600 are taken at twice the size, to be sharp.
-        var width = img.naturalWidth > 1600 ? img.naturalWidth / 2 : img.naturalWidth;
+        // The size comes from the article: a picture still loading has none.
+        var full = Number(img.getAttribute('width')) || img.naturalWidth;
+        var width = full > 1600 ? full / 2 : full;
         big.style.setProperty('--qo-actual', width + 'px');
         big.src = img.src;
         root.classList.add('qo-lightbox-open');

@@ -22,7 +22,7 @@ Go to **QuoteOwl → Clients**. Type in the search box to match the company name
 
 The table shows the **Company**, **Contact**, **Email**, **Phone** and the number of **Quotes** for each client. Click the arrow at the end of a row to open the client's details.
 
-![Clients page searched for billing, listing four sample companies]({{ "/assets/images/screenshots/settings/clients/01-find-a-client.png" | relative_url }})
+![Clients page searched for billing, listing four sample companies]({{ "/assets/images/screenshots/settings/clients/01-find-a-client.png" | relative_url }}){: width="860" height="390" loading="lazy" }
 *Search by company, contact or email.*
 {: .qo-shot }
 
@@ -35,7 +35,7 @@ The table shows the **Company**, **Contact**, **Email**, **Phone** and the numbe
    - click **Use this** beside the right match, to link the existing Syncro customer instead of making a second one. A close match is marked **Likely duplicate**; or
    - if nothing matches, click **Create in Syncro**. QuoteOwl creates the customer in Syncro and adds it here.
 
-![New client window that found Willow Creek Veterinary as a likely duplicate]({{ "/assets/images/screenshots/settings/clients/03-new-client-window.png" | relative_url }})
+![New client window that found Willow Creek Veterinary as a likely duplicate]({{ "/assets/images/screenshots/settings/clients/03-new-client-window.png" | relative_url }}){: width="636" height="585" loading="lazy" }
 *QuoteOwl looks for a match in Syncro first, so you don’t create a duplicate.*
 {: .qo-shot }
 

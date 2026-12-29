@@ -16,6 +16,10 @@ The order tracker has its own link, separate from the quote link. The client doe
 
 A tracker exists only for a quote where you switched on **Give the client an order tracker for this quote**.
 
+![Quote builder with the Order Tracker panel and its tick box marked]({{ "/assets/images/screenshots/client-experience/order-tracker/01-turn-on-the-tracker.png" | relative_url }}){: width="2720" height="1803" loading="lazy" }
+*The client gets a tracker only when this box is ticked on the quote.*
+{: .qo-shot }
+
 ## What the client sees
 
 From top to bottom:

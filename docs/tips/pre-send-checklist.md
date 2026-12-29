@@ -20,6 +20,10 @@ Work through it with the quote open in the builder and **Preview** open in anoth
 - **The Issue Date is the date of the offer.** See [Backdating the issue date]({{ "/docs/tips/backdating-the-issue-date/" | relative_url }}).
 - **The Expires date gives the client enough time.** After that day the link shows an expired notice with no prices.
 
+![Top of the quote builder with the client, Issue Date and Expires fields numbered]({{ "/assets/images/screenshots/tips/pre-send-checklist/01-client-and-dates.png" | relative_url }}){: width="2720" height="2068" loading="lazy" }
+*Check the client, 1, the issue date, 2, and the expiry date, 3, first.*
+{: .qo-shot }
+
 ## 2. The lines
 
 - **Prices are current.** If **Sync all from catalog** shows a count, review it. See [Keeping quote lines in step with your catalog]({{ "/docs/tips/keep-catalog-in-sync/" | relative_url }}).

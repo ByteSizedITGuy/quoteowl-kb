@@ -19,12 +19,26 @@ Clients live in Syncro. When you need to quote a company that is in neither syst
 ## Steps
 
 1. Click **New client**. The button is on the **Clients** page and in the quote builder's client search when nothing matches.
+
+   ![New Quote page with a client search that found no match and the New client link outlined]({{ "/assets/images/screenshots/integrations/syncro-create-customer/01-new-client-in-quote.png" | relative_url }}){: width="2720" height="2070" loading="lazy" }
+   *Search for the company in 1. When nothing matches, click New client, 2.*
+   {: .qo-shot }
+
 2. Type the **Company name**. It is required.
 3. Optional: fill in **Contact name**, **Email**, **Phone** and **Address**.
 4. Click **Search Syncro**.
 5. Read the results under **Existing Syncro customers**:
    - "No Syncro customers matched … Safe to create a new one." Go on to step 6.
    - A list of customers. One with a very similar name is tagged **Likely duplicate**. If the company is in the list, click **Use this** beside it. That links the existing customer and creates nothing new.
+
+   ![New client window with a clear search result and the Create in Syncro button available]({{ "/assets/images/screenshots/integrations/syncro-create-customer/03-search-syncro.png" | relative_url }}){: width="2720" height="2079" loading="lazy" }
+   *Type the company name, 1, and click 2. When 3 says it is safe, click Create in Syncro, 4.*
+   {: .qo-shot }
+
+   ![New client window listing an existing Syncro customer tagged Likely duplicate and Already in QuoteOwl]({{ "/assets/images/screenshots/integrations/syncro-create-customer/04-likely-duplicate.png" | relative_url }}){: width="2720" height="2079" loading="lazy" }
+   *1 lists what Syncro already has. 2 marks the same name. 3 means you can pick the client in the quote's search instead of creating it again.*
+   {: .qo-shot }
+
 6. If the company really is new, click **Create in Syncro**.
 
 The customer is created in Syncro, added to QuoteOwl and, in the quote builder, selected on your quote.

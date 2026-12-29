@@ -16,6 +16,10 @@ Create your blocks on the **Content Blocks** page. In the quote builder, the con
 
 QuoteOwl comes with starter blocks you can edit: an executive summary, your approach, a service level commitment, why choose us, and next steps.
 
+![Content Blocks page with the menu item and the list of five starter blocks numbered]({{ "/assets/images/screenshots/tips/content-blocks-and-placeholders/01-content-blocks-page.png" | relative_url }}){: width="2720" height="1640" loading="lazy" }
+*Open Content Blocks, 1, to write and edit your reusable blocks, 2.*
+{: .qo-shot }
+
 ## Use placeholders instead of typing names
 
 A placeholder is a code in double curly braces. When the quote is finalized, each one is replaced with the real value. When you edit a placed block's text on a quote, type two opening braces to pick from a list.

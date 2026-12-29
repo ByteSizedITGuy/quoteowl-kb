@@ -32,6 +32,10 @@ On the tracker, **Delivered** and **Setup Complete** are shown in green. **Arriv
 1. Go to **Procurement** and open the order.
 2. In the **Order Items** table, pick the new status in the item's **Status** column. It saves at once.
 
+![Order Items table with one item's Status menu and the Actual Delivery column numbered]({{ "/assets/images/screenshots/after-acceptance/item-statuses/01-change-item-status.png" | relative_url }}){: width="2720" height="1043" loading="lazy" }
+*Pick the new status here, 1. It saves at once. 2 is the Actual Delivery date.*
+{: .qo-shot }
+
 To change several items together, tick them, pick a status in the bar that appears and click **Apply**.
 
 ## The actual delivery date

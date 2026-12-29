@@ -31,6 +31,10 @@ No reminder is sent for an archived quote or for a version that has been replace
 
 Because reminders are off by default, switching them on is a decision about one client and one quote. Ask yourself whether an automatic email suits this relationship before you tick the box.
 
+![Follow-up Reminders panel on a sealed quote with its tick box and the three reminder boxes numbered]({{ "/assets/images/screenshots/tips/follow-up-reminders/01-reminders-on-a-quote.png" | relative_url }}){: width="2720" height="2521" loading="lazy" }
+*Tick 1 to turn reminders on for this quote, then untick any reminder in 2 that you do not need.*
+{: .qo-shot }
+
 ### Skip the reminder you replaced with a call
 
 If you phoned the client instead of waiting for the second reminder, untick the **2nd** reminder. The third still goes out on schedule. This is why the reminders are separate boxes rather than a count.

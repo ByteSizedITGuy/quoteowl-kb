@@ -13,10 +13,20 @@ A template is a saved starting point for a quote: a set of line items and notes.
 ## Create a template from a quote
 
 1. Open a quote that has the line items you want.
+
+   ![The quote builder with the Save as Template button marked at the top and in the bottom bar]({{ "/assets/images/screenshots/quotes/templates/01-save-as-template-button.png" | relative_url }}){: width="2720" height="2079" loading="lazy" }
+   *Save as Template is at the top of the builder and in the bar at the bottom.*
+   {: .qo-shot }
+
 2. Click **Save as Template** in the action bar.
 3. Type a **Template Name**, for example "Standard MSP Bundle". If a template with that name already exists you are told, and you can still save.
 4. Optionally add a **Description** and **Template Notes**.
 5. Review the list of line items. Click the remove button beside any you do not want in the template.
+
+   ![The Save as Template window over the builder with its fields, line list and save button numbered]({{ "/assets/images/screenshots/quotes/templates/02-save-as-template-window.png" | relative_url }}){: width="2720" height="2079" loading="lazy" }
+   *1 is Template Name, 2 is Description, 3 is Template Notes, 4 removes a line you don't want and 5 is Save Template.*
+   {: .qo-shot }
+
 6. Click **Save Template**.
 
 Nothing about the client is saved in the template. The original quote is not changed.
@@ -29,10 +39,19 @@ Nothing about the client is saved in the template. The original quote is not cha
 4. Under **Line Items**, use **+ Add Product** and **+ Custom Item** to build the list. Set each line's type, quantity and price.
 5. Click **Save Template**.
 
+![The Create Template screen with its name, notes, line item buttons and save button numbered]({{ "/assets/images/screenshots/quotes/templates/03-create-from-scratch.png" | relative_url }}){: width="2720" height="2454" loading="lazy" }
+*1 is Name, 2 is Description, 3 is Notes, 4 is + Add Product, 5 is + Custom Item and 6 is Save Template.*
+{: .qo-shot }
+
 ## Start a quote from a template
 
 1. Go to **Quotes** and click **Create Quote**.
 2. On the **New Quote** screen, click the template. Each one shows its description and how many items it holds. (**Start Blank** gives you an empty quote.)
+
+   ![The New Quote screen with a template card marked beside Start Blank]({{ "/assets/images/screenshots/quotes/templates/04-choose-template.png" | relative_url }}){: width="2720" height="1500" loading="lazy" }
+   *1 starts an empty quote. 2 is a template: click it to start with its lines.*
+   {: .qo-shot }
+
 3. Choose the client and type a title.
 4. Click **Create Quote**.
 

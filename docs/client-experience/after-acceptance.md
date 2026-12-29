@@ -32,6 +32,10 @@ In the side panel and on the phone's bottom bar, the Accept button is replaced b
 
 You set the confirmation heading, message, button and contact details under **Settings** → **Quotes** → **Confirmation Page**.
 
+![Settings page on the Quotes tab with the Confirmation Page card marked]({{ "/assets/images/screenshots/client-experience/after-acceptance/02-confirmation-page-settings.png" | relative_url }}){: width="2720" height="2031" loading="lazy" }
+*On the Quotes tab, 1, the boxes at 2 hold the heading, message and button your client sees after accepting.*
+{: .qo-shot }
+
 ## The record of what was agreed
 
 **View Proposal Details** opens the quote as the client accepted it:

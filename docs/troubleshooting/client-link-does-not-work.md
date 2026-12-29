@@ -12,6 +12,10 @@ description: Match what your client sees when they open a quote link to its caus
 
 Your client opens the quote link and gets something other than the quote: a "Proposal Unavailable" page, a password prompt, or your website's own "Page Not Found".
 
+![Client page that says Proposal Unavailable]({{ "/assets/images/screenshots/troubleshooting/client-link-does-not-work/01-proposal-unavailable.png" | relative_url }}){: width="2720" height="1287" loading="lazy" }
+*This is what a client sees when the quote is archived or the link is incomplete.*
+{: .qo-shot }
+
 ## Start here
 
 Ask the client what the page says, then find the quote on your **Quotes** list (check the **Archived** tab too) and look at its status. The table points you to the right section.

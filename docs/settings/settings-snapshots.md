@@ -33,8 +33,8 @@ Credentials are deliberately left out of snapshots. Restoring a snapshot does no
 1. Go to **QuoteOwl → Settings → System**.
 2. In the **Settings Snapshots** card, click **Take Snapshot**.
 
-![Settings Snapshots card with one snapshot, Restore and Delete buttons, and Take Snapshot]({{ "/assets/images/screenshots/settings/settings-snapshots/01-settings-snapshots-card.png" | relative_url }})
-*Take a snapshot before you change settings, and restore it if you need to.*
+![Settings Snapshots card on the System tab with the take, restore and delete buttons numbered]({{ "/assets/images/screenshots/settings/settings-snapshots/01-snapshots-card.png" | relative_url }}){: width="2720" height="1619" loading="lazy" }
+*On the System tab, 1, click 2 before you change settings. 3 brings a snapshot back and 4 deletes it.*
 {: .qo-shot }
 
 You see **Settings snapshot taken at** followed by the date and time. The snapshot is added to the list.
@@ -43,6 +43,11 @@ You see **Settings snapshot taken at** followed by the date and time. The snapsh
 
 1. In the list, find the snapshot by its date and click **Restore**.
 2. Read the question: **Restore settings from (date)? Current settings will be overwritten.**
+
+   ![Yellow question on the System tab asking whether to restore settings from a dated snapshot, with the date and Restore numbered]({{ "/assets/images/screenshots/settings/settings-snapshots/02-restore-prompt.png" | relative_url }}){: width="2720" height="1801" loading="lazy" }
+   *Check the date, 1, before you click Restore, 2. Your current settings are overwritten.*
+   {: .qo-shot }
+
 3. Click **Restore**. You see **Settings restored from snapshot.**
 4. Reload the page to see the restored values.
 

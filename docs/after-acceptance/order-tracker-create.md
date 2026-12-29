@@ -22,6 +22,10 @@ A tracker is created in one of two ways: automatically when the client accepts a
 2. Find the **Order Tracker** box, below the follow-up reminders.
 3. Tick **Give the client an order tracker for this quote**. It saves at once.
 
+![Quote builder with the tick box in the Order Tracker section outlined]({{ "/assets/images/screenshots/after-acceptance/order-tracker-create/01-order-tracker-box.png" | relative_url }}){: width="2720" height="1803" loading="lazy" }
+*Tick this box, in the Order Tracker card below the follow-up reminders. It saves at once.*
+{: .qo-shot }
+
 You can change this at any time, including after the quote was sent or accepted.
 
 What the switch does depends on where the quote is:

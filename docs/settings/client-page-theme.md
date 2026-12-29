@@ -27,8 +27,8 @@ You have the QuoteOwl **Admin** role.
 
 3. Click **Save**. You see **Saved.**
 
-![Client page theme card with Light, Dark and Match the client’s device]({{ "/assets/images/screenshots/settings/client-page-theme/01-client-page-theme-card.png" | relative_url }})
-*Pick light, dark or match the device.*
+![Client page theme card on the General tab with the three theme choices and Save button numbered]({{ "/assets/images/screenshots/settings/client-page-theme/01-default-theme.png" | relative_url }}){: width="2720" height="2143" loading="lazy" }
+*1 is the General tab. 2 sets the theme clients see first: light, dark or their own device's setting. 3 saves it.*
 {: .qo-shot }
 
 The setting takes effect immediately on every client page, including quotes already sent.
@@ -38,6 +38,14 @@ The setting takes effect immediately on every client page, including quotes alre
 - The page opens in the theme you chose.
 - A button on the page lets the client switch between light and dark. Their choice is remembered on that device and wins over your default the next time they open one of your pages.
 - Printed pages and PDFs are always light.
+
+![Client quote page in light mode with the Dark mode button marked]({{ "/assets/images/screenshots/settings/client-page-theme/02-light-page.png" | relative_url }}){: width="2720" height="1967" loading="lazy" }
+*The quote page in light mode. The client can switch with this button.*
+{: .qo-shot }
+
+![The same client quote page in dark mode with the Light mode button marked]({{ "/assets/images/screenshots/settings/client-page-theme/03-dark-page.png" | relative_url }}){: width="2720" height="1967" loading="lazy" }
+*The same page in dark mode.*
+{: .qo-shot }
 
 ## Your logo in dark mode
 

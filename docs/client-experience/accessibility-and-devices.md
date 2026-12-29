@@ -26,6 +26,10 @@ The **Financials breakdown** window is opened from the side panel, so it is avai
 
 The quote page uses the fonts already on the client's device.
 
+![Client quote page at phone width with the section buttons and the bottom bar marked]({{ "/assets/images/screenshots/client-experience/accessibility-and-devices/01-phone-layout.png" | relative_url }}){: width="2720" height="2250" loading="lazy" }
+*On a phone the page is one column. 1 jumps between sections, 2 keeps the total and Accept Proposal in view.*
+{: .qo-shot }
+
 ## Keyboard
 
 Everything a client can do with a mouse can be done with a keyboard:
@@ -34,6 +38,10 @@ Everything a client can do with a mouse can be done with a keyboard:
 - Checkboxes and the optional-section switch work with **Space**. Buttons work with **Space** or **Enter**.
 - Term cards and Single-Select item cards can be chosen with **Enter** or **Space**.
 - **Escape** closes the acceptance dialog and the other pop-up windows on the page.
+
+![Client quote page with the keyboard focus outline around one option and the Selected label on another, numbered 1 and 2]({{ "/assets/images/screenshots/client-experience/accessibility-and-devices/02-keyboard-focus.png" | relative_url }}){: width="2720" height="1535" loading="lazy" }
+*1 is the dark outline around the item the keyboard is on. 2 shows the item that is still selected.*
+{: .qo-shot }
 
 ### Focus in the acceptance dialog
 {% include beta.html since="1.22.56" %}

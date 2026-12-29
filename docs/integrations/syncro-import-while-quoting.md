@@ -42,6 +42,10 @@ The product is saved to your catalog exactly as a sync would save it, with Syncr
 - Up to 10 matches are listed. Type more of the name to narrow them.
 - Importing the same record twice does not create a duplicate.
 
+![New Quote page with a client search that found no match in QuoteOwl or Syncro and the New client link below it]({{ "/assets/images/screenshots/integrations/syncro-import-while-quoting/03-no-match-new-client.png" | relative_url }}){: width="2720" height="2070" loading="lazy" }
+*If the company is not in Syncro either, 1, create it with New client, 2.*
+{: .qo-shot }
+
 ## If the Syncro check does not appear
 
 | What you see | Meaning |

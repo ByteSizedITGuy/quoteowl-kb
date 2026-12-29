@@ -21,6 +21,10 @@ The **System Health** row on the dashboard has a **Syncro** pill. Hover over it 
 | **Error** | The last sync failed, or the stored token can no longer be read. The hover text says which. |
 | **Disconnected** | A token is saved but no sync has completed yet. Run a sync. |
 
+![Dashboard with Syncro: Connected outlined in the System Health row]({{ "/assets/images/screenshots/integrations/syncro-connection-health/01-syncro-pill.png" | relative_url }}){: width="2720" height="1635" loading="lazy" }
+*The Syncro indicator in the System Health row shows the state of the connection.*
+{: .qo-shot }
+
 ## When the connection is paused
 
 After repeated failed requests to Syncro in a row, QuoteOwl stops sending requests for a short while. This keeps your site from slowing down while Syncro is unreachable.
@@ -56,6 +60,10 @@ You need the QuoteOwl **Admin** role.
 1. Go to **Settings** and open the **Integrations** tab.
 2. Find **Circuit Breaker Status**.
 
+![Integrations tab with the Circuit Breaker Status card showing Normal and 0 consecutive failures]({{ "/assets/images/screenshots/integrations/syncro-connection-health/02-circuit-breaker-status.png" | relative_url }}){: width="2720" height="1637" loading="lazy" }
+*On the Integrations tab, 1, Normal, 2, means Syncro is answering. 3 counts failed calls in a row.*
+{: .qo-shot }
+
 | State | Meaning |
 |---|---|
 | **Normal** | Requests are going through. "Consecutive failures" shows how many requests in a row have failed. |
@@ -63,10 +71,6 @@ You need the QuoteOwl **Admin** role.
 | **Testing** | The pause has ended and QuoteOwl is waiting to try one request. |
 
 **Recent State Changes** lists the last changes and what caused each one.
-
-![Circuit Breaker Status card showing Normal and 0 consecutive failures]({{ "/assets/images/screenshots/integrations/syncro-connection-health/01-circuit-breaker-status.png" | relative_url }})
-*Normal means Syncro is answering.*
-{: .qo-shot }
 
 ## Reset it
 

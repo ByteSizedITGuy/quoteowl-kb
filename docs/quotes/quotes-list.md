@@ -24,6 +24,10 @@ You see your own quotes. If your QuoteOwl user is allowed to view all quotes, yo
 | **Accepted** | Quotes the client accepted. |
 | **Archived** | Quotes you archived, whatever their status. |
 
+![The Quotes screen with its tabs, status chips, date range, search box and create buttons numbered]({{ "/assets/images/screenshots/quotes/quotes-list/01-quotes-list.png" | relative_url }}){: width="2720" height="1822" loading="lazy" }
+*1 switches between open, accepted and archived quotes, 2 filters by status, 3 by issue date, 4 searches, 5 and 6 create a quote.*
+{: .qo-shot }
+
 ## Filter and search
 
 - **Status chips.** On **Active** the chips are **All**, **Draft**, **Pending**, **Sent** and **Viewed**. On **Archived** you also get **Accepted** and **Expired**. You can switch on more than one chip at a time; **All** clears them. **Active** has no **Expired** chip: expired quotes that are not archived show under **All**. The **Accepted** tab has no chips.
@@ -31,6 +35,10 @@ You see your own quotes. If your QuoteOwl user is allowed to view all quotes, yo
 - **Search.** Type part of the quote title or the client's name.
 
 The list shows 25 quotes per page. Use **Previous** and **Next** under the table.
+
+![The Quotes screen filtered to Sent and searched for cedar, showing only matching quotes]({{ "/assets/images/screenshots/quotes/quotes-list/02-filter-and-search.png" | relative_url }}){: width="2720" height="1495" loading="lazy" }
+*Combine a status, 1, with a search, 2, to narrow the list.*
+{: .qo-shot }
 
 ### Search by reseller name
 
@@ -77,10 +85,19 @@ The icons at the end of a row depend on the quote's status. Hover over an icon t
 | **Restore** | Archived tab | Returns the quote to the active list. |
 | **Restore & Revise** | Archived tab; Sent, Viewed or Expired quotes | Restores the quote and starts a new version in one step. |
 
+![The Quotes screen with the five action icons on a sent quote's row numbered]({{ "/assets/images/screenshots/quotes/quotes-list/04-row-actions.png" | relative_url }}){: width="2720" height="1799" loading="lazy" }
+*1 copies the client link, 2 downloads the PDF, 3 starts a new version, 4 archives the quote, 5 expires it.*
+{: .qo-shot }
+
 ## Archive or restore several quotes at once
 
 1. Tick the checkbox on each quote, or the checkbox in the table header to select the whole page.
 2. Click **Archive Selected** (or **Restore Selected** on the **Archived** tab).
+
+   ![The Quotes screen with two quotes ticked and the Archive Selected button showing above the list]({{ "/assets/images/screenshots/quotes/quotes-list/05-archive-selected.png" | relative_url }}){: width="2720" height="1937" loading="lazy" }
+   *1 tick the quotes, 2 archive them all, 3 clear the ticks.*
+   {: .qo-shot }
+
 3. Confirm.
 
 **Clear** removes the selection without changing anything.

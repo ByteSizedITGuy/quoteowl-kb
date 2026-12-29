@@ -24,11 +24,19 @@ Check these before you install. QuoteOwl tests the server requirements itself wh
 
 If you do not know your PHP or database version, ask your hosting provider, or look at **Tools → Site Health → Info** in WordPress.
 
+![WordPress Site Health page, Info tab, with the PHP version and database server version numbered]({{ "/assets/images/screenshots/getting-started/requirements/01-site-health-info.png" | relative_url }}){: width="2720" height="2196" loading="lazy" }
+*On the Info tab, 1, open Server to see your PHP version, 2, and Database to see its server version, 3.*
+{: .qo-shot }
+
 {: .important }
 HTTPS is not optional. Client links and the order tracker only open over a secure connection, because the client reads prices and enters their name and email address there. A site without a certificate cannot show quotes to clients. Most hosts offer a free certificate.
 
 {: .important }
 With permalinks set to **Plain**, client links do not work. Set them under **Settings → Permalinks** in WordPress before you send your first quote.
+
+![WordPress Permalink Settings page with Post name selected, and the Plain and Post name choices numbered]({{ "/assets/images/screenshots/getting-started/requirements/02-permalinks-not-plain.png" | relative_url }}){: width="2720" height="1576" loading="lazy" }
+*Any choice works except Plain, 1. Post name, 2, is a common one.*
+{: .qo-shot }
 
 ## Email that actually arrives
 

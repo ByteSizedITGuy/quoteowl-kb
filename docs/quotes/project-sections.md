@@ -14,12 +14,22 @@ A project section presents a phased plan: an overview, then ordered phases, each
 
 1. Click **+ Project** next to the **Line Items** heading.
 2. Type a **Title**, for example "Microsoft 365 Migration", and click **Add Project**.
+
+   ![The new project form in the builder with the + Project button, title box and Add Project button numbered]({{ "/assets/images/screenshots/quotes/project-sections/01-add-project.png" | relative_url }}){: width="2720" height="1720" loading="lazy" }
+   *1 is + Project, 2 is the title, 3 is Add Project.*
+   {: .qo-shot }
+
 3. In the project block, write the **Overview**. This is the introduction the client reads above the phases.
 4. Save the quote if it is brand new. Until then the phase button reads **Save quote to add phases**.
 5. Click **+ Add Phase** for each phase. For each phase:
    - Type the phase title, for example "Phase 1: Discovery".
    - Write the **Scope**.
    - Add the phase's deliverables with the buttons at the foot of the phase. Deliverables are ordinary line items.
+
+   ![A project in the builder with its badge, total, overview, first phase and + Add Phase button numbered]({{ "/assets/images/screenshots/quotes/project-sections/02-project-block.png" | relative_url }}){: width="2720" height="2698" loading="lazy" }
+   *1 is the Project badge, 2 the project total, 3 the overview, 4 a phase title, 5 moves the phase up or down, 6 its scope, 7 + Add Phase.*
+   {: .qo-shot }
+
 6. Use **Move phase up** and **Move phase down** to put the phases in order.
 
 The project's header shows a **Project** badge and the **Project total**.
@@ -27,6 +37,10 @@ The project's header shows a **Project** badge and the **Project total**.
 ## Choose the pricing model
 
 Switch between **Fixed Price** and **Time & Materials** at the top of the project. The switch asks you to confirm. Nothing is lost when you switch: your deliverables and your rates and hours are both kept, and only the way phase totals are worked out changes.
+
+![A time and materials project with the pricing choice, total options, rate, hours and phase total numbered]({{ "/assets/images/screenshots/quotes/project-sections/03-project-pricing.png" | relative_url }}){: width="2720" height="2194" loading="lazy" }
+*1 chooses Fixed Price or Time & Materials, 2 is Include in quote grand total, 3 lets the client opt out, 4 is the phase's rate and hours, 5 is its total.*
+{: .qo-shot }
 
 ### Fixed Price
 
@@ -69,6 +83,10 @@ Tick **Client can opt out of this whole project** to give the client one switch 
 - A timeline of the phases, in order, each with its scope, deliverables and phase total.
 - The project total, either inside the quote's total or as its own **Project Total**.
 - On the PDF, a project that is priced separately is printed in its own table with a "Project Total (priced separately)" row.
+
+![The client's quote page with a project overview, three phases on a timeline and the Project Total numbered]({{ "/assets/images/screenshots/quotes/project-sections/04-client-view.png" | relative_url }}){: width="2720" height="1900" loading="lazy" }
+*1 is the overview, 2 the phases in order, 3 the project total.*
+{: .qo-shot }
 
 ## Limits
 

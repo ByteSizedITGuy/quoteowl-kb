@@ -10,14 +10,18 @@ description: Read the System Health row and the other status panels on the Quote
 
 The QuoteOwl **Dashboard** tells you at a glance whether the things QuoteOwl depends on are working: Syncro, your server, and email. This article explains each indicator and what to do when one is not green.
 
+![QuoteOwl Dashboard with the procurement box, health row, sales figures and quote lists numbered]({{ "/assets/images/screenshots/settings/dashboard-health/01-dashboard-overview.png" | relative_url }}){: width="2720" height="2880" loading="lazy" }
+*The Dashboard shows procurement, 1, system health, 2, and your sales figures, 3. Recent and accepted quotes, 4, are at the bottom.*
+{: .qo-shot }
+
 ## The System Health row
 
 Near the top of the **Dashboard** is a row headed **System Health** with four indicators. Hover over an indicator for more detail. Click the refresh button at the end of the row to check again.
 
 The row is for Admins. A Manager or Rep sees **Health check failed** in its place, because only an Admin may read this information.
 
-![System Health row with Syncro connected, environment compatible, email not yet used and a mail transport warning]({{ "/assets/images/screenshots/settings/dashboard-health/01-system-health-row.png" | relative_url }})
-*The System Health row shows at a glance what needs attention.*
+![Dashboard with the four System Health indicators and the refresh button numbered]({{ "/assets/images/screenshots/settings/dashboard-health/01-system-health-row.png" | relative_url }}){: width="2720" height="1635" loading="lazy" }
+*1 is Syncro, 2 your site, 3 email and 4 how mail is sent. Point at one for more detail, or click 5 to refresh.*
 {: .qo-shot }
 
 ### Syncro
@@ -92,17 +96,9 @@ The figures are available to Admins and Managers. A Manager without the **View A
 
 **Quotes Sent** shows this month's count, with the all-time count beneath it.
 
-![Tiles for quotes sent, viewed and accepted, win rate, average time to accept and hot leads]({{ "/assets/images/screenshots/settings/dashboard-health/02-sales-figures.png" | relative_url }})
-*Six tiles sum up your quoting.*
-{: .qo-shot }
-
 ## Recent Quotes and Recently Accepted
 
 Two lists of your latest quotes, each with a link to the full **Quotes** list.
-
-![Recent Quotes card with one sent quote above an empty Recently Accepted card]({{ "/assets/images/screenshots/settings/dashboard-health/03-recent-quotes.png" | relative_url }})
-*Your latest quotes, one click away.*
-{: .qo-shot }
 
 ## Customer & Product Sync
 
@@ -132,6 +128,10 @@ See the state under **Settings → Integrations → Circuit Breaker Status**:
 **Recent State Changes** lists what happened and why.
 
 To end a pause early, for example after you have replaced an expired API key, click **Force Close Circuit** and confirm. Do this only once you have fixed the cause; otherwise the pause simply starts again.
+
+![Circuit Breaker Status card on the Integrations tab with the Normal state outlined]({{ "/assets/images/screenshots/settings/dashboard-health/05-circuit-breaker.png" | relative_url }}){: width="2720" height="1637" loading="lazy" }
+*This line shows whether calls to Syncro are running. Normal means they are.*
+{: .qo-shot }
 
 ### Pushes that failed during a pause
 {% include beta.html since="1.22.58" %}
