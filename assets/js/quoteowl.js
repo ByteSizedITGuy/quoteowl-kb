@@ -45,7 +45,99 @@
   }
   window.qoAnnounce = announce;
 
+  // Article pictures open larger. The dialog element brings Escape, the focus
+  // trap and the return of the focus to the picture. Without script, or in a
+  // browser without dialogs, the link opens the picture itself.
+  function pictures() {
+    var shots = document.querySelectorAll('.qo-shot img');
+    if (!shots.length) { return; }
+    var dialog = null;
+    var big, note, zoom;
+
+    function setActual(actual) {
+      dialog.classList.toggle('qo-lightbox-actual', actual);
+      zoom.textContent = actual ? 'Fit to screen' : 'Full size';
+      zoom.setAttribute('aria-pressed', actual ? 'true' : 'false');
+    }
+
+    function button(text, className, onClick) {
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.className = className;
+      b.textContent = text;
+      b.addEventListener('click', onClick);
+      return b;
+    }
+
+    function build() {
+      dialog = document.createElement('dialog');
+      dialog.className = 'qo-lightbox';
+      dialog.setAttribute('aria-labelledby', 'qo-lightbox-caption');
+      var bar = document.createElement('div');
+      bar.className = 'qo-lightbox-bar';
+      note = document.createElement('p');
+      note.id = 'qo-lightbox-caption';
+      zoom = button('Full size', 'qo-lightbox-button', function () {
+        setActual(!dialog.classList.contains('qo-lightbox-actual'));
+      });
+      var close = button('Close', 'qo-lightbox-button', function () { dialog.close(); });
+      close.autofocus = true;
+      bar.appendChild(note);
+      bar.appendChild(zoom);
+      bar.appendChild(close);
+      var stage = document.createElement('div');
+      stage.className = 'qo-lightbox-stage';
+      stage.tabIndex = 0;
+      stage.setAttribute('role', 'group');
+      stage.setAttribute('aria-label', 'Picture');
+      big = document.createElement('img');
+      stage.appendChild(big);
+      dialog.appendChild(bar);
+      dialog.appendChild(stage);
+      // A press beside the picture closes it; a press on it does not.
+      dialog.addEventListener('click', function (event) {
+        if (event.target === dialog || event.target === stage) { dialog.close(); }
+      });
+      dialog.addEventListener('close', function () {
+        root.classList.remove('qo-lightbox-open');
+        big.removeAttribute('src');
+      });
+      document.body.appendChild(dialog);
+    }
+
+    Array.prototype.forEach.call(shots, function (img) {
+      var caption = img.parentNode.querySelector('em');
+      var text = caption ? caption.textContent : img.alt;
+      var link = document.createElement('a');
+      link.href = img.src;
+      link.className = 'qo-shot-link';
+      link.setAttribute('aria-label', 'Open a larger picture: ' + text);
+      img.parentNode.insertBefore(link, img);
+      link.appendChild(img);
+      if (typeof window.HTMLDialogElement !== 'function') { return; }
+      link.setAttribute('aria-haspopup', 'dialog');
+      link.addEventListener('click', function (event) {
+        // A new tab or window stays possible.
+        if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) { return; }
+        event.preventDefault();
+        if (!dialog) { build(); }
+        note.textContent = text;
+        big.alt = img.alt;
+        // Pictures wider than 1600 are taken at twice the size, to be sharp.
+        var width = img.naturalWidth > 1600 ? img.naturalWidth / 2 : img.naturalWidth;
+        big.style.setProperty('--qo-actual', width + 'px');
+        big.src = img.src;
+        root.classList.add('qo-lightbox-open');
+        dialog.showModal();
+        // On a phone, fitting the screen would show it no larger than before.
+        setActual(window.innerWidth < 640 && width > window.innerWidth);
+      });
+    });
+  }
+
   function ready() {
+    pictures();
+
     statusEl = document.createElement('div');
     statusEl.id = 'qo-status';
     statusEl.className = 'qo-sr-only';

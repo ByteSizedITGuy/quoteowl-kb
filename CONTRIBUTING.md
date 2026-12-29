@@ -79,7 +79,8 @@ Do not document features that are switched off, unreleased or only planned.
 
 ## Screenshots
 
-- File: `assets/images/screenshots/<section>/<article>/<NN-what-it-shows>.png`, lowercase, at most 1360 px wide and 300 KB, cropped to the part the step describes. No metadata in the file.
+- **Show where things are.** The whole QuoteOwl screen, with its menu and page title, and the option marked with an outline. Not a cut-out of one field: a reader must see where to go. A window that covers the screen is shown with the screen behind it.
+- File: `assets/images/screenshots/<section>/<article>/<NN-what-it-shows>.png`, lowercase. Take it at 1360 px window width and twice the sharpness, so the file is 2720 px wide, at most 600 KB. One size only: the article shows it smaller, and a click opens it large. No metadata in the file.
 - In the article, after the steps it belongs to, with empty lines around it:
 
   ```
