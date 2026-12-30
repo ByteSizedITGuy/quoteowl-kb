@@ -82,6 +82,20 @@ Each section with reseller lines shows a band with:
 
 If the reseller would lose money on a line or a section, because the customer's price has been discounted below the reseller's buy price, the figure turns red with a warning. Lower the reseller's price on the line if that is not intended.
 
+### Your margin in the totals bar
+
+From stable version 1.22.67 and beta version 1.22.68, the totals bar of a reseller quote shows **Reseller pays**, and your profit and margin are worked out from that figure. The margin is labelled **Your margin on the reseller price**. The customer's totals beside it are unchanged. As on any quote, cost, profit and margin show only to users who can see cost.
+
+- After you change the reseller or a list price, the bar reads **worked out when the quote is saved** until the quote has been saved.
+- If a line the reseller earns on has no reseller price, the bar says **No reseller price on** with the line's name, or the number of lines, and your margin reads **not known yet**. Type a price in that line's reseller price field.
+- **Below N% floor** appears when your margin on the reseller price is under your margin floor.
+
+In earlier versions the bar used the end customer's price, so it could show a higher margin than you really make on a reseller quote.
+
+### Approval on a reseller quote
+
+The internal approval check uses the same figure: your margin on what the reseller pays, for the quote as it is offered. A line the reseller earns on (**Earns** ticked) that has no reseller price also asks for approval, shown as **Reseller Price Missing**. This counts for every such line the client could choose, optional ones included, because Syncro bills nothing for the quote when the client accepts such a line and you would have to bill the reseller by hand. See [Approvals]({{ "/docs/quotes/approvals/" | relative_url }}).
+
 ## Time-and-materials projects
 
 On a time-and-materials phase, a reseller quote adds **Reseller rate ($/hr)**: what the reseller pays you per hour. Leave it empty to pass the customer's rate through, so the reseller earns nothing on that phase.

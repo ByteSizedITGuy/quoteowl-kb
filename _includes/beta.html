@@ -5,5 +5,5 @@
 {%- endcomment -%}
 <div class="qo-beta" role="note" data-beta-since="{{ include.since }}">
   <span class="qo-beta-tag">Beta</span>
-  <span class="qo-beta-text">{{ include.text | default: "This feature is in the beta release channel and may change before it reaches the stable release." }}{% if include.since %} Available from version {{ include.since }}.{% endif %}</span>
+  <span class="qo-beta-text">{{ include.text | default: "This feature is in the beta release channel and may change before it reaches the stable release." }}{% if include.since %} Available on the beta channel from version {{ include.since }}{% if site.quoteowl.product_version_stable %}; the stable release {{ site.quoteowl.product_version_stable }} does not have it{% endif %}.{% endif %}</span>
 </div>

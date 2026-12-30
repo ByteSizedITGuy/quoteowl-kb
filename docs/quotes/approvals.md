@@ -19,6 +19,9 @@ QuoteOwl checks the quote against your pricing rules when you click **Finalize &
 | **Margin Floor** | Its overall margin is below your margin floor. |
 | **Max Discount** | A line is discounted more than its category allows. |
 | **Approval Value Threshold** | Its total is above the amount that needs approval. |
+| **Reseller Price Missing** | On a [reseller quote]({{ "/docs/quotes/reseller-quotes/" | relative_url }}), a line the reseller earns on has no reseller price. From stable version 1.22.67 and beta version 1.22.68. |
+
+On a reseller quote, from stable version 1.22.67 and beta version 1.22.68, the margin floor is checked against what the reseller pays you, not the end customer's price. Some reseller quotes that went straight through before now ask for approval.
 
 These rules are your own. An administrator sets them under **Settings**, with optional overrides for each product category. See [Settings and administration]({{ "/docs/settings/" | relative_url }}).
 
@@ -77,7 +80,7 @@ To change the quote, click **Withdraw** in the banner. The quote returns to **Dr
 
 Approvers see **Approvals** in the QuoteOwl menu, with a count of quotes waiting.
 
-Each quote in the **Approval Queue** shows its title, client, the rep, the total, why it needs approval (**Margin Floor**, **Value Exceeded**, **Max Discount**), and the **Rep's justification**. Approvers who can see cost also see the margin.
+Each quote in the **Approval Queue** shows its title, client, the rep, the total, why it needs approval (**Margin Floor**, **Value Exceeded**, **Max Discount**, **Reseller Price Missing**), and the **Rep's justification**. Approvers who can see cost also see the margin.
 
 ### Approve
 

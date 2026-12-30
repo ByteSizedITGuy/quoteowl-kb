@@ -20,7 +20,7 @@ You need the QuoteOwl **Admin** role.
 
 When a client accepts a quote, QuoteOwl creates one procurement order for it. There is no setting to switch this off, and a quote never gets a second order.
 
-Each line the client accepted becomes one item, with its name, its quantity as written on the quote and its billing type. A quantity the client changed on the quote page is not carried over. These lines are left out:
+Each line the client accepted becomes one item, with its name, the quantity the client accepted and its billing type. If the client changed a quantity on the quote page before accepting, the order carries the changed quantity, the same one that is billed. (Orders created by an earlier version took the quantity written on the quote. They are not corrected, so compare such an order with the accepted quote.) These lines are left out:
 
 - Anything the client declined: an optional item they did not tick, an option they did not choose, and every line of an optional section they left out.
 - Credit lines.

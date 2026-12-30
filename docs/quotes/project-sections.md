@@ -64,6 +64,16 @@ Example: a phase at $150.00 an hour for 12 hours has a phase total of **$1,800.0
 {: .note }
 If a time-and-materials phase has no rate and hours, the client is charged the sum of its deliverables instead. The builder tells you which rule each phase is using.
 
+### How rates and hours are saved
+
+From stable version 1.22.67 and beta version 1.22.68, a phase's rate, hours and text are saved a moment after you type them, and **Save**, **Finalize**, **Preview**, **Clone** and **Save as Template** wait until they are stored.
+
+- **A change cannot be saved.** A message names the phase. What you typed stays on screen, and **Retry** or **Save** sends it again. **Finalize** is not offered until it is stored.
+- **You left the quote while a change was failing.** QuoteOwl puts the change back the next time you open the quote, marked as unsaved. This works as long as you have not reloaded or closed the QuoteOwl page in between. If the stored value has changed in the meantime, it shows what you typed and asks you to check the phase. **Finalize**, **Preview**, **Clone**, **Save as Template** and **Export JSON** come back when you choose **I have checked it**.
+- **Leave without saving** discards a change you have just typed.
+
+In earlier versions, typing a rate and then the hours within a second could store only the last of the two. If a quote from an earlier version shows a phase without a rate, type it again and save.
+
 ## Inside or outside the quote total
 
 Each project has a checkbox: **Include in quote grand total**.
