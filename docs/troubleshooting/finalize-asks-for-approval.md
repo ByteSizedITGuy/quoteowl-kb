@@ -33,7 +33,10 @@ This is an **internal** approval. One of your own approvers decides. Your client
 
 If you are not allowed to see cost, the margin line reads "The margin is below your margin floor." without the percentages.
 
-The margin and value rules look at the value of **every** line on the quote, including optional items that start off and every option of a choose-one group. A quote can therefore need approval even when the client's starting total is under your threshold. See [Totals on the client page differ from the quote builder]({{ "/docs/troubleshooting/totals-differ-from-builder/" | relative_url }}).
+The value rule looks at the value of **every** line on the quote, including optional items that start off and every option of a choose-one group. A quote can therefore need approval even when the client's starting total is under your threshold.
+
+{% include beta.html since="1.22.71" %}
+From beta version 1.22.71 the margin rule checks the quote as offered and each single choice the client can make (each option, each optional item or section switched on or off, each term length). The message names the choice that is below your floor, for example "The margin is 10.0% if the client chooses Plans: Basic". A choice the client pays nothing for but that costs you money is also reported. To pass, raise the price of that choice or remove it. Before 1.22.71, and in the stable release, the margin rule looks at the value of every line added together. See [Totals on the client page differ from the quote builder]({{ "/docs/troubleshooting/totals-differ-from-builder/" | relative_url }}).
 
 ### What to do
 

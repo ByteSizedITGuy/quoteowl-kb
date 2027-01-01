@@ -23,6 +23,9 @@ QuoteOwl checks the quote against your pricing rules when you click **Finalize &
 
 On a reseller quote, from stable version 1.22.67 and beta version 1.22.68, the margin floor is checked against what the reseller pays you, not the end customer's price. Some reseller quotes that went straight through before now ask for approval.
 
+{% include beta.html since="1.22.71" %}
+From beta version 1.22.71 the margin floor looks at what the client can choose. The quote is checked as offered and on each single choice the client can make: every option of a choose-one group or section, each optional item or optional section switched on or off, and each term length. If any of them is below your floor, the quote needs approval, and the request names that choice, for example "10.0% if the client chooses Plans: Basic". A choice the client pays nothing for but that costs you money also needs approval. Quantities are checked as offered. People who cannot see cost see only that the pricing needs review.
+
 These rules are your own. An administrator sets them under **Settings**, with optional overrides for each product category. See [Settings and administration]({{ "/docs/settings/" | relative_url }}).
 
 A quote that breaks none of them is finalized straight away, with no approval step.

@@ -64,7 +64,7 @@ A Manager or an Admin reviews it under **Approvals** in the sidebar. Approving f
 
 ### How each rule is measured
 
-- **Margin** is measured on the whole quote. A quote with no revenue is not checked for margin.
+- **Margin** is measured on the whole quote. A quote with no revenue is not checked for margin. From beta version 1.22.71 it is measured on the quote as offered and on each single choice the client can make, and a choice the client pays nothing for but that costs you money needs approval too. See [Internal approvals]({{ "/docs/quotes/approvals/" | relative_url }}).
 - **Discount** is measured item by item, on the lowest price the client can actually reach for that item, after line discounts, section discounts and term pricing. It is compared with the product's current catalog price, so the discount rule applies to catalog items. The margin and value rules apply to the whole quote.
 - **Value** is the quote's monthly total plus its one-time total.
 

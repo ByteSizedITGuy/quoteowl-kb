@@ -61,6 +61,9 @@ The money placeholders are filled in when the quote is finalized, from the quote
 
 On a quote with choices, avoid sentences like "Your investment is {% raw %}`{{grand_total}}`{% endraw %}". Let the totals on the page speak. After acceptance the money placeholders show the accepted figures.
 
+{% include beta.html since="1.22.71" %}
+From beta version 1.22.71 the money placeholders show the totals the client sees on the page, not the total of every option added together, and on the client page they change as the client makes choices. The PDF shows the quote as offered.
+
 ### Use the four positions deliberately
 
 | Position | Good for |
