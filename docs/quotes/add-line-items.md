@@ -94,7 +94,7 @@ Each line has small buttons on its right-hand side:
 
 - **Move up** and **Move down** change the order.
 - **Duplicate item** makes a copy directly below.
-- **Remove item** removes the line. An **Undo** button appears for about five seconds.
+- **Remove item** removes the line. An **Undo** button appears for about five seconds. It brings back only the line you removed last, and it ends sooner when you remove another line or choose Finalize, Preview, Clone, Save as Template, Export JSON or Duplicate Section. If QuoteOwl cannot delete a removed line, for example while your connection is down, it says so and tries again when you save. Finalize waits until the line is deleted.
 - **Item options (optional, qty range, bundle)** opens the line's extra settings.
 
 ## Start from a template instead

@@ -178,7 +178,7 @@ For an expired quote that was sent, the preview button reads **Preview what the 
 - **After that, QuoteOwl saves for you.** A couple of seconds after you stop typing, your changes are saved. The totals bar shows **Unsaved changes**, then **Saving...**, then **Saved**. You can also click **Save** at any time.
 - **Buttons that need a saved quote wait for it.** **Finalize & Generate Link** is not shown while there are unsaved changes, and **Export JSON** is unavailable; its tooltip starts "Save changes first".
 - **If a save fails,** a red bar says what went wrong. Your work is still on the screen. Click **Retry**. If a brand-new quote was only partly saved you see "This quote is only partly saved. Your work is still here — choose Retry to finish saving it." Retry finishes the job; it does not create a second quote.
-- **A removed line can be brought back.** Click **Undo** in the bar that appears. After about five seconds the removal is final.
+- **A removed line can be brought back.** Click **Undo** in the bar that appears. After about five seconds the removal is final, and sooner when you remove another line or choose Finalize, Preview, Clone, Save as Template, Export JSON or Duplicate Section.
 - **A credit with no amount blocks saving.** Give it an amount or remove it.
 - **A finalized quote is not saved again.** Once the client has it, the form is locked. See [Finalize a quote]({{ "/docs/quotes/finalize-a-quote/" | relative_url }}).
 
